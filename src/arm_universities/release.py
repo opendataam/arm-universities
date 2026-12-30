@@ -52,6 +52,7 @@ def notes(tag: str, commit: str, figures: dict, files: list[Path]) -> str:
     url = f"https://github.com/{config.REPOSITORY}"
     rows = "\n".join(f"| `{path.name}` | {CONTENTS[path.name]} | {path.stat().st_size / 1024 ** 2:.1f} MiB |" for path in files)
     checks = ", ".join(f"{count} {status}" for status, count in figures["checks"].items())
+    quality = f"{url}/blob/{tag}/docs/en/data_quality.md"
     return f"""# {TITLE}: {tag}
 
 Snapshot of the sources collected on {figures['collected']}, built from commit `{commit[:12]}`.
@@ -59,7 +60,9 @@ Snapshot of the sources collected on {figures['collected']}, built from commit `
 - {figures['universities']:,} universities and other institutions, {figures['files']:,} source files;
 - {figures['observations']:,} figures, {figures['first']} – {figures['last']};
 - {figures['accreditations']:,} decisions on accreditation, {figures['participations']:,} participations in European projects;
-- quality checks: {checks}; the warnings are explained in [data quality]({url}/blob/{tag}/docs/en/data_quality.md).
+- free places paid by the state for the admissions of {figures['first_admission']}–{figures['last_admission']}, by university, branch, speciality and programme;
+- {figures['contracts']:,} state contracts of {figures['first_contracts']}–{figures['last_contracts']}, {figures['contracts_matched']:,} of them matched to {figures['contractors']} universities; some years are missing or not complete, read [data quality]({quality}) before comparing them;
+- quality checks: {checks}; the warnings are explained in [data quality]({quality}).
 
 | File | Contents | Size |
 |---|---|---|

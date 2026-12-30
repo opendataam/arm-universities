@@ -53,6 +53,10 @@ def counts(connection) -> dict:
         FROM observation""").fetchone()
     result = dict(zip(("collected", "files", "universities", "accreditations", "participations", "places", "contracts", "observations",
                        "first", "last"), row))
+    result["first_admission"], result["last_admission"] = connection.execute(
+        "SELECT min(year(period_start)), max(year(period_start)) FROM state_place").fetchone()
+    result["contracts_matched"], result["contractors"], result["first_contracts"], result["last_contracts"] = connection.execute(
+        "SELECT count(university_id), count(DISTINCT university_id), min(contract_year), max(contract_year) FROM v_state_contract").fetchone()
     result["checks"] = dict(connection.execute("SELECT status, count(*) FROM qc_summary GROUP BY status ORDER BY status").fetchall())
     return result
 
