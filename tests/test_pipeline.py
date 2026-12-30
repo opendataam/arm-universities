@@ -62,6 +62,9 @@ def test_from_the_sites_to_the_release(project, site, monkeypatch):
     monkeypatch.setattr(release, "git", lambda *arguments: "" if arguments[0] == "status" else "0" * 40)
     staged = {path.name for path in release.release().iterdir()}
     assert staged == {*release.CONTENTS, "SHA256SUMS", "RELEASE_NOTES.md"}
+    text = (config.RELEASE_DIR / "RELEASE_NOTES.md").read_text(encoding="utf-8")
+    assert "admissions of 2026–2026, by university" in text
+    assert "3 state contracts of 2023–2024, 2 of them matched to 1 universities" in text
 
     with pytest.raises(FileExistsError):
         snapshot.decompress_database()
