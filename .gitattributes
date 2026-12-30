@@ -1,0 +1,20 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.duckdb binary
+*.parquet binary
+*.zst binary
+*.xlsx binary
+*.xlsm binary
+*.xls binary
+*.doc binary
+*.docx binary
+*.zip binary
+*.rar binary
+*.7z binary
+*.pdf binary
+*.png binary
+*.jpg binary
+# Source snapshot: byte-for-byte as downloaded, the catalogue stores its SHA-256.
+data/raw/** -text -diff

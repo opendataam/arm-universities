@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.jupyter/
+
+# Secrets and machine-local files
+.env
+.env.*
+!.env.example
+.local/
+.DS_Store
+
+# Build outputs: published as release files, not kept in git
+data/*.duckdb
+data/*.duckdb.*
+data/parquet/
+data/parquet.building/
+data/release/
+data/release.building/
+data/cache/
+
+# Logs and unfinished downloads
+data/logs/
+*.log
+*.part
+*.tmp
+*.bak
+
+# Source snapshot. It is tracked while it is small. Uncomment when data/raw exceeds 100 MB in total
+# or any file exceeds 50 MB: the release file arm_universities-raw.zip then carries it.
+# data/raw/
