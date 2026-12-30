@@ -12,7 +12,7 @@ Table, 58 rows. Source documents. One row is one address.
 |---|---|---|
 | `document_id` | VARCHAR | Stable identifier derived from the address. |
 | `page_id` | VARCHAR | Page that links to the document, NULL for a known address (config.DOCUMENTS). |
-| `kind` | VARCHAR | How the document is read: register, openalex, ror, cordis, factsheet or report. |
+| `kind` | VARCHAR | How the document is read: register, openalex, ror, cordis, erasmus, factsheet, report, decree or egov. |
 | `publisher` | VARCHAR | Who publishes the document. |
 | `lang` | VARCHAR | Main language of the document. |
 | `url` | VARCHAR | Address of the document. |
@@ -151,7 +151,7 @@ Table, 218 rows. Names of the universities in the sources that have no common id
 
 | column | type | description |
 |---|---|---|
-| `source` | VARCHAR | Source of the name: anqa, cordis, decree (annexes on free places) or egov (interactive budget). Names of decree and egov are compared by their letters and digits only. |
+| `source` | VARCHAR | Source of the name: anqa, cordis, erasmus, decree (annexes on free places) or egov (interactive budget). Names of erasmus, decree and egov are compared by their letters and digits only. |
 | `name_source` | VARCHAR | Name as published, misprints included. |
 | `university_id` | VARCHAR | University. |
 
@@ -187,6 +187,43 @@ Table, 111 rows. State accreditation register: every decision on a university or
 | `order_date` | DATE | Date of that order. |
 | `revocation_no` | VARCHAR | Number of the document that revokes the certificate, NULL when there is none. |
 | `url` | VARCHAR | Card of the register. |
+| `file_id` | VARCHAR | File. |
+
+### `eu_erasmus_participation`
+
+Table, 0 rows. Participants from Armenia in the projects of eu_erasmus_project, universities and all others.
+
+| column | type | description |
+|---|---|---|
+| `file_id` | VARCHAR | File. |
+| `row_no` | INTEGER | Number of the participant in the file, from 1. |
+| `project_id` | VARCHAR | Project. |
+| `university_id` | VARCHAR | University, recognised by its name because the source has no identifiers. NULL for schools, companies and public bodies. |
+| `name_source` | VARCHAR | Name as published. |
+| `organisation_type` | VARCHAR | Type of the organisation as published, often empty. |
+| `region_source` | VARCHAR | Region as published. |
+| `role` | VARCHAR | coordinator or partner. |
+
+### `eu_erasmus_project`
+
+Table, 0 rows. Projects of Erasmus+ since 2014 in which Armenia takes part.
+
+| column | type | description |
+|---|---|---|
+| `project_id` | VARCHAR | Identifier of the project. |
+| `key_action` | VARCHAR | Key action as published: mobility, cooperation, support for policy and others. |
+| `action_type` | VARCHAR | Type of action as published, for example capacity building in higher education. |
+| `call_year` | INTEGER | Year of the call for proposals. The lists have no dates of the project. |
+| `title_source` | VARCHAR | Title as published. |
+| `title_hy` | VARCHAR | Title in Armenian. |
+| `title_en` | VARCHAR | Title in English. |
+| `title_ru` | VARCHAR | Title in Russian. |
+| `status` | VARCHAR | Status as published: ongoing, finalized or terminated. |
+| `grant_eur` | DOUBLE | Grant for the whole project in euro after the selection, all countries together. Later changes are not in the source. |
+| `countries_source` | VARCHAR | Codes of the participating countries as published, separated by commas. |
+| `topics` | VARCHAR | Topics as published, separated by semicolons. |
+| `url` | VARCHAR | Card of the project. |
+| `source_list` | VARCHAR | List of the European Commission with the project, without the day of its publication. |
 | `file_id` | VARCHAR | File. |
 
 ### `eu_participation`
@@ -368,7 +405,7 @@ Table, 821 rows. Translation memory used by the dimensions and titles.
 
 ### `qc_summary`
 
-Table, 26 rows. Results of the quality checks of the build.
+Table, 28 rows. Results of the quality checks of the build.
 
 | column | type | description |
 |---|---|---|
@@ -405,6 +442,32 @@ View, 111 rows. Decisions on accreditation. is_valid refers to the day of the co
 | `collected_on` | DATE |  |
 | `order_no` | VARCHAR |  |
 | `order_date` | DATE |  |
+| `url` | VARCHAR |  |
+
+### `v_erasmus_participation`
+
+View, 0 rows. Participation of Armenia in Erasmus+. project_grant_eur is the grant of the whole project: do not add it up over participants. university_id is NULL for schools, companies and public bodies.
+
+| column | type | description |
+|---|---|---|
+| `university_id` | VARCHAR |  |
+| `university_hy` | VARCHAR |  |
+| `university_en` | VARCHAR |  |
+| `university_ru` | VARCHAR |  |
+| `name_source` | VARCHAR |  |
+| `organisation_type` | VARCHAR |  |
+| `project_id` | VARCHAR |  |
+| `key_action` | VARCHAR |  |
+| `action_type` | VARCHAR |  |
+| `call_year` | INTEGER |  |
+| `title_hy` | VARCHAR |  |
+| `title_en` | VARCHAR |  |
+| `title_ru` | VARCHAR |  |
+| `status` | VARCHAR |  |
+| `role` | VARCHAR |  |
+| `project_grant_eur` | DOUBLE |  |
+| `n_countries` | BIGINT |  |
+| `topics` | VARCHAR |  |
 | `url` | VARCHAR |  |
 
 ### `v_eu_participation`
@@ -742,6 +805,7 @@ View, 47 rows. Profile of every university in one row: identifiers, last institu
 | `works_year` | BIGINT |  |
 | `n_eu_projects` | BIGINT |  |
 | `eu_net_contribution_eur` | DOUBLE |  |
+| `n_erasmus_projects` | BIGINT |  |
 | `state_places_year` | BIGINT |  |
 | `state_places` | INTEGER |  |
 | `state_contracts_year` | BIGINT |  |

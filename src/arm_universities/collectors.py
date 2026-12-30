@@ -32,6 +32,16 @@ CORDIS_PROJECT = ("id", "acronym", "status", "title", "startDate", "endDate", "t
                   "ecSignatureDate", "frameworkProgramme", "fundingScheme", "contentUpdateDate")
 CORDIS_ORGANISATION = ("projectID", "projectAcronym", "organisationID", "vatNumber", "name", "shortName", "activityType", "city", "country",
                        "role", "ecContribution", "netEcContribution", "totalCost", "endOfParticipation")
+ERASMUS_LIST = r"https?://[^\s\"'<>&]+/([^/\s\"'<>&]+)_Projects_Overview_\d{4}-\d\d-\d\d\.csv"
+ERASMUS_PROJECT = {
+    "Project Identifier": "id", "Key Action": "key_action", "Action Type": "action_type", "Call year": "call_year", "Project Title": "title",
+    "Topics": "topics", "Project Status": "status", "Participating countries": "countries", "Results Platform Project Card": "url",
+}
+ERASMUS_GRANT = "EU Grant award in euros"  # the title of the column goes on with a remark
+# Columns of an organisation; its address and site are contact details and are not stored.
+ERASMUS_ORGANISATION = {"name": "{} name", "type": "{} organisation type", "region": "{} region", "country": "{} country"}
+ERASMUS_COORDINATOR = {"name": "Coordinating organisation name", "type": "Coordinating organisation type", "region": "Coordinator's region",
+                       "country": "Coordinator's country"}
 
 
 def to_json(value) -> bytes:
@@ -135,6 +145,55 @@ def collect_cordis(client, document: dict) -> bytes:
     return to_json(cordis_extract(client.get(document["url"]).content))
 
 
+def erasmus_extract(raw: bytes, name: str, country: str = "AM") -> list[dict]:
+    """Projects of one list with the participants from one country. A project takes one line, every participant takes six columns of it."""
+    csv.field_size_limit(10_000_000)  # the summaries of the projects are long
+    reader = csv.reader(io.TextIOWrapper(io.BytesIO(raw), encoding="utf-8-sig", newline=""))
+    header = next(reader, [])
+    number = {title: index for index, title in enumerate(header)}
+    grant = [index for title, index in number.items() if title.startswith(ERASMUS_GRANT)]
+    partners = [title.removesuffix(" name") for title in header if re.fullmatch(r"Partner \d+ name", title)]
+    organisations = [("coordinator", ERASMUS_COORDINATOR)] + [
+        ("partner", {field: title.format(partner) for field, title in ERASMUS_ORGANISATION.items()}) for partner in partners]
+    needed = {*ERASMUS_PROJECT, *(title for _, titles in organisations for title in titles.values())}
+    if not partners or len(grant) != 1 or not needed <= set(number):
+        # The site answers with a page and HTTP 200 while the service is closed.
+        raise ValueError(f"{name} is not a list of Erasmus+ projects: it begins with {raw[:40]!r}")
+    result = []
+    for row in reader:
+        if len(row) != len(header):
+            raise ValueError(f"{name}, line {reader.line_num}: {len(row)} columns instead of {len(header)}")
+        found = []
+        for role, titles in organisations:
+            record = {field: clean_text(row[number[title]]) for field, title in titles.items()}
+            if record["country"] and not re.fullmatch("[A-Z]{2}", record["country"]):
+                raise ValueError(f"{name}, line {reader.line_num}: not a code of a country: {record['country']!r}")
+            if record.pop("country") == country:
+                found.append({"role": role, **record})
+        project = {field: clean_text(row[number[title]]) for title, field in ERASMUS_PROJECT.items()}
+        # A list has no more than a hundred partners of a project: the country may be named without its participant.
+        if found or country in (project["countries"] or "").split(","):
+            result.append({"list": name, **project, "grant": clean_text(row[grant[0]]), "organisations": found})
+    return result
+
+
+def collect_erasmus(client, document: dict) -> bytes:
+    """All lists of the page: by key action, for mobility also by year. A list of a new year is found without a change of the code."""
+    page = client.get(document["url"]).content.decode("utf-8", errors="replace")
+    lists = {match[1]: match[0] for match in re.finditer(ERASMUS_LIST, page)}
+    if not lists:
+        raise ValueError("The page has no lists of Erasmus+ projects")
+    projects = {}
+    for name in sorted(lists):
+        for project in erasmus_extract(client.get(lists[name]).content, name):
+            if project["id"] in projects:
+                raise ValueError(f"Erasmus+: the project {project['id']} is in {projects[project['id']]['list']} and in {name}")
+            projects[project["id"]] = project
+    if not projects:
+        raise ValueError("The lists of Erasmus+ have no projects with participants from Armenia")
+    return to_json([projects[key] for key in sorted(projects)])
+
+
 def university_names(source: str) -> dict[str, str]:
     return {name_key(row["name_source"]): row["university_id"] for row in read_reference("aliases.csv") if row["source"] == source}
 
@@ -163,7 +222,8 @@ def collect_egov(client, document: dict) -> bytes:
     return to_json(egov_extract(client.get(document["url"]).content))
 
 
-COLLECTORS = {"egov": collect_egov, "register": collect_register, "ror": collect_ror, "openalex": collect_openalex, "cordis": collect_cordis}
+COLLECTORS = {"egov": collect_egov, "register": collect_register, "ror": collect_ror, "openalex": collect_openalex, "cordis": collect_cordis,
+              "erasmus": collect_erasmus}
 
 
 def link_matches(pattern: str, url: str, title: str | None) -> bool:

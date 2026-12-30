@@ -52,7 +52,7 @@ CREATE TABLE meta_document (
 COMMENT ON TABLE meta_document IS 'Source documents. One row is one address.';
 COMMENT ON COLUMN meta_document.document_id IS 'Stable identifier derived from the address.';
 COMMENT ON COLUMN meta_document.page_id IS 'Page that links to the document, NULL for a known address (config.DOCUMENTS).';
-COMMENT ON COLUMN meta_document.kind IS 'How the document is read: register, openalex, ror, cordis, factsheet or report.';
+COMMENT ON COLUMN meta_document.kind IS 'How the document is read: register, openalex, ror, cordis, erasmus, factsheet, report, decree or egov.';
 COMMENT ON COLUMN meta_document.publisher IS 'Who publishes the document.';
 COMMENT ON COLUMN meta_document.lang IS 'Main language of the document.';
 COMMENT ON COLUMN meta_document.url IS 'Address of the document.';
@@ -151,7 +151,7 @@ CREATE TABLE dim_university_alias (
     PRIMARY KEY (source, name_source)
 );
 COMMENT ON TABLE dim_university_alias IS 'Names of the universities in the sources that have no common identifier.';
-COMMENT ON COLUMN dim_university_alias.source IS 'Source of the name: anqa, cordis, decree (annexes on free places) or egov (interactive budget). Names of decree and egov are compared by their letters and digits only.';
+COMMENT ON COLUMN dim_university_alias.source IS 'Source of the name: anqa, cordis, erasmus, decree (annexes on free places) or egov (interactive budget). Names of erasmus, decree and egov are compared by their letters and digits only.';
 COMMENT ON COLUMN dim_university_alias.name_source IS 'Name as published, misprints included.';
 COMMENT ON COLUMN dim_university_alias.university_id IS 'University.';
 
@@ -351,6 +351,61 @@ COMMENT ON COLUMN eu_participation.ec_contribution_eur IS 'Contribution of the E
 COMMENT ON COLUMN eu_participation.net_ec_contribution_eur IS 'Contribution that stays with this participant in euro.';
 COMMENT ON COLUMN eu_participation.total_cost_eur IS 'Cost of the participant in euro.';
 COMMENT ON COLUMN eu_participation.has_left IS 'TRUE when the participation has ended before the project.';
+
+CREATE TABLE eu_erasmus_project (
+    project_id VARCHAR PRIMARY KEY,
+    key_action VARCHAR NOT NULL,
+    action_type VARCHAR NOT NULL,
+    call_year INTEGER NOT NULL,
+    title_source VARCHAR NOT NULL,
+    title_hy VARCHAR,
+    title_en VARCHAR,
+    title_ru VARCHAR,
+    status VARCHAR,
+    grant_eur DOUBLE,
+    countries_source VARCHAR,
+    topics VARCHAR,
+    url VARCHAR,
+    source_list VARCHAR NOT NULL,
+    file_id VARCHAR NOT NULL
+);
+COMMENT ON TABLE eu_erasmus_project IS 'Projects of Erasmus+ since 2014 in which Armenia takes part.';
+COMMENT ON COLUMN eu_erasmus_project.project_id IS 'Identifier of the project.';
+COMMENT ON COLUMN eu_erasmus_project.key_action IS 'Key action as published: mobility, cooperation, support for policy and others.';
+COMMENT ON COLUMN eu_erasmus_project.action_type IS 'Type of action as published, for example capacity building in higher education.';
+COMMENT ON COLUMN eu_erasmus_project.call_year IS 'Year of the call for proposals. The lists have no dates of the project.';
+COMMENT ON COLUMN eu_erasmus_project.title_source IS 'Title as published.';
+COMMENT ON COLUMN eu_erasmus_project.title_hy IS 'Title in Armenian.';
+COMMENT ON COLUMN eu_erasmus_project.title_en IS 'Title in English.';
+COMMENT ON COLUMN eu_erasmus_project.title_ru IS 'Title in Russian.';
+COMMENT ON COLUMN eu_erasmus_project.status IS 'Status as published: ongoing, finalized or terminated.';
+COMMENT ON COLUMN eu_erasmus_project.grant_eur IS 'Grant for the whole project in euro after the selection, all countries together. Later changes are not in the source.';
+COMMENT ON COLUMN eu_erasmus_project.countries_source IS 'Codes of the participating countries as published, separated by commas.';
+COMMENT ON COLUMN eu_erasmus_project.topics IS 'Topics as published, separated by semicolons.';
+COMMENT ON COLUMN eu_erasmus_project.url IS 'Card of the project.';
+COMMENT ON COLUMN eu_erasmus_project.source_list IS 'List of the European Commission with the project, without the day of its publication.';
+COMMENT ON COLUMN eu_erasmus_project.file_id IS 'File.';
+
+CREATE TABLE eu_erasmus_participation (
+    file_id VARCHAR NOT NULL,
+    row_no INTEGER NOT NULL,
+    project_id VARCHAR NOT NULL,
+    university_id VARCHAR,
+    name_source VARCHAR NOT NULL,
+    organisation_type VARCHAR,
+    region_source VARCHAR,
+    role VARCHAR NOT NULL,
+    PRIMARY KEY (file_id, row_no)
+);
+COMMENT ON TABLE eu_erasmus_participation IS 'Participants from Armenia in the projects of eu_erasmus_project, universities and all others.';
+COMMENT ON COLUMN eu_erasmus_participation.file_id IS 'File.';
+COMMENT ON COLUMN eu_erasmus_participation.row_no IS 'Number of the participant in the file, from 1.';
+COMMENT ON COLUMN eu_erasmus_participation.project_id IS 'Project.';
+COMMENT ON COLUMN eu_erasmus_participation.university_id IS 'University, recognised by its name because the source has no identifiers. NULL for schools, companies and public bodies.';
+COMMENT ON COLUMN eu_erasmus_participation.name_source IS 'Name as published.';
+COMMENT ON COLUMN eu_erasmus_participation.organisation_type IS 'Type of the organisation as published, often empty.';
+COMMENT ON COLUMN eu_erasmus_participation.region_source IS 'Region as published.';
+COMMENT ON COLUMN eu_erasmus_participation.role IS 'coordinator or partner.';
 
 CREATE TABLE state_place (
     file_id VARCHAR NOT NULL,

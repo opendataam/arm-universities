@@ -12,7 +12,7 @@ import duckdb
 from . import config
 from .collectors import university_names
 from .parsers import accreditation, contracts, factsheet, figures, places, science
-from .parsers.common import LayoutError, read_reference
+from .parsers.common import LayoutError, name_key, read_reference
 from .translations import translated, translation_map
 from .utils import read_json, sha256_file
 
@@ -86,7 +86,8 @@ def load_reference(connection) -> dict:
         "tax": {row["tax_id"]: row["university_id"] for row in universities if row["tax_id"]},
         "anqa": {row["name_source"]: row["university_id"] for row in aliases if row["source"] == "anqa"},
         "cordis": {row["name_source"]: row["university_id"] for row in aliases if row["source"] == "cordis"},
-        "decree": university_names("decree"), "egov": university_names("egov")}
+        "decree": university_names("decree"), "egov": university_names("egov"),
+        "erasmus": {name_key(row[f"name_{lang}"]): row["university_id"] for row in universities for lang in ("hy", "en", "ru")} | university_names("erasmus")}
 
 
 def load_file(connection, file: dict, reference: dict, figure_rows: dict, translations) -> int:
@@ -100,6 +101,11 @@ def load_file(connection, file: dict, reference: dict, figure_rows: dict, transl
         projects, participants = science.cordis_records(data, reference["tax"], reference["cordis"])
         insert(connection, "eu_project", ({**key, **record, **trilingual(translations, record["title_source"], "title")} for record in projects))
         insert(connection, "eu_participation", ({**key, **record} for record in participants))
+        return len(participants)
+    if kind == "erasmus":
+        projects, participants = science.erasmus_records(data, reference["erasmus"])
+        insert(connection, "eu_erasmus_project", ({**key, **record, **trilingual(translations, record["title_source"], "title")} for record in projects))
+        insert(connection, "eu_erasmus_participation", ({**key, **record} for record in participants))
         return len(participants)
     if kind == "decree":
         units, totals = places.parse(path, reference["decree"])

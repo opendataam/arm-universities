@@ -1,6 +1,6 @@
 import pytest
 import requests
-from conftest import DECREE_ROWS, ENTRY, FILE_URL, decree, figure, register_card, write_figures
+from conftest import DECREE_ROWS, ENTRY, FILE_URL, decree, erasmus_list, figure, register_card, write_figures
 
 from arm_universities import build, catalog, config, docs, fetch, release, snapshot, translations
 from arm_universities.parsers.common import LayoutError
@@ -92,6 +92,45 @@ def test_places_and_contracts(project, site):
         ("places_coverage", "WARN"), ("places_programmes", "OK"), ("places_totals", "OK")]
 
 
+def test_erasmus(project, site):
+    collect(site)
+    build.build()
+    assert rows("SELECT project_id, university_id, name_source, role, call_year, project_grant_eur, n_countries FROM v_erasmus_participation ORDER BY 1, role") == [
+        ("A-1", None, "YEREVANI PETAKAN HAMALSARAN", "partner", 2023, 800000.5, 2), ("B-1", "ysu", "YEREVAN STATE UNIVERSITY", "coordinator", 2023, 800000.5, 2),
+        ("B-1", None, "Youth Centre", "partner", 2023, 800000.5, 2)]
+    assert rows("SELECT n_erasmus_projects, n_eu_projects FROM v_university WHERE university_id = 'ysu'") == [(1, 1)]
+    assert rows("SELECT source_list FROM eu_erasmus_project ORDER BY project_id") == [
+        ("ErasmusPlus_KA1_2023_Mobility",), ("ErasmusPlus_KA2_2021-2027_Partnerships",)]
+    assert rows("SELECT n_records FROM v_sources WHERE kind = 'erasmus'") == [(3,)]
+    assert not [path for path in config.FILES_DIR.iterdir() if b"Secret street" in path.read_bytes()]
+
+
+@pytest.mark.parametrize("name, status", [("NEW ARMENIAN UNIVERSITY", "WARN"), ("«ՆՈՐ ՀԱՄԱԼՍԱՐԱՆ» ՀԻՄՆԱԴՐԱՄ", "WARN"), ("Youth Centre", "OK"),
+                                          ("Երևանի պետական համալսարան", "OK")])
+def test_unknown_name_of_a_university_in_erasmus_is_reported(project, site, name, status):
+    site.erasmus = {"ErasmusPlus_KA2": erasmus_list(("B-1", (("Universität", "DE"), (name, "AM"))))}
+    collect(site)
+    build.build()
+    assert rows("SELECT status FROM qc_summary WHERE check_name = 'erasmus_names'") == [(status,)]
+
+
+def test_new_day_of_the_erasmus_lists_is_not_a_new_edition(project, site):
+    collect(site)
+    before = read_json(config.CATALOG_DIR / "files.json")
+    site.erasmus_day = "2027-01-05"
+    collect(site)
+    assert read_json(config.CATALOG_DIR / "files.json") == before
+
+
+def test_closed_erasmus_service_does_not_stop_the_others(project, site):
+    """The site answers with a page about the maintenance and HTTP 200."""
+    site.erasmus["ErasmusPlus_KA1_2023_Mobility"] = b"<!DOCTYPE html><title>Service Maintenance</title>"
+    catalog.crawl(site)
+    with pytest.raises(RuntimeError, match="1 documents were not downloaded.*not a list of Erasmus"):
+        fetch.download_all(site)
+    assert sorted(path.suffix for path in config.FILES_DIR.iterdir()) == [".html", *[".json"] * 5, ".pdf"]
+
+
 def test_decree_that_does_not_add_up_stops_the_build(project, site):
     site.decree = decree([*DECREE_ROWS[:-1], ("Ընդամենը", "", "26", "2")])
     collect(site)
@@ -142,7 +181,7 @@ def test_failed_document_does_not_stop_the_others(project, site):
     catalog.crawl(site)
     with pytest.raises(RuntimeError, match="1 documents were not downloaded"):
         fetch.download_all(site)
-    assert sorted(path.suffix for path in config.FILES_DIR.iterdir()) == [".html", *[".json"] * 5]
+    assert sorted(path.suffix for path in config.FILES_DIR.iterdir()) == [".html", *[".json"] * 6]
 
 
 def test_empty_page_does_not_erase_the_catalogue(project, site):
@@ -150,7 +189,7 @@ def test_empty_page_does_not_erase_the_catalogue(project, site):
     site.files.clear()
     with pytest.raises(RuntimeError, match="previous catalogue is kept"):
         catalog.crawl(site)
-    assert len(read_json(config.CATALOG_DIR / "documents.json")) == 7
+    assert len(read_json(config.CATALOG_DIR / "documents.json")) == 8
 
 
 @pytest.mark.parametrize("change, message", [

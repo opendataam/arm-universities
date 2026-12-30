@@ -1,10 +1,10 @@
 import json
 
 import pytest
-from conftest import DECREE_ROWS, decree
+from conftest import DECREE_ROWS, decree, erasmus_list
 
 from arm_universities.catalog import document_title
-from arm_universities.collectors import collect_ror, link_matches, register_card, register_rows
+from arm_universities.collectors import collect_ror, erasmus_extract, link_matches, register_card, register_rows
 from arm_universities.parsers import accreditation, factsheet, places, science
 from arm_universities.parsers.common import LayoutError, name_key, numbers
 
@@ -157,3 +157,26 @@ def test_other_decree_is_an_error(tmp_path):
 
 def test_names_are_compared_by_letters():
     assert name_key("«ԵՐԵՎԱՆԻ ՊԵՏԱԿԱՆ ՀԱՄԱԼՍԱ ՐԱՆ»") == name_key("Երեւանի պետական համալսարան")
+
+
+def test_erasmus_keeps_a_project_that_names_the_country_without_a_participant():
+    raw = erasmus_list(("B-1", (("Universität", "DE"), ("Partner", "FR")))).replace(b'"DE,FR"', b'"DE,FR,AM"')
+    assert [(project["id"], project["organisations"]) for project in erasmus_extract(raw, "KA2")] == [("B-1", [])]
+
+
+@pytest.mark.parametrize("old, new, message", [
+    ("Participating countries", "Countries", "not a list"), ("Partner 2 country", "Partner 2 state", "not a list"), ("EU Grant award", "Grant", "not a list"),
+    (",AM,", ",Armenia,", "not a code of a country"), ("ongoing", "ongoing,extra", "columns instead of")])
+def test_changed_erasmus_list_is_an_error(old, new, message):
+    raw = erasmus_list(("B-1", (("Universität", "DE"), ("YEREVAN STATE UNIVERSITY", "AM")))).decode()
+    assert old in raw
+    with pytest.raises(ValueError, match=message):
+        erasmus_extract(raw.replace(old, new).encode(), "KA2")
+
+
+@pytest.mark.parametrize("change", [{"call_year": "soon"}, {"grant": "much"}, {"organisations": [{"role": "partner", "name": None, "type": None, "region": None}]}])
+def test_unknown_values_of_an_erasmus_project_are_an_error(change):
+    project = erasmus_extract(erasmus_list(("B-1", (("YEREVAN STATE UNIVERSITY", "AM"),))), "KA2")[0]
+    assert science.erasmus_records([project], {})[0][0]["grant_eur"] == 800000.5
+    with pytest.raises(LayoutError):
+        science.erasmus_records([{**project, **change}], {})

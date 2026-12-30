@@ -6,6 +6,7 @@ SELECT l.document_id, l.file_id, l.edition_no, l.is_latest, d.is_listed, d.kind,
        (SELECT count(*) FROM observation o WHERE o.file_id = l.file_id)
        + (SELECT count(*) FROM accreditation a WHERE a.file_id = l.file_id)
        + (SELECT count(*) FROM eu_participation p WHERE p.file_id = l.file_id)
+       + (SELECT count(*) FROM eu_erasmus_participation e WHERE e.file_id = l.file_id)
        + (SELECT count(*) FROM state_place s WHERE s.file_id = l.file_id)
        + (SELECT count(*) FROM state_contract c WHERE c.file_id = l.file_id) AS n_records
 FROM meta_document_file l JOIN meta_document d USING (document_id) JOIN meta_file f USING (file_id);
@@ -79,6 +80,15 @@ FROM eu_participation p
 JOIN eu_project j USING (project_id)
 LEFT JOIN dim_university n USING (university_id);
 COMMENT ON VIEW v_eu_participation IS 'Participation of Armenia in Horizon 2020 and Horizon Europe. university_id is NULL for research institutes, companies and public bodies.';
+
+CREATE VIEW v_erasmus_participation AS
+SELECT p.university_id, n.name_hy AS university_hy, n.name_en AS university_en, n.name_ru AS university_ru, p.name_source, p.organisation_type,
+       j.project_id, j.key_action, j.action_type, j.call_year, j.title_hy, j.title_en, j.title_ru, j.status, p.role, j.grant_eur AS project_grant_eur,
+       len(string_split(j.countries_source, ',')) AS n_countries, j.topics, j.url
+FROM eu_erasmus_participation p
+JOIN eu_erasmus_project j USING (project_id)
+LEFT JOIN dim_university n USING (university_id);
+COMMENT ON VIEW v_erasmus_participation IS 'Participation of Armenia in Erasmus+. project_grant_eur is the grant of the whole project: do not add it up over participants. university_id is NULL for schools, companies and public bodies.';
 
 CREATE VIEW v_state_place AS
 WITH source AS (
@@ -162,6 +172,8 @@ WITH institutional AS (
     SELECT * FROM v_state_contract_year WHERE contract_year = (SELECT max(contract_year) FROM v_state_contract_year WHERE is_year_complete)
 ), project AS (
     SELECT university_id, count(DISTINCT project_id) AS n_projects, sum(net_ec_contribution_eur) AS net_eur FROM eu_participation GROUP BY ALL
+), erasmus AS (
+    SELECT university_id, count(DISTINCT project_id) AS n_projects FROM eu_erasmus_participation GROUP BY ALL
 )
 SELECT u.university_id, u.name_hy, u.name_en, u.name_ru, u.territory_code, t.name_hy AS city_hy, t.name_en AS city_en, t.name_ru AS city_ru, t.marz_code,
        u.tax_id, u.founded_year, u.website, 'https://ror.org/' || u.ror_id AS ror_url, 'https://openalex.org/' || u.openalex_id AS openalex_url,
@@ -170,6 +182,7 @@ SELECT u.university_id, u.name_hy, u.name_en, u.name_ru, u.territory_code, t.nam
        s.students, s.period_type AS students_period_type, s.period_start AS students_period_start, s.period_end AS students_period_end,
        s.is_approximate AS students_is_approximate, w.value AS works, w.period_year AS works_year,
        coalesce(e.n_projects, 0) AS n_eu_projects, e.net_eur AS eu_net_contribution_eur,
+       coalesce(r.n_projects, 0) AS n_erasmus_projects,
        (SELECT max(admission_year) FROM v_state_place_year) AS state_places_year, coalesce(l.places, 0) AS state_places,
        (SELECT max(contract_year) FROM v_state_contract_year WHERE is_year_complete) AS state_contracts_year,
        coalesce(c.n_contracts, 0) AS n_state_contracts, coalesce(c.paid_amd, 0) AS state_contracts_paid_amd
@@ -180,6 +193,7 @@ LEFT JOIN programme p USING (university_id)
 LEFT JOIN student s USING (university_id)
 LEFT JOIN work w USING (university_id)
 LEFT JOIN project e USING (university_id)
+LEFT JOIN erasmus r USING (university_id)
 LEFT JOIN place l USING (university_id)
 LEFT JOIN contract c USING (university_id);
 COMMENT ON VIEW v_university IS 'Profile of every university in one row: identifiers, last institutional accreditation, last known number of students, publications of the last complete year, European projects, free places of the last admission, state contracts of the last complete year.';
@@ -188,6 +202,7 @@ CREATE VIEW v_translation_required AS
 SELECT title_source AS source_text FROM meta_document WHERE title_source IS NOT NULL
 UNION SELECT programme_source FROM accreditation WHERE programme_source IS NOT NULL
 UNION SELECT title_source FROM eu_project
+UNION SELECT title_source FROM eu_erasmus_project
 UNION SELECT speciality_source FROM state_place_programme
 UNION SELECT programme_source FROM state_place_programme WHERE programme_source IS NOT NULL
 UNION SELECT coalesce(title_hy, title_en, title_ru) FROM meta_page WHERE coalesce(title_hy, title_en, title_ru) IS NOT NULL;
