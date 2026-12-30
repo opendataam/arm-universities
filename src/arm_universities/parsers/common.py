@@ -44,6 +44,11 @@ def without_spaces(text: str) -> str:
     return re.sub(r"\s+", "", text)
 
 
+def name_key(text: str) -> str:
+    """A name for comparison: letters and digits in lower case. Sources break the names with spaces and write both "եւ" and "և"."""
+    return re.sub(r"[^0-9a-zа-яա-և]", "", text.lower().replace("եւ", "և").replace("եվ", "և"))
+
+
 def read_reference(name: str) -> list[dict]:
     """Tables kept by hand in data/reference; an empty field is None."""
     with (config.REFERENCE_DIR / name).open(encoding="utf-8", newline="") as stream:

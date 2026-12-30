@@ -15,22 +15,25 @@ TEXT = {
         "columns": ("document", "publisher", "file", "format", "size, KiB", "records", "edition", "on the site"),
         "yes": "yes", "no": "no",
         "stats": ("Figure", "Value"), "collected": "Collected on", "files": "Source files", "universities": "Universities and other institutions",
-        "observations": "Figures", "accreditations": "Decisions on accreditation", "participations": "Participations in EU projects", "periods": "Periods", "checks": "Quality checks"},
+        "observations": "Figures", "accreditations": "Decisions on accreditation", "participations": "Participations in EU projects",
+        "places": "Institutions in the decrees on free places, all years", "contracts": "State contracts", "periods": "Periods", "checks": "Quality checks"},
     "hy": {
         "title": "Աղբյուրների ցանկ", "generated": "Ստեղծված է բազայից `make docs` հրամանով․ ձեռքով մի խմբագրեք։",
         "columns": ("փաստաթուղթ", "հրապարակող", "ֆայլ", "ձևաչափ", "չափ, ԿԲ", "գրառումներ", "խմբագրություն", "կայքում"),
         "yes": "այո", "no": "ոչ",
         "stats": ("Ցուցանիշ", "Արժեք"), "collected": "Հավաքման ամսաթիվ", "files": "Սկզբնական ֆայլեր", "universities": "Համալսարաններ և այլ հաստատություններ",
-        "observations": "Թվային տվյալներ", "accreditations": "Հավատարմագրման որոշումներ", "participations": "Մասնակցություն ԵՄ նախագծերին", "periods": "Ժամանակաշրջաններ", "checks": "Որակի ստուգումներ"},
+        "observations": "Թվային տվյալներ", "accreditations": "Հավատարմագրման որոշումներ", "participations": "Մասնակցություն ԵՄ նախագծերին",
+        "places": "Հաստատություններ անվճար տեղերի որոշումներում, բոլոր տարիները", "contracts": "Պետական պայմանագրեր", "periods": "Ժամանակաշրջաններ", "checks": "Որակի ստուգումներ"},
     "ru": {
         "title": "Перечень источников", "generated": "Создано из базы командой `make docs`; не редактировать вручную.",
         "columns": ("документ", "издатель", "файл", "формат", "размер, КиБ", "записей", "редакция", "на сайте"),
         "yes": "да", "no": "нет",
         "stats": ("Показатель", "Значение"), "collected": "Дата сбора", "files": "Исходных файлов", "universities": "Вузов и других учреждений",
-        "observations": "Цифр", "accreditations": "Решений об аккредитации", "participations": "Участий в проектах ЕС", "periods": "Периоды", "checks": "Проверки качества"},
+        "observations": "Цифр", "accreditations": "Решений об аккредитации", "participations": "Участий в проектах ЕС",
+        "places": "Учреждений в решениях о бесплатных местах, все годы", "contracts": "Государственных контрактов", "periods": "Периоды", "checks": "Проверки качества"},
 }
 SECTIONS = (("meta_", "Metadata and provenance"), ("dim_", "Dimensions"), ("observation", "Data"), ("accreditation", "Data"),
-            ("eu_", "Data"), ("translation", "Translations"), ("qc_", "Data quality"), ("v_", "Views"))
+            ("eu_", "Data"), ("state_", "Data"), ("translation", "Translations"), ("qc_", "Data quality"), ("v_", "Views"))
 
 
 def markdown_row(values) -> str:
@@ -45,9 +48,11 @@ def counts(connection) -> dict:
     """Figures quoted in the README files and in the release notes."""
     row = connection.execute("""
         SELECT (SELECT max(downloaded_at)::DATE FROM meta_file), (SELECT count(*) FROM meta_file), (SELECT count(*) FROM dim_university),
-               (SELECT count(*) FROM accreditation), (SELECT count(*) FROM eu_participation), count(*), min(period_start), max(period_end)
+               (SELECT count(*) FROM accreditation), (SELECT count(*) FROM eu_participation),
+               (SELECT count(*) FROM state_place), (SELECT count(*) FROM state_contract), count(*), min(period_start), max(period_end)
         FROM observation""").fetchone()
-    result = dict(zip(("collected", "files", "universities", "accreditations", "participations", "observations", "first", "last"), row))
+    result = dict(zip(("collected", "files", "universities", "accreditations", "participations", "places", "contracts", "observations",
+                       "first", "last"), row))
     result["checks"] = dict(connection.execute("SELECT status, count(*) FROM qc_summary GROUP BY status ORDER BY status").fetchall())
     return result
 
@@ -97,6 +102,7 @@ def write_readme_figures(connection) -> None:
             (text["collected"], figures["collected"]), (text["files"], number(figures["files"])),
             (text["universities"], number(figures["universities"])), (text["observations"], number(figures["observations"])),
             (text["accreditations"], number(figures["accreditations"])), (text["participations"], number(figures["participations"])),
+            (text["places"], number(figures["places"])), (text["contracts"], number(figures["contracts"])),
             (text["periods"], f"{figures['first']} – {figures['last']}"),
             (text["checks"], ", ".join(f"{count} {status}" for status, count in figures["checks"].items()))])
         parts = STATS.split(path.read_text(encoding="utf-8"))

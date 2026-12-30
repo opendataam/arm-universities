@@ -68,7 +68,42 @@ DOCUMENTS = (
     {"url": "https://www.armstat.am/file/article/soc_sit_2025_03.pdf", "kind": "report", "ext": "pdf", "lang": "hy",
      "publisher": "Statistical Committee of the Republic of Armenia (Armstat)", "original_filename": "armstat-soc-sit-2025-education.pdf",
      "title": "Social situation of the Republic of Armenia in 2025: higher education"},
+    {"url": "https://github.com/opendataam/arm-egov-budget/releases/latest/download/arm_egov_budget-parquet.zip", "kind": "egov", "ext": "json",
+     "lang": "hy", "publisher": "Government of the Republic of Armenia, interactive budget (e-gov.am)",
+     "original_filename": "egov-contracts-universities.json", "title": "Interactive budget of Armenia: state contracts with universities"},
 )
+# Decrees of the Government on free places: number of the act on arlis.am, level, first year of the academic year, number and date.
+# A new year needs a new line: the acts have no common list. The search of arlis.am finds them by the words of the titles.
+DECREES = (
+    (151363, "bachelor", 2021, "465", "1 April 2021"), (175530, "bachelor", 2023, "352", "16 March 2023"),
+    (191727, "bachelor", 2024, "488", "12 April 2024"), (205805, "bachelor", 2025, "449", "17 April 2025"),
+    (222591, "bachelor", 2026, "309", "19 March 2026"),
+    (153450, "master", 2021, "543", "15 April 2021"), (161860, "master", 2022, "474", "7 April 2022"),
+    (175507, "master", 2023, "350", "16 March 2023"), (192243, "master", 2024, "605", "25 April 2024"),
+    (206659, "master", 2025, "544", "8 May 2025"), (226388, "master", 2026, "827", "11 June 2026"),
+    (152843, "postgraduate", 2021, "799", "20 May 2021"), (161791, "postgraduate", 2022, "437", "7 April 2022"),
+    (176208, "postgraduate", 2023, "468", "6 April 2023"), (192859, "postgraduate", 2024, "701", "16 May 2024"),
+    (207568, "postgraduate", 2025, "674", "29 May 2025"), (226384, "postgraduate", 2026, "826", "11 June 2026"),
+)
+# The page of the decree N 477 of 2022 (act 161861) has no tables: its annexes are PDF files. Annex 1 is a summary of the others.
+DECREE_ANNEXES = (
+    (2, "261658/5605532179166becf2687694330872c142771c32689885f16ce9ccf0b17e24a2"),
+    (3, "261659/10d4a5280ee3a471c76c03be0d18bfd967a3bee60aa469cb2039852fafda2548"),
+    (4, "261660/9785d7041ce4182621a38643dd7a76bc111a80a0e3b684196d97009a97009034"),
+    (5, "261667/e75cebd70f8e2e9d593988f1a1853d51cfe341d5ce6af18100d892f4101c07f2"),
+    (6, "261668/d81e2e26f17f0f5c1db324fc0cdbd362439ea3327c81142b443c028c3fd190ca"),
+    (7, "261675/e6e9e53ee1a5194788531a0e03dc1f9ec0cc2701d3c9d02c25659d97f45353b7"),
+)
+DECREE_LEVELS = {"bachelor": "bachelor's and integrated programmes", "master": "master's programmes", "postgraduate": "postgraduate programmes"}
+DECREE = {"kind": "decree", "lang": "hy", "publisher": "Government of the Republic of Armenia (arlis.am)"}
+DOCUMENTS += tuple(
+    {**DECREE, "url": f"https://www.arlis.am/hy/acts/{act}", "ext": "html", "original_filename": f"decree-{year}-{level}.html",
+     "title": f"Free places in {DECREE_LEVELS[level]}, {year}/{year + 1}: Government decree N {number} of {date}"}
+    for act, level, year, number, date in DECREES)
+DOCUMENTS += tuple(
+    {**DECREE, "url": f"https://www.arlis.am/acts/files/{address}", "ext": "pdf", "original_filename": f"decree-2022-bachelor-annex-{number}.pdf",
+     "title": f"Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex {number}"}
+    for number, address in DECREE_ANNEXES)
 REFERENCE_DIR = DATA_DIR / "reference"
 FILE_EXTENSIONS = ("xlsx", "xlsm", "xls", "csv", "zip", "pdf", "doc", "docx", "rar", "7z")
 

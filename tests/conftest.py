@@ -12,11 +12,19 @@ import pytest
 from arm_universities import config
 from arm_universities.collectors import CORDIS_ORGANISATION, CORDIS_PROJECT
 from arm_universities.parsers import factsheet, figures
+from arm_universities.parsers.contracts import CONTRACT, PURPOSE
 
 PAGE_URL = "https://example.test/reports/"
 FILE_URL = "https://example.test/files/հաշվետվություն 2024.pdf"
 REGISTER_URL = "https://register.anqa.am/Accreditations?type=Institutional&institutionType=0"
 ROR_URL, OPENALEX_URL, CORDIS_URL = "https://ror.test/?q=AM", "https://openalex.test/", "https://cordis.test/projects.zip"
+DECREE_URL, EGOV_URL = "https://decrees.test/1", "https://budget.test/parquet.zip"
+DECREE_TITLE = "ԲԱԿԱԼԱՎՐԻ ԿՐԹԱԿԱՆ ԾՐԱԳՐԵՐՈՎ 2026-2027 ՈՒՍՈՒՄՆԱԿԱՆ ՏԱՐՎԱ ԸՆԴՈՒՆԵԼՈՒԹՅԱՆ ՏԵՂԵՐԸ"
+DECREE_ROWS = (("Դասիչը", "Մասնագիտությունը", "Պետության կողմից ֆինանսավորվող տեղերը", "այդ թվում՝ նպատակային"),
+               ("1. Երևանի պետական համալսարան", "", "12", "2"), ("061101.00.6", "Ինֆորմատիկա", "7", ""), ("", "061101.01.6 Ինֆորմատիկա", "7", ""),
+               ("023101.00.6", "Թարգմանչական գործ", "5", "2"), ("", "023101.01.6 Թարգմանչական գործ (ըստ լեզուների)", "", ""),
+               ("", "անգլերեն", "3", "2"), ("", "չինարեն", "2", ""), ("2. Երևանի պետական համալսարանի Իջևանի մասնաճյուղ", "", "4", ""), ("011301.00.6", "Մանկավարժություն", "4", ""),
+               ("Ընդամենը", "", "16", "2"))
 PAGE_TEXT = "Ուսանողների թիվը 2023-2024 2024-2025 Երևան 700 1 720 Ընդամենը 800 830"
 ENTRY = ("a1", "Yerevan State University", "Երևանի պետական համալսարան", "Positive", "01 October 2024", "30 September 2030")
 
@@ -58,6 +66,34 @@ def cordis_archive() -> bytes:
     return stream.getvalue()
 
 
+def decree(rows=DECREE_ROWS, title: str = DECREE_TITLE) -> bytes:
+    return f"<html><title>{title}</title><p>Հավելված</p><table>{''.join(table_row(*row) for row in rows)}</table></html>".encode()
+
+
+def egov_archive(folder: Path) -> bytes:
+    """Two contracts with universities and one with somebody else, as in the release of arm-egov-budget."""
+    common = {"budget_year": 2024, "contract_group_id": "5", "paid_value": 50.5, "start_date": "2024-01-01", "end_date": "2024-12-25",
+              "snapshot_date": "2024-12-20"}
+    contracts = [{**common, "contract_number": str(number), "contract_value": 100.5, "beneficiary_name_hy": name, "row_num": number}
+                 for number, name in enumerate(("«Երևանի պետական համալս արան»  հիմնադրամ", "Նոր համալսարան ՍՊԸ", "Խանութ ՍՊԸ"), 1)]
+    contracts.append({**contracts[0], "budget_year": 2023, "snapshot_date": "2023-03-29"})  # the budget of 2023 is of another day
+    common = {"contract_group_id": "5", "snapshot_date": "2024-12-20"}
+    purposes = [{**common, "budget_year": year, "group_code": "9", "subgroup_code": "2", "group_name_hy": "Հանրակրթություն",
+                 "group_name_en": "General education", "group_name_ru": "Общее образование"} for year in (2023, 2024)]
+    stream = io.BytesIO()
+    with zipfile.ZipFile(stream, "w") as package, duckdb.connect() as connection:
+        for name, fields, rows in (("v_procurement_contract", (*CONTRACT, "row_num"), contracts), ("v_budget_allocation", (*PURPOSE, *common, "budget_year"), purposes)):
+            types = {"budget_year": "INTEGER", "row_num": "INTEGER", **{field: "DOUBLE" for field in fields if field.endswith("_value")},
+                     **{field: "DATE" for field in fields if field.endswith("_date")}}
+            columns = ", ".join(f"{field} {types.get(field, 'VARCHAR')}" for field in fields)
+            connection.execute(f"CREATE TABLE {name} ({columns})")
+            connection.executemany(f"INSERT INTO {name} VALUES ({', '.join('?' * len(fields))})", [[row.get(field) for field in fields] for row in rows])
+            path = folder / f"{name}.parquet"
+            connection.execute(f"COPY {name} TO '{path.as_posix()}' (FORMAT parquet)")
+            package.write(path, f"data/parquet/{name}.parquet")
+    return stream.getvalue()
+
+
 class Response:
     def __init__(self, content=b"", status_code=200, headers=None):
         self.content, self.status_code, self.headers = content, status_code, headers or {}
@@ -69,7 +105,8 @@ class Response:
 class FakeSite:
     """Stands in for http.Client; answers 304 when the ETag is current."""
 
-    def __init__(self):
+    def __init__(self, folder: Path):
+        self.decree, self.egov = decree(), egov_archive(folder)
         self.files = {FILE_URL: b"%PDF one"}
         self.entries, self.card = [ENTRY], register_card()
         self.works, self.requests, self.request_time = 10, [], 0
@@ -93,14 +130,16 @@ class FakeSite:
                     {"year": 2023, "works_count": self.works, "oa_works_count": 4, "cited_by_count": 7}]}]}).encode())
         if url == CORDIS_URL:
             return Response(cordis_archive())
+        if url in (DECREE_URL, EGOV_URL):
+            return Response(self.decree if url == DECREE_URL else self.egov)
         content = self.files[url]
         current = f'"{hash(content)}"'
         return Response(status_code=304) if etag == current else Response(content, headers={"ETag": current})
 
 
 @pytest.fixture
-def site():
-    return FakeSite()
+def site(tmp_path_factory):
+    return FakeSite(tmp_path_factory.mktemp("egov"))
 
 
 FIGURE_FIELDS = ("document", "page", "quote", "position", "number_format", "university_id", "indicator_id", "scope", "education_level", "study_form",
@@ -132,8 +171,9 @@ def project(tmp_path, monkeypatch):
                                            "pattern": "տարեկան հաշվետվություն"},))
     common = {"ext": "json", "lang": "en", "publisher": "Publisher"}
     monkeypatch.setattr(config, "DOCUMENTS", tuple(
-        {**common, "url": url, "kind": kind, "original_filename": f"{kind}.json", "title": f"Source {kind}"}
-        for url, kind in ((REGISTER_URL, "register"), (ROR_URL, "ror"), (OPENALEX_URL, "openalex"), (CORDIS_URL, "cordis"))))
+        {**common, "url": url, "kind": kind, "original_filename": f"{kind}.json", "title": f"Source {kind}", "ext": "html" if kind == "decree" else "json"}
+        for url, kind in ((REGISTER_URL, "register"), (ROR_URL, "ror"), (OPENALEX_URL, "openalex"), (CORDIS_URL, "cordis"),
+                          (DECREE_URL, "decree"), (EGOV_URL, "egov"))))
     for module in (figures, factsheet):
         monkeypatch.setattr(module, "pdf_text", lambda path, page: PAGE_TEXT)
     config.REFERENCE_DIR.mkdir(parents=True)

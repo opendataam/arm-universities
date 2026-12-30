@@ -12,4 +12,8 @@ the schema; data snapshots are published separately under the tags `data-YYYY-MM
   of Fine Arts and of the State University of Economics, assessment reports of ANQA, national totals of Armstat. Every figure has its
   page and quote.
 - Publications and citations by year (OpenAlex), identifiers (ROR), projects of Horizon 2020 and Horizon Europe (CORDIS).
+- Free places paid by the state for 2021/22–2026/27: 17 decrees of the Government with the places of every university, branch, speciality
+  and programme, compared with the printed totals (`v_state_place_year`, `v_state_place`, `v_state_place_programme`).
+- State contracts with universities since 2016 from the interactive budget, through arm-egov-budget, with the line of the budget that
+  pays for them (`v_state_contract_year`, `v_state_contract`).
 - `v_university`: one row per university with its latest figures.

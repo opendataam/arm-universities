@@ -32,6 +32,8 @@ def validate_file(path: Path, ext: str) -> None:
             if broken:
                 raise ValueError(f"{path.name} has a corrupt member: {broken}")
         return
+    if ext == "html" and b"<table" not in path.read_bytes().lower():
+        raise ValueError(f"{path.name} is a page without tables: the text of the document is not there")
     with path.open("rb") as stream:
         head = stream.read(512)
     if ext in MAGIC and not head.startswith(MAGIC[ext]):

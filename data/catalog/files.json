@@ -8,12 +8,44 @@
     "local_path": "data/raw/files/02f36e8d39e12a05.pdf"
   },
   {
+    "file_id": "10d4a5280ee3a471",
+    "sha256": "10d4a5280ee3a471c76c03be0d18bfd967a3bee60aa469cb2039852fafda2548",
+    "ext": "pdf",
+    "size_bytes": 359669,
+    "downloaded_at": "2026-12-30T16:50:44+00:00",
+    "local_path": "data/raw/files/10d4a5280ee3a471.pdf"
+  },
+  {
     "file_id": "19716560c6a4d2b2",
     "sha256": "19716560c6a4d2b2631890c63b6b83d1490a92242dcd14f06b2d38afe881deb7",
     "ext": "pdf",
     "size_bytes": 1296198,
     "downloaded_at": "2026-12-30T16:00:12+00:00",
     "local_path": "data/raw/files/19716560c6a4d2b2.pdf"
+  },
+  {
+    "file_id": "1def60da152c8611",
+    "sha256": "1def60da152c86116ae95661870a1827e9952a384a61d31bac968333f01a18c8",
+    "ext": "html",
+    "size_bytes": 276539,
+    "downloaded_at": "2026-12-30T16:51:25+00:00",
+    "local_path": "data/raw/files/1def60da152c8611.html"
+  },
+  {
+    "file_id": "283310ad77d598a9",
+    "sha256": "283310ad77d598a99b9ba68763ab9aff4cb06ac9a4d5140b325eba34d15e54f5",
+    "ext": "html",
+    "size_bytes": 118084,
+    "downloaded_at": "2026-12-30T16:51:20+00:00",
+    "local_path": "data/raw/files/283310ad77d598a9.html"
+  },
+  {
+    "file_id": "2a8aedbba867f6b6",
+    "sha256": "2a8aedbba867f6b6d5e206694e1f2345df0723c39b35df99ca3531f038f04ea7",
+    "ext": "html",
+    "size_bytes": 256645,
+    "downloaded_at": "2026-12-30T16:51:23+00:00",
+    "local_path": "data/raw/files/2a8aedbba867f6b6.html"
   },
   {
     "file_id": "30040a30e1c039dc",
@@ -72,6 +104,14 @@
     "local_path": "data/raw/files/4fac1bf0a70e6bf4.pdf"
   },
   {
+    "file_id": "5605532179166bec",
+    "sha256": "5605532179166becf2687694330872c142771c32689885f16ce9ccf0b17e24a2",
+    "ext": "pdf",
+    "size_bytes": 571747,
+    "downloaded_at": "2026-12-30T16:50:48+00:00",
+    "local_path": "data/raw/files/5605532179166bec.pdf"
+  },
+  {
     "file_id": "595e6ab21395ac95",
     "sha256": "595e6ab21395ac9569758b5271492f13a00c6701d9bdf505300e7556eeec69da",
     "ext": "pdf",
@@ -86,6 +126,14 @@
     "size_bytes": 3183227,
     "downloaded_at": "2026-12-30T15:56:42+00:00",
     "local_path": "data/raw/files/5d5e286d48a24329.pdf"
+  },
+  {
+    "file_id": "68d922f810538269",
+    "sha256": "68d922f810538269796ef3da0459f4b3a2e2d33cc39acf66c950dbf141d7a083",
+    "ext": "html",
+    "size_bytes": 138950,
+    "downloaded_at": "2026-12-30T16:51:31+00:00",
+    "local_path": "data/raw/files/68d922f810538269.html"
   },
   {
     "file_id": "6f0ee0fe5b5da288",
@@ -112,6 +160,14 @@
     "local_path": "data/raw/files/827f79dbe362f675.pdf"
   },
   {
+    "file_id": "85190ef5eb9d942b",
+    "sha256": "85190ef5eb9d942bd4d9c6ef612b0675fb032ccc53bc8e5151fb72d5ccce4139",
+    "ext": "html",
+    "size_bytes": 268786,
+    "downloaded_at": "2026-12-30T16:51:30+00:00",
+    "local_path": "data/raw/files/85190ef5eb9d942b.html"
+  },
+  {
     "file_id": "8775bd324c2b0a8b",
     "sha256": "8775bd324c2b0a8be238ec16ad919905e47ad247fe695705ea8e1d71a964e68c",
     "ext": "pdf",
@@ -128,12 +184,36 @@
     "local_path": "data/raw/files/8a7a65a480763aea.pdf"
   },
   {
+    "file_id": "8ae1e3d48efa5aaa",
+    "sha256": "8ae1e3d48efa5aaa89d5bd2f1d4057901af5a04496542ab7f766465f10788057",
+    "ext": "html",
+    "size_bytes": 287872,
+    "downloaded_at": "2026-12-30T16:51:23+00:00",
+    "local_path": "data/raw/files/8ae1e3d48efa5aaa.html"
+  },
+  {
+    "file_id": "8aec2bc83d49a3b5",
+    "sha256": "8aec2bc83d49a3b54ce4d62892596400c7e06eeff05e2d7eebee9341ecd90053",
+    "ext": "html",
+    "size_bytes": 224534,
+    "downloaded_at": "2026-12-30T16:51:26+00:00",
+    "local_path": "data/raw/files/8aec2bc83d49a3b5.html"
+  },
+  {
     "file_id": "8bdddefdc35fbd69",
     "sha256": "8bdddefdc35fbd6940901eea26314770b260d426adb1479441b76149fb57f300",
     "ext": "json",
     "size_bytes": 39616,
     "downloaded_at": "2026-12-30T16:07:04+00:00",
     "local_path": "data/raw/files/8bdddefdc35fbd69.json"
+  },
+  {
+    "file_id": "92f78ff54397bb5d",
+    "sha256": "92f78ff54397bb5d094c076447cceccaa78068a26fc7fd1a28ce9d7b593f6ae6",
+    "ext": "html",
+    "size_bytes": 141818,
+    "downloaded_at": "2026-12-30T16:51:22+00:00",
+    "local_path": "data/raw/files/92f78ff54397bb5d.html"
   },
   {
     "file_id": "9492f172c2782d69",
@@ -152,6 +232,22 @@
     "local_path": "data/raw/files/9592249131921f7a.pdf"
   },
   {
+    "file_id": "9785d7041ce41826",
+    "sha256": "9785d7041ce4182621a38643dd7a76bc111a80a0e3b684196d97009a97009034",
+    "ext": "pdf",
+    "size_bytes": 355837,
+    "downloaded_at": "2026-12-30T16:50:53+00:00",
+    "local_path": "data/raw/files/9785d7041ce41826.pdf"
+  },
+  {
+    "file_id": "9f0180eec49d09d6",
+    "sha256": "9f0180eec49d09d6d354bedc1d1e907bc3abe8b670db5469af253dc308749641",
+    "ext": "html",
+    "size_bytes": 119877,
+    "downloaded_at": "2026-12-30T16:51:31+00:00",
+    "local_path": "data/raw/files/9f0180eec49d09d6.html"
+  },
+  {
     "file_id": "a08b578b265540d7",
     "sha256": "a08b578b265540d718f0b940590b82bc96b88892d83cafcbfda453a9d5ced56f",
     "ext": "pdf",
@@ -160,12 +256,28 @@
     "local_path": "data/raw/files/a08b578b265540d7.pdf"
   },
   {
+    "file_id": "a1ae06513205beac",
+    "sha256": "a1ae06513205beac61051422dd25642db61d09bb3467d0273194f28b62669cd9",
+    "ext": "html",
+    "size_bytes": 131477,
+    "downloaded_at": "2026-12-30T16:51:19+00:00",
+    "local_path": "data/raw/files/a1ae06513205beac.html"
+  },
+  {
     "file_id": "a51210c44f8bf584",
     "sha256": "a51210c44f8bf58406fb9474da912ebf7df75d23d50e4a0ab8e288acec62b995",
     "ext": "pdf",
     "size_bytes": 1471419,
     "downloaded_at": "2026-12-30T15:56:45+00:00",
     "local_path": "data/raw/files/a51210c44f8bf584.pdf"
+  },
+  {
+    "file_id": "a93d882d370b37c6",
+    "sha256": "a93d882d370b37c6785d06e27465ac46ddf2ebd23e85f287ddb003c9b52abef1",
+    "ext": "html",
+    "size_bytes": 271045,
+    "downloaded_at": "2026-12-30T16:51:24+00:00",
+    "local_path": "data/raw/files/a93d882d370b37c6.html"
   },
   {
     "file_id": "ab16b908597620b3",
@@ -190,6 +302,14 @@
     "size_bytes": 300227,
     "downloaded_at": "2026-12-30T16:01:02+00:00",
     "local_path": "data/raw/files/b0fe59a8b1c029e4.pdf"
+  },
+  {
+    "file_id": "b1098f9e6e71d09f",
+    "sha256": "b1098f9e6e71d09f12538e21d848c7c16405f3bff280b3bc17f3ba53b177305f",
+    "ext": "html",
+    "size_bytes": 271797,
+    "downloaded_at": "2026-12-30T16:51:21+00:00",
+    "local_path": "data/raw/files/b1098f9e6e71d09f.html"
   },
   {
     "file_id": "b1ad372f3b682db0",
@@ -248,6 +368,14 @@
     "local_path": "data/raw/files/d33025e7b9486770.json"
   },
   {
+    "file_id": "d81e2e26f17f0f5c",
+    "sha256": "d81e2e26f17f0f5c1db324fc0cdbd362439ea3327c81142b443c028c3fd190ca",
+    "ext": "pdf",
+    "size_bytes": 371140,
+    "downloaded_at": "2026-12-30T16:51:08+00:00",
+    "local_path": "data/raw/files/d81e2e26f17f0f5c.pdf"
+  },
+  {
     "file_id": "d8bf6e73d3759f6a",
     "sha256": "d8bf6e73d3759f6aec5fb21465df4b01f143f404a9b6cfc897a1c71e6a620b39",
     "ext": "pdf",
@@ -264,11 +392,75 @@
     "local_path": "data/raw/files/de069ce1b76307af.pdf"
   },
   {
+    "file_id": "e0dcd7d30e7926a2",
+    "sha256": "e0dcd7d30e7926a2aaec12a3c76634883c9454f51c6fce398a781166758eb400",
+    "ext": "json",
+    "size_bytes": 1123696,
+    "downloaded_at": "2026-12-30T17:01:22+00:00",
+    "local_path": "data/raw/files/e0dcd7d30e7926a2.json"
+  },
+  {
+    "file_id": "e28e4689771c2af8",
+    "sha256": "e28e4689771c2af896ae13371a1889149748c9de072a984dc0ae39f5dff37e50",
+    "ext": "html",
+    "size_bytes": 289366,
+    "downloaded_at": "2026-12-30T16:51:27+00:00",
+    "local_path": "data/raw/files/e28e4689771c2af8.html"
+  },
+  {
+    "file_id": "e2c67842949971ff",
+    "sha256": "e2c67842949971ffb627b401b2c11043db7115d1e4686686f63610a1fdb8e0e0",
+    "ext": "html",
+    "size_bytes": 139758,
+    "downloaded_at": "2026-12-30T16:51:28+00:00",
+    "local_path": "data/raw/files/e2c67842949971ff.html"
+  },
+  {
+    "file_id": "e6e9e53ee1a51947",
+    "sha256": "e6e9e53ee1a5194788531a0e03dc1f9ec0cc2701d3c9d02c25659d97f45353b7",
+    "ext": "pdf",
+    "size_bytes": 287660,
+    "downloaded_at": "2026-12-30T16:50:06+00:00",
+    "local_path": "data/raw/files/e6e9e53ee1a51947.pdf"
+  },
+  {
+    "file_id": "e75cebd70f8e2e9d",
+    "sha256": "e75cebd70f8e2e9d593988f1a1853d51cfe341d5ce6af18100d892f4101c07f2",
+    "ext": "pdf",
+    "size_bytes": 359471,
+    "downloaded_at": "2026-12-30T16:51:01+00:00",
+    "local_path": "data/raw/files/e75cebd70f8e2e9d.pdf"
+  },
+  {
+    "file_id": "f14f6c04ce37e99e",
+    "sha256": "f14f6c04ce37e99eaf86c3c853b1f99c3b7edc2a4b08be2df88d39ce9663ffdb",
+    "ext": "html",
+    "size_bytes": 280994,
+    "downloaded_at": "2026-12-30T16:51:26+00:00",
+    "local_path": "data/raw/files/f14f6c04ce37e99e.html"
+  },
+  {
     "file_id": "f6e2062b3dda979b",
     "sha256": "f6e2062b3dda979be16615348e23a6e212102341c2f7ccf37ed1f6d583b2d4c5",
     "ext": "pdf",
     "size_bytes": 182684,
     "downloaded_at": "2026-12-30T15:56:46+00:00",
     "local_path": "data/raw/files/f6e2062b3dda979b.pdf"
+  },
+  {
+    "file_id": "fe0a8f2a23019375",
+    "sha256": "fe0a8f2a230193757fdd88d66880e1dc90b1aeafa73e64ffc34cec0763fc4823",
+    "ext": "html",
+    "size_bytes": 127964,
+    "downloaded_at": "2026-12-30T16:51:29+00:00",
+    "local_path": "data/raw/files/fe0a8f2a23019375.html"
+  },
+  {
+    "file_id": "ff2fbd691b273c04",
+    "sha256": "ff2fbd691b273c04bbee751e4e78ba9f8573bff3f08bad77009bd949956d8f4d",
+    "ext": "html",
+    "size_bytes": 287299,
+    "downloaded_at": "2026-12-30T16:51:17+00:00",
+    "local_path": "data/raw/files/ff2fbd691b273c04.html"
   }
 ]

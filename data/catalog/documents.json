@@ -1,5 +1,62 @@
 [
   {
+    "document_id": "doc_006e75c1ff36",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/175530",
+    "ext": "html",
+    "original_filename": "decree-2023-bachelor.html",
+    "title": "Free places in bachelor's and integrated programmes, 2023/2024: Government decree N 352 of 16 March 2023",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "ff2fbd691b273c04"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_01e5af107463",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/acts/files/261675/e6e9e53ee1a5194788531a0e03dc1f9ec0cc2701d3c9d02c25659d97f45353b7",
+    "ext": "pdf",
+    "original_filename": "decree-2022-bachelor-annex-7.pdf",
+    "title": "Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex 7",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "e6e9e53ee1a51947"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_054dd7939be5",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/176208",
+    "ext": "html",
+    "original_filename": "decree-2023-postgraduate.html",
+    "title": "Free places in postgraduate programmes, 2023/2024: Government decree N 468 of 6 April 2023",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "a1ae06513205beac"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
     "document_id": "doc_0564abfa4d9a",
     "page_id": "aua_factbook",
     "lang": "en",
@@ -11,7 +68,7 @@
     "original_filename": "2016-2017-Factsheet-engl-final.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "6f0ee0fe5b5da288"
     ],
@@ -30,7 +87,7 @@
     "original_filename": "2022-2023-Factsheet.ENG_.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "74579492efeaee27"
     ],
@@ -49,7 +106,7 @@
     "title": "OpenAlex: publications of the educational institutions of Armenia by year",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "47be337dfe40241a"
     ],
@@ -68,7 +125,7 @@
     "original_filename": "2017_2018-FactsheetENG.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "a08b578b265540d7"
     ],
@@ -87,7 +144,7 @@
     "title": "Expert panel report on the institutional accreditation of the Armenian Medical Institute, 2025",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "595e6ab21395ac95"
     ],
@@ -106,7 +163,7 @@
     "title": "CORDIS: Horizon Europe projects with participants from Armenia, 2021–2027",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "d33025e7b9486770"
     ],
@@ -125,7 +182,7 @@
     "title": "Research Organization Registry: educational organisations of Armenia",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "8bdddefdc35fbd69"
     ],
@@ -144,12 +201,50 @@
     "title": "Annual report of the Armenian State University of Economics, 2025",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "5d5e286d48a24329"
     ],
     "etag": "\"696df5a2-30927b\"",
     "last_modified": "Mon, 19 Jan 2026 09:13:06 GMT"
+  },
+  {
+    "document_id": "doc_1ce6b5120409",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/226384",
+    "ext": "html",
+    "original_filename": "decree-2026-postgraduate.html",
+    "title": "Free places in postgraduate programmes, 2026/2027: Government decree N 826 of 11 June 2026",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "283310ad77d598a9"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_2e2f2af87ce8",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/191727",
+    "ext": "html",
+    "original_filename": "decree-2024-bachelor.html",
+    "title": "Free places in bachelor's and integrated programmes, 2024/2025: Government decree N 488 of 12 April 2024",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "b1098f9e6e71d09f"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_3395ab21c801",
@@ -163,12 +258,69 @@
     "original_filename": "2021-2022-Factsheet.ENG_.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "be747fb05fdb2450"
     ],
     "etag": "\"73e53-5fbe34091d3c0\"",
     "last_modified": "Wed, 17 May 2023 12:59:03 GMT"
+  },
+  {
+    "document_id": "doc_35604d43df46",
+    "page_id": null,
+    "url": "https://github.com/opendataam/arm-egov-budget/releases/latest/download/arm_egov_budget-parquet.zip",
+    "kind": "egov",
+    "ext": "json",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia, interactive budget (e-gov.am)",
+    "original_filename": "egov-contracts-universities.json",
+    "title": "Interactive budget of Armenia: state contracts with universities",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "e0dcd7d30e7926a2"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_35af8032725e",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/153450",
+    "ext": "html",
+    "original_filename": "decree-2021-master.html",
+    "title": "Free places in master's programmes, 2021/2022: Government decree N 543 of 15 April 2021",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "92f78ff54397bb5d"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_449130643b79",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/205805",
+    "ext": "html",
+    "original_filename": "decree-2025-bachelor.html",
+    "title": "Free places in bachelor's and integrated programmes, 2025/2026: Government decree N 449 of 17 April 2025",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "8ae1e3d48efa5aaa"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_47e5897c54d8",
@@ -182,12 +334,31 @@
     "original_filename": "Tarekan-Hashvetvutyun-2012.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "a51210c44f8bf584"
     ],
     "etag": "\"1673bb-57402d6f9b940\"",
     "last_modified": "Wed, 22 Aug 2018 09:33:49 GMT"
+  },
+  {
+    "document_id": "doc_512a1bc9b917",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/acts/files/261659/10d4a5280ee3a471c76c03be0d18bfd967a3bee60aa469cb2039852fafda2548",
+    "ext": "pdf",
+    "original_filename": "decree-2022-bachelor-annex-3.pdf",
+    "title": "Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex 3",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "10d4a5280ee3a471"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_571f575b4eac",
@@ -201,7 +372,7 @@
     "original_filename": "2025-2026-Factsheet.ENG_.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "f6e2062b3dda979b"
     ],
@@ -220,7 +391,7 @@
     "original_filename": "2019-2020-Factsheet-ENG.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "ab16b908597620b3"
     ],
@@ -239,7 +410,7 @@
     "original_filename": "2018_2019-Factsheet-eng-Revised-December-2019.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "4fac1bf0a70e6bf4"
     ],
@@ -258,7 +429,7 @@
     "original_filename": "2023-2024-Factsheet.ENG_.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "02f36e8d39e12a05"
     ],
@@ -277,7 +448,7 @@
     "original_filename": "Tarekan-Hashvetvutyun-2015.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "c2cfc24b1bfccd1a"
     ],
@@ -296,7 +467,7 @@
     "original_filename": "2020-2021-Factsheet.ENG_-1.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "d8bf6e73d3759f6a"
     ],
@@ -315,7 +486,7 @@
     "title": "Social situation of the Republic of Armenia in 2025: higher education",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "de069ce1b76307af"
     ],
@@ -334,12 +505,31 @@
     "original_filename": "Tarekan-Hashvetvutyun-2013.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "30040a30e1c039dc"
     ],
     "etag": "\"37608-57402d7648900\"",
     "last_modified": "Wed, 22 Aug 2018 09:33:56 GMT"
+  },
+  {
+    "document_id": "doc_771b503ffe5e",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/acts/files/261658/5605532179166becf2687694330872c142771c32689885f16ce9ccf0b17e24a2",
+    "ext": "pdf",
+    "original_filename": "decree-2022-bachelor-annex-2.pdf",
+    "title": "Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex 2",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "5605532179166bec"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_77f72c7ce8cb",
@@ -353,9 +543,47 @@
     "title": "Expert panel report on the institutional accreditation of the Goris State University, 2026",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "ab66bf2fde864e00"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_8774b6785891",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/175507",
+    "ext": "html",
+    "original_filename": "decree-2023-master.html",
+    "title": "Free places in master's programmes, 2023/2024: Government decree N 350 of 16 March 2023",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "2a8aedbba867f6b6"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_8cd4b4ebbf54",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/206659",
+    "ext": "html",
+    "original_filename": "decree-2025-master.html",
+    "title": "Free places in master's programmes, 2025/2026: Government decree N 544 of 8 May 2025",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "a93d882d370b37c6"
     ],
     "etag": null,
     "last_modified": null
@@ -372,12 +600,31 @@
     "original_filename": "2023թ.-Հաշվետվություն.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "bc1e60f7d0741db8"
     ],
     "etag": "\"f49ca-61b3cd8a5dbc0\"",
     "last_modified": "Wed, 19 Jun 2024 11:53:27 GMT"
+  },
+  {
+    "document_id": "doc_8e993242c0b2",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/acts/files/261660/9785d7041ce4182621a38643dd7a76bc111a80a0e3b684196d97009a97009034",
+    "ext": "pdf",
+    "original_filename": "decree-2022-bachelor-annex-4.pdf",
+    "title": "Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex 4",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "9785d7041ce41826"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_8ec8d081967b",
@@ -391,9 +638,47 @@
     "title": "State accreditation register: higher education institutions",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "b1ad372f3b682db0"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_91f66a1d5c7c",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/151363",
+    "ext": "html",
+    "original_filename": "decree-2021-bachelor.html",
+    "title": "Free places in bachelor's and integrated programmes, 2021/2022: Government decree N 465 of 1 April 2021",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "1def60da152c8611"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_955df56f2ccb",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/226388",
+    "ext": "html",
+    "original_filename": "decree-2026-master.html",
+    "title": "Free places in master's programmes, 2026/2027: Government decree N 827 of 11 June 2026",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "f14f6c04ce37e99e"
     ],
     "etag": null,
     "last_modified": null
@@ -410,12 +695,31 @@
     "original_filename": "2015-2016-Factsheet-engl-final.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "441b5320b3bf35f7"
     ],
     "etag": "\"48f68-5f8828813f700\"",
     "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_9a12b5fcb263",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/192243",
+    "ext": "html",
+    "original_filename": "decree-2024-master.html",
+    "title": "Free places in master's programmes, 2024/2025: Government decree N 605 of 25 April 2024",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "8aec2bc83d49a3b5"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_a4c4b1f9fc9d",
@@ -429,7 +733,7 @@
     "original_filename": "Tarekan-Hashvetvutyun-2017.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "19716560c6a4d2b2"
     ],
@@ -448,12 +752,50 @@
     "original_filename": "2014-2015-Factsheet-eng.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "b9f89a4ef7933c5d"
     ],
     "etag": "\"91831-5f8828813f700\"",
     "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_a7b619687747",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/222591",
+    "ext": "html",
+    "original_filename": "decree-2026-bachelor.html",
+    "title": "Free places in bachelor's and integrated programmes, 2026/2027: Government decree N 309 of 19 March 2026",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "e28e4689771c2af8"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_b5e0e4d5af1c",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/192859",
+    "ext": "html",
+    "original_filename": "decree-2024-postgraduate.html",
+    "title": "Free places in postgraduate programmes, 2024/2025: Government decree N 701 of 16 May 2024",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "e2c67842949971ff"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_b6365a0e8916",
@@ -467,7 +809,7 @@
     "original_filename": "2024-թվականի-հաշվետվություն4_compressed.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "8775bd324c2b0a8b"
     ],
@@ -486,9 +828,28 @@
     "title": "CORDIS: Horizon 2020 projects with participants from Armenia, 2014–2020",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "cb40ee775e763d31"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_ba496c04db06",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/161791",
+    "ext": "html",
+    "original_filename": "decree-2022-postgraduate.html",
+    "title": "Free places in postgraduate programmes, 2022/2023: Government decree N 437 of 7 April 2022",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "fe0a8f2a23019375"
     ],
     "etag": null,
     "last_modified": null
@@ -505,7 +866,7 @@
     "original_filename": "2024-2025-Factsheet.ENG_.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "42ce3d55a80ba69c"
     ],
@@ -524,7 +885,7 @@
     "title": "State accreditation register: academic programmes of higher education institutions",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "9492f172c2782d69"
     ],
@@ -543,7 +904,7 @@
     "original_filename": "Tarekan-Hashvetvutyun-2016.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "827f79dbe362f675"
     ],
@@ -562,12 +923,31 @@
     "original_filename": "2013-2014-factsheet-engl1.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "b0fe59a8b1c029e4"
     ],
     "etag": "\"494c3-5f8828813f700\"",
     "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_d8a01ade65de",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/acts/files/261667/e75cebd70f8e2e9d593988f1a1853d51cfe341d5ce6af18100d892f4101c07f2",
+    "ext": "pdf",
+    "original_filename": "decree-2022-bachelor-annex-5.pdf",
+    "title": "Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex 5",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "e75cebd70f8e2e9d"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_dae0e632cf26",
@@ -581,7 +961,7 @@
     "title": "Expert panel report on the institutional accreditation of the Vanadzor State University, 2025",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "34fe30ab0462f739"
     ],
@@ -600,12 +980,88 @@
     "title": "Evaluation report on the French University in Armenia, 2024",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "8a7a65a480763aea"
     ],
     "etag": "\"676d392a-a4087\"",
     "last_modified": "Thu, 26 Dec 2024 11:08:26 GMT"
+  },
+  {
+    "document_id": "doc_e17e97aca630",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/161860",
+    "ext": "html",
+    "original_filename": "decree-2022-master.html",
+    "title": "Free places in master's programmes, 2022/2023: Government decree N 474 of 7 April 2022",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "85190ef5eb9d942b"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_e8cbd6f24c7c",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/152843",
+    "ext": "html",
+    "original_filename": "decree-2021-postgraduate.html",
+    "title": "Free places in postgraduate programmes, 2021/2022: Government decree N 799 of 20 May 2021",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "68d922f810538269"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_e944292f1c15",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/hy/acts/207568",
+    "ext": "html",
+    "original_filename": "decree-2025-postgraduate.html",
+    "title": "Free places in postgraduate programmes, 2025/2026: Government decree N 674 of 29 May 2025",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "9f0180eec49d09d6"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_f40b9df3445f",
+    "page_id": null,
+    "kind": "decree",
+    "lang": "hy",
+    "publisher": "Government of the Republic of Armenia (arlis.am)",
+    "url": "https://www.arlis.am/acts/files/261668/d81e2e26f17f0f5c1db324fc0cdbd362439ea3327c81142b443c028c3fd190ca",
+    "ext": "pdf",
+    "original_filename": "decree-2022-bachelor-annex-6.pdf",
+    "title": "Free places in bachelor's and integrated programmes, 2022/2023: Government decree N 477 of 7 April 2022, annex 6",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T16:49:52+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
+    "file_ids": [
+      "d81e2e26f17f0f5c"
+    ],
+    "etag": null,
+    "last_modified": null
   },
   {
     "document_id": "doc_f552dec1b54a",
@@ -619,7 +1075,7 @@
     "original_filename": "2012-2013-factsheet-engl.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "4ed4d047a755f99e"
     ],
@@ -638,7 +1094,7 @@
     "original_filename": "Tarekan-Hashvetvutyun-2014.pdf",
     "is_listed": true,
     "first_seen_at": "2026-12-30T15:55:32+00:00",
-    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "last_seen_at": "2026-12-30T16:49:52+00:00",
     "file_ids": [
       "9592249131921f7a"
     ],

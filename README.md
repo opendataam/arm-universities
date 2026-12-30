@@ -2,21 +2,23 @@
 
 **English** | [Հայերեն](README.hy.md) | [Русский](README.ru.md)
 
-A reproducible collector, source archive and trilingual [DuckDB](https://duckdb.org/) database of figures on the universities of Armenia, joined from the state accreditation register, the reports of the universities, Armstat and international databases.
+A reproducible collector, source archive and trilingual [DuckDB](https://duckdb.org/) database of figures on the universities of Armenia, joined from the state accreditation register, the reports of the universities, Armstat, the decrees and the budget of the Government and international databases.
 
-The database covers accreditation (institutions and programmes), students, admissions and graduates, staff, publications by year and European research projects. Every figure keeps its date, what it counts, the page and a quote. Numbers of students are available only for the universities that publish them with a date: see [what is not collected](docs/en/sources.md#what-is-not-collected).
+The database covers accreditation (institutions and programmes), students, admissions and graduates, staff, publications by year, European research projects, free places paid by the state and state contracts. Every figure keeps its date, what it counts, the page and a quote. Numbers of students are available only for the universities that publish them with a date: see [what is not collected](docs/en/sources.md#what-is-not-collected).
 
 <!-- stats:start -->
 | Figure | Value |
 |---|---|
 | Collected on | 2026-12-30 |
-| Source files | 34 |
-| Universities and other institutions | 46 |
+| Source files | 58 |
+| Universities and other institutions | 47 |
 | Figures | 1,917 |
 | Decisions on accreditation | 111 |
 | Participations in EU projects | 89 |
+| Institutions in the decrees on free places, all years | 772 |
+| State contracts | 809 |
 | Periods | 2010-01-01 – 2026-12-31 |
-| Quality checks | 14 OK, 4 WARN |
+| Quality checks | 16 OK, 10 WARN |
 <!-- stats:end -->
 
 ## Get the data
@@ -72,4 +74,4 @@ Missing translations are filled by a local model in [LM Studio](https://lmstudio
 
 - Code (`src/`, `scripts/`, `sql/`, `tests/`, `Makefile` and the code cells of the notebooks): [MIT](LICENSE).
 - Data and documentation (the database and its snapshots, `data/catalog/`, `data/translations/`, `docs/`): [CC BY 4.0](LICENSE-DATA). Credit: Universities of Armenia, Open Data Armenia, <https://github.com/opendataam/arm-universities>.
-- The source files in `data/raw/` are published by ANQA, the universities, Armstat, OpenAlex, ROR and the European Commission and are not covered by these licenses. This project does not replace the official publications.
+- The source files in `data/raw/` are published by ANQA, the universities, Armstat, the Government of Armenia, OpenAlex, ROR and the European Commission and are not covered by these licenses. This project does not replace the official publications.

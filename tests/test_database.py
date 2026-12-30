@@ -27,6 +27,34 @@ def test_known_accreditations(database):
     assert (rows["rau"], rows["anau"], rows["goris"]) == ("2032-10-15", "2030-10-29", "2030-10-15")
 
 
+# Read by eye from the decrees on arlis.am: university, year, level, branch, purpose, form, places.
+PLACES = [
+    ("ysu", 2026, "bachelor", "main", "regular", "full_time", 465), ("ysu", 2026, "bachelor", "branch_ijevan", "regular", "full_time", 45),
+    ("ysu", 2026, "bachelor", "whole", "ararat", "full_time", 4), ("npua", 2026, "bachelor", "main", "regular", "full_time", 452),
+    ("npua", 2026, "bachelor", "branch_gyumri", "regular", "full_time", 50), ("ysu", 2026, "master", "whole", "regular", "full_time", 294),
+    ("shirak", 2026, "master", "whole", "regular", "full_time", 32), ("anau", 2024, "bachelor", "whole", "regular", "full_time", 114),
+    ("sport", 2024, "bachelor", "whole", "regular", "full_time", 56), ("ysu", 2021, "master", "whole", "regular", "full_time", 314)]
+
+
+@pytest.mark.parametrize("university, year, level, scope, place_type, form, value", PLACES)
+def test_known_places(database, university, year, level, scope, place_type, form, value):
+    assert database.execute("""SELECT places FROM v_state_place WHERE university_id = ? AND admission_year = ? AND education_level = ? AND scope = ?
+        AND place_type = ? AND study_form = ?""", [university, year, level, scope, place_type, form]).fetchall() == [(value,)]
+
+
+def test_views_of_places_and_contracts_keep_every_record(database):
+    for table, column in (("state_place", "places"), ("state_place_programme", "places"), ("state_contract", "paid_amd")):
+        sums = [database.execute(f"SELECT count(*), round(sum({column})) FROM {name}").fetchone() for name in (table, f"v_{table}")]
+        assert sums[0] == sums[1], table
+
+
+def test_contracts_have_the_budget_line_of_their_own_day(database):
+    """In 2020 the contracts are of 29 March and the budget of 17 August: the numbers of the lines do not match."""
+    assert database.execute("SELECT DISTINCT contract_year FROM v_state_contract WHERE group_code IS NULL").fetchall() == [(2020,)]
+    assert database.execute("""SELECT count(*) FROM v_state_contract_year
+        WHERE abs(paid_amd - paid_health_amd - paid_education_amd - paid_other_amd - paid_unknown_amd) > 1""").fetchone() == (0,)
+
+
 def test_no_failed_checks(database):
     assert database.execute("SELECT check_name, details FROM qc_summary WHERE status = 'ERROR'").fetchall() == []
 

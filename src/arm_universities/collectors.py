@@ -8,11 +8,15 @@ import csv
 import io
 import json
 import re
+import tempfile
 import zipfile
+from datetime import date
 
+import duckdb
 from lxml import html
 
-from .parsers.common import read_reference
+from .parsers import contracts
+from .parsers.common import name_key, read_reference
 from .utils import clean_text
 
 HY_COOKIE = {"Cookie": ".AspNetCore.Culture=c%3Dhy-AM%7Cuic%3Dhy-AM"}
@@ -131,7 +135,35 @@ def collect_cordis(client, document: dict) -> bytes:
     return to_json(cordis_extract(client.get(document["url"]).content))
 
 
-COLLECTORS = {"register": collect_register, "ror": collect_ror, "openalex": collect_openalex, "cordis": collect_cordis}
+def university_names(source: str) -> dict[str, str]:
+    return {name_key(row["name_source"]): row["university_id"] for row in read_reference("aliases.csv") if row["source"] == source}
+
+
+def egov_extract(archive: bytes) -> list[dict]:
+    """Contracts with universities and the lines of the budget that pay for them, from the release of arm-egov-budget.
+
+    The numbers of the lines hold only within one day: in 2020 the contracts and the budget were published as of different days
+    and the same numbers mean other lines, so those contracts stay without a line.
+    """
+    names = ("v_procurement_contract", "v_budget_allocation")
+    universities = university_names("egov")
+    with zipfile.ZipFile(io.BytesIO(archive)) as package, tempfile.TemporaryDirectory() as folder, duckdb.connect() as connection:
+        tables = [package.extract(member, folder) for name in names for member in package.namelist() if member.endswith(f"/{name}.parquet")]
+        fields = [f"c.{field}" for field in contracts.CONTRACT] + [f"b.{field}" for field in contracts.PURPOSE]
+        rows = connection.execute(f"""SELECT {", ".join(fields)} FROM read_parquet(?) c
+            LEFT JOIN read_parquet(?) b USING (budget_year, contract_group_id, snapshot_date) ORDER BY c.budget_year, c.contract_number, c.row_num""", tables).fetchall()
+    result = [dict(zip(contracts.CONTRACT + contracts.PURPOSE, row)) for row in rows]
+    result = [record for record in result if contracts.wanted(record["beneficiary_name_hy"], universities)]
+    if not result:
+        raise ValueError("The archive has no contracts with universities")
+    return [{field: value.isoformat() if isinstance(value, date) else value for field, value in record.items()} for record in result]
+
+
+def collect_egov(client, document: dict) -> bytes:
+    return to_json(egov_extract(client.get(document["url"]).content))
+
+
+COLLECTORS = {"egov": collect_egov, "register": collect_register, "ror": collect_ror, "openalex": collect_openalex, "cordis": collect_cordis}
 
 
 def link_matches(pattern: str, url: str, title: str | None) -> bool:
