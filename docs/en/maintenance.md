@@ -23,6 +23,8 @@ make snapshot
 
 A figure of a new report is a new line of `data/reference/report_figures.csv`: the file name, the page counted from the first page of the PDF, the quote exactly as the text of the page gives it, and the position of the number in the quote. A new university gets a line in `universities.csv`, and its name in the register or in CORDIS a line in `aliases.csv`; an unknown name stops the build. A new report with a fixed address is added to `DOCUMENTS` in `config.py`.
 
+Decrees on free places come out between March and June, three a year: bachelor's, master's, postgraduate. Find them on [arlis.am](https://www.arlis.am/) by the words of the title and add the number of the act, the level, the year, the number and the date of the decree to `DECREES` in `config.py`. If the page has no tables, the annexes are PDF files: add them to `DECREE_ANNEXES`. A new name of a university gets a line with the source `decree` in `aliases.csv`; contractors of the interactive budget have the source `egov` and are looked for again only by `make fetch`. `v_state_contract` with an empty `university_id` shows the names to look at.
+
 `LayoutError` names the file and the page. Look at them, add the narrowest rule or a new module in `src/arm_universities/parsers/` and a test with a small synthetic text in `tests/test_parsers.py`. Then rebuild the whole database and compare several values with the source.
 
 A document that a site refuses to give to the collector is not downloaded in another way: list it in [sources](sources.md).

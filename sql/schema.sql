@@ -151,7 +151,7 @@ CREATE TABLE dim_university_alias (
     PRIMARY KEY (source, name_source)
 );
 COMMENT ON TABLE dim_university_alias IS 'Names of the universities in the sources that have no common identifier.';
-COMMENT ON COLUMN dim_university_alias.source IS 'Source of the name: anqa or cordis.';
+COMMENT ON COLUMN dim_university_alias.source IS 'Source of the name: anqa, cordis, decree (annexes on free places) or egov (interactive budget). Names of decree and egov are compared by their letters and digits only.';
 COMMENT ON COLUMN dim_university_alias.name_source IS 'Name as published, misprints included.';
 COMMENT ON COLUMN dim_university_alias.university_id IS 'University.';
 
@@ -184,8 +184,8 @@ CREATE TABLE dim_category (
     territory_code VARCHAR,
     PRIMARY KEY (dimension, code)
 );
-COMMENT ON TABLE dim_category IS 'Codes of the breakdowns of observations and of the decisions on accreditation.';
-COMMENT ON COLUMN dim_category.dimension IS 'scope, education_level, study_form, sex, citizenship, period_type, accreditation_type or decision.';
+COMMENT ON TABLE dim_category IS 'Codes of the breakdowns of observations, free places and contracts and of the decisions on accreditation.';
+COMMENT ON COLUMN dim_category.dimension IS 'scope, education_level, study_form, sex, citizenship, period_type, accreditation_type, decision, place_type or budget_group.';
 COMMENT ON COLUMN dim_category.code IS 'Code used in the data.';
 COMMENT ON COLUMN dim_category.name_hy IS 'Name in Armenian.';
 COMMENT ON COLUMN dim_category.name_en IS 'Name in English.';
@@ -351,6 +351,154 @@ COMMENT ON COLUMN eu_participation.ec_contribution_eur IS 'Contribution of the E
 COMMENT ON COLUMN eu_participation.net_ec_contribution_eur IS 'Contribution that stays with this participant in euro.';
 COMMENT ON COLUMN eu_participation.total_cost_eur IS 'Cost of the participant in euro.';
 COMMENT ON COLUMN eu_participation.has_left IS 'TRUE when the participation has ended before the project.';
+
+CREATE TABLE state_place (
+    file_id VARCHAR NOT NULL,
+    place_no INTEGER NOT NULL,
+    table_no INTEGER NOT NULL,
+    university_id VARCHAR,
+    name_source VARCHAR NOT NULL,
+    scope VARCHAR NOT NULL,
+    place_type VARCHAR NOT NULL,
+    education_level VARCHAR NOT NULL,
+    study_form VARCHAR NOT NULL,
+    period_start DATE NOT NULL,
+    period_end DATE NOT NULL,
+    places INTEGER NOT NULL,
+    places_targeted INTEGER,
+    is_sum_of_programmes BOOLEAN NOT NULL,
+    PRIMARY KEY (file_id, place_no)
+);
+COMMENT ON TABLE state_place IS 'Places with tuition paid by the state (free places) for the admission of one academic year: every institution or branch in the annexes of the decrees of the Government.';
+COMMENT ON COLUMN state_place.file_id IS 'Decree or annex, see meta_file.';
+COMMENT ON COLUMN state_place.place_no IS 'Number of the institution in the file, in the order of the text.';
+COMMENT ON COLUMN state_place.table_no IS 'Number of the table in the file.';
+COMMENT ON COLUMN state_place.university_id IS 'University, NULL for research institutes and for places not divided between universities.';
+COMMENT ON COLUMN state_place.name_source IS 'Name as printed in the decree.';
+COMMENT ON COLUMN state_place.scope IS 'whole: the university has no line for a branch in the same table. main: its branches have their own lines. branch_*: a branch. See dim_category.';
+COMMENT ON COLUMN state_place.place_type IS 'What the places are for, see dim_category: regular, ararat, artsakh, military, undivided.';
+COMMENT ON COLUMN state_place.education_level IS 'bachelor: the decree on bachelor''s, continuous and integrated programmes, so the places for doctors are here too. master, postgraduate: see dim_category.';
+COMMENT ON COLUMN state_place.study_form IS 'full_time or part_time. Only postgraduate places exist in part-time form.';
+COMMENT ON COLUMN state_place.period_start IS 'First day of the academic year of the admission: 1 September.';
+COMMENT ON COLUMN state_place.period_end IS 'Last day of the academic year of the admission: 31 August.';
+COMMENT ON COLUMN state_place.places IS 'Number of places as printed in the line of the institution.';
+COMMENT ON COLUMN state_place.places_targeted IS 'Of which targeted places. NULL: not printed.';
+COMMENT ON COLUMN state_place.is_sum_of_programmes IS 'The decree prints no number for the institution and places is the sum of its programmes.';
+
+CREATE TABLE state_place_programme (
+    file_id VARCHAR NOT NULL,
+    place_no INTEGER NOT NULL,
+    programme_no INTEGER NOT NULL,
+    speciality_code VARCHAR NOT NULL,
+    speciality_source VARCHAR NOT NULL,
+    speciality_hy VARCHAR,
+    speciality_en VARCHAR,
+    speciality_ru VARCHAR,
+    programme_code VARCHAR,
+    programme_source VARCHAR,
+    programme_hy VARCHAR,
+    programme_en VARCHAR,
+    programme_ru VARCHAR,
+    places INTEGER NOT NULL,
+    places_targeted INTEGER,
+    parts_source VARCHAR,
+    is_sum_of_parts BOOLEAN NOT NULL,
+    PRIMARY KEY (file_id, place_no, programme_no)
+);
+COMMENT ON TABLE state_place_programme IS 'Free places of the institutions of state_place by speciality and programme.';
+COMMENT ON COLUMN state_place_programme.file_id IS 'Decree or annex, see meta_file.';
+COMMENT ON COLUMN state_place_programme.place_no IS 'Institution, see state_place.';
+COMMENT ON COLUMN state_place_programme.programme_no IS 'Number of the line of the institution.';
+COMMENT ON COLUMN state_place_programme.speciality_code IS 'Code of the speciality as printed. The last digit is the level: 6 bachelor''s, 7 master''s or integrated. Postgraduate specialities have codes of the list of scientific specialities.';
+COMMENT ON COLUMN state_place_programme.speciality_source IS 'Name of the speciality as printed.';
+COMMENT ON COLUMN state_place_programme.speciality_hy IS 'Name of the speciality in Armenian.';
+COMMENT ON COLUMN state_place_programme.speciality_en IS 'Name of the speciality in English.';
+COMMENT ON COLUMN state_place_programme.speciality_ru IS 'Name of the speciality in Russian.';
+COMMENT ON COLUMN state_place_programme.programme_code IS 'Code of the programme as printed. NULL: the decree gives the places by speciality only or prints no code.';
+COMMENT ON COLUMN state_place_programme.programme_source IS 'Name of the programme as printed.';
+COMMENT ON COLUMN state_place_programme.programme_hy IS 'Name of the programme in Armenian.';
+COMMENT ON COLUMN state_place_programme.programme_en IS 'Name of the programme in English.';
+COMMENT ON COLUMN state_place_programme.programme_ru IS 'Name of the programme in Russian.';
+COMMENT ON COLUMN state_place_programme.places IS 'Number of places as printed.';
+COMMENT ON COLUMN state_place_programme.places_targeted IS 'Of which targeted places. NULL: not printed.';
+COMMENT ON COLUMN state_place_programme.parts_source IS 'Languages, instruments or sports of the programme with their numbers of places, in Armenian as printed.';
+COMMENT ON COLUMN state_place_programme.is_sum_of_parts IS 'The decree prints numbers only for the parts of the programme and places is their sum.';
+
+CREATE TABLE state_place_total (
+    file_id VARCHAR NOT NULL,
+    table_no INTEGER NOT NULL,
+    places INTEGER NOT NULL,
+    places_part_time INTEGER,
+    places_targeted INTEGER,
+    PRIMARY KEY (file_id, table_no)
+);
+COMMENT ON TABLE state_place_total IS 'Totals printed in the tables of the decrees, for the check of state_place.';
+COMMENT ON COLUMN state_place_total.file_id IS 'Decree or annex, see meta_file.';
+COMMENT ON COLUMN state_place_total.table_no IS 'Number of the table in the file.';
+COMMENT ON COLUMN state_place_total.places IS 'Printed total of places. In the postgraduate decrees: full-time places.';
+COMMENT ON COLUMN state_place_total.places_part_time IS 'Printed total of part-time places.';
+COMMENT ON COLUMN state_place_total.places_targeted IS 'Printed total of targeted places.';
+
+CREATE TABLE state_contract (
+    file_id VARCHAR NOT NULL,
+    page_year INTEGER NOT NULL,
+    contract_number VARCHAR NOT NULL,
+    contract_group_id VARCHAR NOT NULL,
+    reference_number VARCHAR,
+    university_id VARCHAR,
+    name_source VARCHAR NOT NULL,
+    contract_amd DOUBLE NOT NULL,
+    paid_amd DOUBLE NOT NULL,
+    advance_amd DOUBLE,
+    paid_advance_amd DOUBLE,
+    start_date DATE,
+    end_date DATE,
+    snapshot_date DATE NOT NULL,
+    group_code VARCHAR,
+    subgroup_code VARCHAR,
+    class_code VARCHAR,
+    program_code VARCHAR,
+    group_name_hy VARCHAR,
+    group_name_en VARCHAR,
+    group_name_ru VARCHAR,
+    ministry_name_hy VARCHAR,
+    ministry_name_en VARCHAR,
+    ministry_name_ru VARCHAR,
+    item_code VARCHAR,
+    item_name_hy VARCHAR,
+    item_name_en VARCHAR,
+    item_name_ru VARCHAR,
+    PRIMARY KEY (file_id, page_year, contract_number)
+);
+COMMENT ON TABLE state_contract IS 'Contracts of state bodies with universities from the interactive budget of the Government, with the line of the state budget that pays for them.';
+COMMENT ON COLUMN state_contract.file_id IS 'Source file, see meta_file.';
+COMMENT ON COLUMN state_contract.page_year IS 'Year in the heading of the page of the interactive budget. The page of 2026 shows the contracts of 2025, use the year of snapshot_date.';
+COMMENT ON COLUMN state_contract.contract_number IS 'Number of the contract in the treasury system.';
+COMMENT ON COLUMN state_contract.contract_group_id IS 'Line of the budget to which the contract belongs, within page_year.';
+COMMENT ON COLUMN state_contract.reference_number IS 'Number given to the contract by the state body.';
+COMMENT ON COLUMN state_contract.university_id IS 'University, NULL for a contractor with the word university in its name that is not in dim_university.';
+COMMENT ON COLUMN state_contract.name_source IS 'Name of the contractor as published, often cut after about 40 characters and broken by spaces.';
+COMMENT ON COLUMN state_contract.contract_amd IS 'Value of the contract, drams.';
+COMMENT ON COLUMN state_contract.paid_amd IS 'Paid by snapshot_date, drams.';
+COMMENT ON COLUMN state_contract.advance_amd IS 'Advance under the contract, drams.';
+COMMENT ON COLUMN state_contract.paid_advance_amd IS 'Advance paid by snapshot_date, drams.';
+COMMENT ON COLUMN state_contract.start_date IS 'First day of the contract.';
+COMMENT ON COLUMN state_contract.end_date IS 'Last day of the contract.';
+COMMENT ON COLUMN state_contract.snapshot_date IS 'Day on which the state of the contracts is shown.';
+COMMENT ON COLUMN state_contract.group_code IS 'Division of the functional classification of the budget, see dim_category (budget_group). NULL with all the columns below: the source shows the contracts and the budget of the year as of different days and the line is not known (2020).';
+COMMENT ON COLUMN state_contract.subgroup_code IS 'Group of the functional classification.';
+COMMENT ON COLUMN state_contract.class_code IS 'Class of the functional classification.';
+COMMENT ON COLUMN state_contract.program_code IS 'Code of the budget programme within the class.';
+COMMENT ON COLUMN state_contract.group_name_hy IS 'What the budget line pays for, in Armenian as published.';
+COMMENT ON COLUMN state_contract.group_name_en IS 'What the budget line pays for, in English, translation of the project arm-egov-budget.';
+COMMENT ON COLUMN state_contract.group_name_ru IS 'What the budget line pays for, in Russian, translation of the project arm-egov-budget.';
+COMMENT ON COLUMN state_contract.ministry_name_hy IS 'State body that pays, in Armenian as published.';
+COMMENT ON COLUMN state_contract.ministry_name_en IS 'State body that pays, in English.';
+COMMENT ON COLUMN state_contract.ministry_name_ru IS 'State body that pays, in Russian.';
+COMMENT ON COLUMN state_contract.item_code IS 'Code of the economic classification.';
+COMMENT ON COLUMN state_contract.item_name_hy IS 'Kind of expenditure, in Armenian as published.';
+COMMENT ON COLUMN state_contract.item_name_en IS 'Kind of expenditure, in English.';
+COMMENT ON COLUMN state_contract.item_name_ru IS 'Kind of expenditure, in Russian.';
 
 CREATE TABLE translation (
     source_text VARCHAR PRIMARY KEY,

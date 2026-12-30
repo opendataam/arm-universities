@@ -4,6 +4,9 @@ scope,without_college,Առանց քոլեջի,Without the college,Без кол�
 scope,main,Մայր բուհ՝ առանց մասնաճյուղերի,"Main campus, without branches",Головной вуз без филиалов,
 scope,branch_gyumri,Գյումրու մասնաճյուղ,Gyumri branch,Гюмрийский филиал,AM-SH.city.gyumri
 scope,branch_dilijan,Դիլիջանի ստորաբաժանում,Dilijan division,Дилижанское подразделение,AM-TV.city.dilijan
+scope,branch_ijevan,Իջևանի մասնաճյուղ,Ijevan branch,Иджеванский филиал,AM-TV.city.ijevan
+scope,branch_vanadzor,Վանաձորի մասնաճյուղ,Vanadzor branch,Ванадзорский филиал,AM-LO.city.vanadzor
+scope,branch_kapan,Կապանի մասնաճյուղ,Kapan branch,Капанский филиал,AM-SU.city.kapan
 scope,branch_yeghegnadzor,Եղեգնաձորի մասնաճյուղ,Yeghegnadzor branch,Ехегнадзорский филиал,AM-VD.city.yeghegnadzor
 scope,college,Քոլեջ,College,Колледж,
 scope,unspecified,Աղբյուրը չի նշում,Not stated in the source,В источнике не указано,
@@ -28,8 +31,24 @@ period_type,month,Ամիս,Month,Месяц,
 period_type,semester,Կիսամյակ,Semester,Семестр,
 period_type,academic_year,Ուսումնական տարի,Academic year,Учебный год,
 period_type,year,Տարի,Calendar year,Календарный год,
+place_type,regular,Ընդհանուր տեղեր,General places,Общие места,
+place_type,ararat,«Արարատյան բակալավրիատ» ավարտածների համար,For graduates of the Ararat Baccalaureate,Для окончивших «Араратский бакалавриат»,
+place_type,artsakh,Լեռնային Ղարաբաղին հատկացված նպատակային տեղեր,Targeted places for Nagorno-Karabakh,Целевые места для Нагорного Карабаха,
+place_type,military,Բժիշկների պատրաստում զինված ուժերի համար,Training of doctors for the armed forces,Подготовка врачей для вооружённых сил,
+place_type,undivided,Բուհերի միջև չբաշխված տեղեր,Not divided between universities,Не распределены между вузами,
 accreditation_type,institutional,Ինստիտուցիոնալ,Institutional,Институциональная,
 accreditation_type,programme,Ծրագրային,Programme,Программная,
 decision,positive,Հավատարմագրված է,Accredited,Аккредитован,
 decision,conditional,Հավատարմագրված է պայմանով,Accredited with conditions,Аккредитован с условиями,
 decision,negative,Հավատարմագրումը մերժված է,Accreditation refused,В аккредитации отказано,
+budget_group,1,Ընդհանուր բնույթի հանրային ծառայություններ,General public services,Государственные услуги общего характера,
+budget_group,2,Պաշտպանություն,Defence,Оборона,
+budget_group,3,"Հասարակական կարգ, անվտանգություն և դատական գործունեություն","Public order, safety and courts","Общественный порядок, безопасность и судебная деятельность",
+budget_group,4,Տնտեսական հարաբերություններ,Economic affairs,Экономические отношения,
+budget_group,5,Շրջակա միջավայրի պաշտպանություն,Environmental protection,Охрана окружающей среды,
+budget_group,6,Բնակարանային շինարարություն և կոմունալ ծառայություններ,Housing and community amenities,Жилищное строительство и коммунальные услуги,
+budget_group,7,Առողջապահություն,Health,Здравоохранение,
+budget_group,8,"Հանգիստ, մշակույթ և կրոն","Recreation, culture and religion","Отдых, культура и религия",
+budget_group,9,Կրթություն,Education,Образование,
+budget_group,10,Սոցիալական պաշտպանություն,Social protection,Социальная защита,
+budget_group,11,Հիմնական բաժիններին չդասվող պահուստային ֆոնդեր,Reserve funds,Резервные фонды,

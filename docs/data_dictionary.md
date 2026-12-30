@@ -6,7 +6,7 @@ Generated from the database by `make docs`; do not edit.
 
 ### `meta_document`
 
-Table, 34 rows. Source documents. One row is one address.
+Table, 58 rows. Source documents. One row is one address.
 
 | column | type | description |
 |---|---|---|
@@ -27,7 +27,7 @@ Table, 34 rows. Source documents. One row is one address.
 
 ### `meta_document_file`
 
-Table, 34 rows. Editions: the files found under the address of a document over time.
+Table, 58 rows. Editions: the files found under the address of a document over time.
 
 | column | type | description |
 |---|---|---|
@@ -38,7 +38,7 @@ Table, 34 rows. Editions: the files found under the address of a document over t
 
 ### `meta_file`
 
-Table, 34 rows. Distinct downloaded files. One row is one content.
+Table, 58 rows. Distinct downloaded files. One row is one content.
 
 | column | type | description |
 |---|---|---|
@@ -79,11 +79,11 @@ Table, 2 rows. Pages of the source site from which the documents were collected.
 
 ### `dim_category`
 
-Table, 34 rows. Codes of the breakdowns of observations and of the decisions on accreditation.
+Table, 53 rows. Codes of the breakdowns of observations, free places and contracts and of the decisions on accreditation.
 
 | column | type | description |
 |---|---|---|
-| `dimension` | VARCHAR | scope, education_level, study_form, sex, citizenship, period_type, accreditation_type or decision. |
+| `dimension` | VARCHAR | scope, education_level, study_form, sex, citizenship, period_type, accreditation_type, decision, place_type or budget_group. |
 | `code` | VARCHAR | Code used in the data. |
 | `name_hy` | VARCHAR | Name in Armenian. |
 | `name_en` | VARCHAR | Name in English. |
@@ -107,7 +107,7 @@ Table, 11 rows. Indicators of the universities.
 
 ### `dim_territory`
 
-Table, 7 rows. Cities of the universities and their branches, with the codes of arm-territories.
+Table, 9 rows. Cities of the universities and their branches, with the codes of arm-territories.
 
 | column | type | description |
 |---|---|---|
@@ -130,7 +130,7 @@ Table, 2 rows. Units of measure.
 
 ### `dim_university`
 
-Table, 46 rows. Universities and other institutions of higher education, closed and renamed ones included.
+Table, 47 rows. Universities and other institutions of higher education, closed and renamed ones included.
 
 | column | type | description |
 |---|---|---|
@@ -147,11 +147,11 @@ Table, 46 rows. Universities and other institutions of higher education, closed 
 
 ### `dim_university_alias`
 
-Table, 45 rows. Names of the universities in the sources that have no common identifier.
+Table, 218 rows. Names of the universities in the sources that have no common identifier.
 
 | column | type | description |
 |---|---|---|
-| `source` | VARCHAR | Source of the name: anqa or cordis. |
+| `source` | VARCHAR | Source of the name: anqa, cordis, decree (annexes on free places) or egov (interactive budget). Names of decree and egov are compared by their letters and digits only. |
 | `name_source` | VARCHAR | Name as published, misprints included. |
 | `university_id` | VARCHAR | University. |
 
@@ -256,11 +256,103 @@ Table, 1,917 rows. Published figures in long format. One row is one number of on
 | `is_approximate` | BOOLEAN | TRUE when the source gives a rounded number. |
 | `note` | VARCHAR | What to know about this number, in English. |
 
+### `state_contract`
+
+Table, 809 rows. Contracts of state bodies with universities from the interactive budget of the Government, with the line of the state budget that pays for them.
+
+| column | type | description |
+|---|---|---|
+| `file_id` | VARCHAR | Source file, see meta_file. |
+| `page_year` | INTEGER | Year in the heading of the page of the interactive budget. The page of 2026 shows the contracts of 2025, use the year of snapshot_date. |
+| `contract_number` | VARCHAR | Number of the contract in the treasury system. |
+| `contract_group_id` | VARCHAR | Line of the budget to which the contract belongs, within page_year. |
+| `reference_number` | VARCHAR | Number given to the contract by the state body. |
+| `university_id` | VARCHAR | University, NULL for a contractor with the word university in its name that is not in dim_university. |
+| `name_source` | VARCHAR | Name of the contractor as published, often cut after about 40 characters and broken by spaces. |
+| `contract_amd` | DOUBLE | Value of the contract, drams. |
+| `paid_amd` | DOUBLE | Paid by snapshot_date, drams. |
+| `advance_amd` | DOUBLE | Advance under the contract, drams. |
+| `paid_advance_amd` | DOUBLE | Advance paid by snapshot_date, drams. |
+| `start_date` | DATE | First day of the contract. |
+| `end_date` | DATE | Last day of the contract. |
+| `snapshot_date` | DATE | Day on which the state of the contracts is shown. |
+| `group_code` | VARCHAR | Division of the functional classification of the budget, see dim_category (budget_group). NULL with all the columns below: the source shows the contracts and the budget of the year as of different days and the line is not known (2020). |
+| `subgroup_code` | VARCHAR | Group of the functional classification. |
+| `class_code` | VARCHAR | Class of the functional classification. |
+| `program_code` | VARCHAR | Code of the budget programme within the class. |
+| `group_name_hy` | VARCHAR | What the budget line pays for, in Armenian as published. |
+| `group_name_en` | VARCHAR | What the budget line pays for, in English, translation of the project arm-egov-budget. |
+| `group_name_ru` | VARCHAR | What the budget line pays for, in Russian, translation of the project arm-egov-budget. |
+| `ministry_name_hy` | VARCHAR | State body that pays, in Armenian as published. |
+| `ministry_name_en` | VARCHAR | State body that pays, in English. |
+| `ministry_name_ru` | VARCHAR | State body that pays, in Russian. |
+| `item_code` | VARCHAR | Code of the economic classification. |
+| `item_name_hy` | VARCHAR | Kind of expenditure, in Armenian as published. |
+| `item_name_en` | VARCHAR | Kind of expenditure, in English. |
+| `item_name_ru` | VARCHAR | Kind of expenditure, in Russian. |
+
+### `state_place`
+
+Table, 772 rows. Places with tuition paid by the state (free places) for the admission of one academic year: every institution or branch in the annexes of the decrees of the Government.
+
+| column | type | description |
+|---|---|---|
+| `file_id` | VARCHAR | Decree or annex, see meta_file. |
+| `place_no` | INTEGER | Number of the institution in the file, in the order of the text. |
+| `table_no` | INTEGER | Number of the table in the file. |
+| `university_id` | VARCHAR | University, NULL for research institutes and for places not divided between universities. |
+| `name_source` | VARCHAR | Name as printed in the decree. |
+| `scope` | VARCHAR | whole: the university has no line for a branch in the same table. main: its branches have their own lines. branch_*: a branch. See dim_category. |
+| `place_type` | VARCHAR | What the places are for, see dim_category: regular, ararat, artsakh, military, undivided. |
+| `education_level` | VARCHAR | bachelor: the decree on bachelor's, continuous and integrated programmes, so the places for doctors are here too. master, postgraduate: see dim_category. |
+| `study_form` | VARCHAR | full_time or part_time. Only postgraduate places exist in part-time form. |
+| `period_start` | DATE | First day of the academic year of the admission: 1 September. |
+| `period_end` | DATE | Last day of the academic year of the admission: 31 August. |
+| `places` | INTEGER | Number of places as printed in the line of the institution. |
+| `places_targeted` | INTEGER | Of which targeted places. NULL: not printed. |
+| `is_sum_of_programmes` | BOOLEAN | The decree prints no number for the institution and places is the sum of its programmes. |
+
+### `state_place_programme`
+
+Table, 5,040 rows. Free places of the institutions of state_place by speciality and programme.
+
+| column | type | description |
+|---|---|---|
+| `file_id` | VARCHAR | Decree or annex, see meta_file. |
+| `place_no` | INTEGER | Institution, see state_place. |
+| `programme_no` | INTEGER | Number of the line of the institution. |
+| `speciality_code` | VARCHAR | Code of the speciality as printed. The last digit is the level: 6 bachelor's, 7 master's or integrated. Postgraduate specialities have codes of the list of scientific specialities. |
+| `speciality_source` | VARCHAR | Name of the speciality as printed. |
+| `speciality_hy` | VARCHAR | Name of the speciality in Armenian. |
+| `speciality_en` | VARCHAR | Name of the speciality in English. |
+| `speciality_ru` | VARCHAR | Name of the speciality in Russian. |
+| `programme_code` | VARCHAR | Code of the programme as printed. NULL: the decree gives the places by speciality only or prints no code. |
+| `programme_source` | VARCHAR | Name of the programme as printed. |
+| `programme_hy` | VARCHAR | Name of the programme in Armenian. |
+| `programme_en` | VARCHAR | Name of the programme in English. |
+| `programme_ru` | VARCHAR | Name of the programme in Russian. |
+| `places` | INTEGER | Number of places as printed. |
+| `places_targeted` | INTEGER | Of which targeted places. NULL: not printed. |
+| `parts_source` | VARCHAR | Languages, instruments or sports of the programme with their numbers of places, in Armenian as printed. |
+| `is_sum_of_parts` | BOOLEAN | The decree prints numbers only for the parts of the programme and places is their sum. |
+
+### `state_place_total`
+
+Table, 44 rows. Totals printed in the tables of the decrees, for the check of state_place.
+
+| column | type | description |
+|---|---|---|
+| `file_id` | VARCHAR | Decree or annex, see meta_file. |
+| `table_no` | INTEGER | Number of the table in the file. |
+| `places` | INTEGER | Printed total of places. In the postgraduate decrees: full-time places. |
+| `places_part_time` | INTEGER | Printed total of part-time places. |
+| `places_targeted` | INTEGER | Printed total of targeted places. |
+
 ## Translations
 
 ### `translation`
 
-Table, 133 rows. Translation memory used by the dimensions and titles.
+Table, 821 rows. Translation memory used by the dimensions and titles.
 
 | column | type | description |
 |---|---|---|
@@ -276,7 +368,7 @@ Table, 133 rows. Translation memory used by the dimensions and titles.
 
 ### `qc_summary`
 
-Table, 18 rows. Results of the quality checks of the build.
+Table, 26 rows. Results of the quality checks of the build.
 
 | column | type | description |
 |---|---|---|
@@ -426,7 +518,7 @@ View, 1,887 rows. One current value per university, indicator, breakdown and per
 
 ### `v_sources`
 
-View, 34 rows. Inventory of the sources: every edition of every document with its publisher, address, size and checksum.
+View, 58 rows. Inventory of the sources: every edition of every document with its publisher, address, size and checksum.
 
 | column | type | description |
 |---|---|---|
@@ -451,6 +543,145 @@ View, 34 rows. Inventory of the sources: every edition of every document with it
 | `local_path` | VARCHAR |  |
 | `n_records` | BIGINT |  |
 
+### `v_state_contract`
+
+View, 809 rows. State contracts with universities and their purpose. Most of the money pays for medical services and for schools at the universities, not for the teaching of students: look at budget_group and purpose.
+
+| column | type | description |
+|---|---|---|
+| `university_id` | VARCHAR |  |
+| `university_hy` | VARCHAR |  |
+| `university_en` | VARCHAR |  |
+| `university_ru` | VARCHAR |  |
+| `name_source` | VARCHAR |  |
+| `contract_year` | BIGINT |  |
+| `snapshot_date` | DATE |  |
+| `is_year_complete` | BOOLEAN |  |
+| `contract_number` | VARCHAR |  |
+| `contract_amd` | DOUBLE |  |
+| `paid_amd` | DOUBLE |  |
+| `start_date` | DATE |  |
+| `end_date` | DATE |  |
+| `group_code` | VARCHAR |  |
+| `budget_group_hy` | VARCHAR |  |
+| `budget_group_en` | VARCHAR |  |
+| `budget_group_ru` | VARCHAR |  |
+| `subgroup_code` | VARCHAR |  |
+| `purpose_hy` | VARCHAR |  |
+| `purpose_en` | VARCHAR |  |
+| `purpose_ru` | VARCHAR |  |
+| `ministry_hy` | VARCHAR |  |
+| `ministry_en` | VARCHAR |  |
+| `ministry_ru` | VARCHAR |  |
+| `item_hy` | VARCHAR |  |
+| `item_en` | VARCHAR |  |
+| `item_ru` | VARCHAR |  |
+| `source_url` | VARCHAR |  |
+| `page_year` | INTEGER |  |
+| `file_id` | VARCHAR |  |
+
+### `v_state_contract_year`
+
+View, 111 rows. State contracts of a university in one year: number, value and payments by division of the budget, unknown where the source does not tell the line of the budget (2020). A year without a row: no contracts found, or no data of the year (2018).
+
+| column | type | description |
+|---|---|---|
+| `university_id` | VARCHAR |  |
+| `university_hy` | VARCHAR |  |
+| `university_en` | VARCHAR |  |
+| `university_ru` | VARCHAR |  |
+| `contract_year` | BIGINT |  |
+| `is_year_complete` | BOOLEAN |  |
+| `snapshot_date` | DATE |  |
+| `n_contracts` | BIGINT |  |
+| `contract_amd` | DOUBLE |  |
+| `paid_amd` | DOUBLE |  |
+| `paid_health_amd` | DOUBLE |  |
+| `paid_education_amd` | DOUBLE |  |
+| `paid_other_amd` | DOUBLE |  |
+| `paid_unknown_amd` | DOUBLE |  |
+
+### `v_state_place`
+
+View, 772 rows. Free places by institution, branch, level, form and purpose, with names in three languages and the address of the decree.
+
+| column | type | description |
+|---|---|---|
+| `university_id` | VARCHAR |  |
+| `university_hy` | VARCHAR |  |
+| `university_en` | VARCHAR |  |
+| `university_ru` | VARCHAR |  |
+| `name_source` | VARCHAR |  |
+| `scope` | VARCHAR |  |
+| `scope_hy` | VARCHAR |  |
+| `scope_en` | VARCHAR |  |
+| `scope_ru` | VARCHAR |  |
+| `place_type` | VARCHAR |  |
+| `place_type_hy` | VARCHAR |  |
+| `place_type_en` | VARCHAR |  |
+| `place_type_ru` | VARCHAR |  |
+| `education_level` | VARCHAR |  |
+| `study_form` | VARCHAR |  |
+| `admission_year` | BIGINT |  |
+| `period_start` | DATE |  |
+| `period_end` | DATE |  |
+| `places` | INTEGER |  |
+| `places_targeted` | INTEGER |  |
+| `is_sum_of_programmes` | BOOLEAN |  |
+| `source_url` | VARCHAR |  |
+| `file_id` | VARCHAR |  |
+| `place_no` | INTEGER |  |
+
+### `v_state_place_programme`
+
+View, 5,040 rows. Free places by speciality and programme, with names in three languages and the address of the decree.
+
+| column | type | description |
+|---|---|---|
+| `university_id` | VARCHAR |  |
+| `university_hy` | VARCHAR |  |
+| `university_en` | VARCHAR |  |
+| `university_ru` | VARCHAR |  |
+| `name_source` | VARCHAR |  |
+| `scope` | VARCHAR |  |
+| `place_type` | VARCHAR |  |
+| `education_level` | VARCHAR |  |
+| `study_form` | VARCHAR |  |
+| `admission_year` | BIGINT |  |
+| `speciality_code` | VARCHAR |  |
+| `speciality_hy` | VARCHAR |  |
+| `speciality_en` | VARCHAR |  |
+| `speciality_ru` | VARCHAR |  |
+| `programme_code` | VARCHAR |  |
+| `programme_hy` | VARCHAR |  |
+| `programme_en` | VARCHAR |  |
+| `programme_ru` | VARCHAR |  |
+| `places` | INTEGER |  |
+| `places_targeted` | INTEGER |  |
+| `parts_source` | VARCHAR |  |
+| `source_url` | VARCHAR |  |
+| `file_id` | VARCHAR |  |
+| `place_no` | INTEGER |  |
+| `programme_no` | INTEGER |  |
+
+### `v_state_place_year`
+
+View, 185 rows. Free places of a university in the admission of one year, all branches and purposes together. Zero: the decrees of the year give the university no places of the level.
+
+| column | type | description |
+|---|---|---|
+| `university_id` | VARCHAR |  |
+| `university_hy` | VARCHAR |  |
+| `university_en` | VARCHAR |  |
+| `university_ru` | VARCHAR |  |
+| `admission_year` | BIGINT |  |
+| `places` | INTEGER |  |
+| `places_bachelor` | INTEGER |  |
+| `places_master` | INTEGER |  |
+| `places_postgraduate` | INTEGER |  |
+| `places_in_branches` | INTEGER |  |
+| `places_targeted` | INTEGER |  |
+
 ### `v_students`
 
 View, 35 rows. Number of students of a university by period: the published total, or the sum of the levels when the source prints no total. Look at period_type, scope and is_approximate before comparing universities.
@@ -472,7 +703,7 @@ View, 35 rows. Number of students of a university by period: the published total
 
 ### `v_translation_required`
 
-View, 133 rows. Published texts that must exist in three languages.
+View, 821 rows. Published texts that must exist in three languages.
 
 | column | type | description |
 |---|---|---|
@@ -480,7 +711,7 @@ View, 133 rows. Published texts that must exist in three languages.
 
 ### `v_university`
 
-View, 46 rows. Profile of every university in one row: identifiers, last institutional accreditation, last known number of students, publications of the last complete year, European projects.
+View, 47 rows. Profile of every university in one row: identifiers, last institutional accreditation, last known number of students, publications of the last complete year, European projects, free places of the last admission, state contracts of the last complete year.
 
 | column | type | description |
 |---|---|---|
@@ -511,3 +742,8 @@ View, 46 rows. Profile of every university in one row: identifiers, last institu
 | `works_year` | BIGINT |  |
 | `n_eu_projects` | BIGINT |  |
 | `eu_net_contribution_eur` | DOUBLE |  |
+| `state_places_year` | BIGINT |  |
+| `state_places` | INTEGER |  |
+| `state_contracts_year` | BIGINT |  |
+| `n_state_contracts` | BIGINT |  |
+| `state_contracts_paid_amd` | DOUBLE |  |

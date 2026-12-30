@@ -22,8 +22,11 @@ TEXT = {
         "terms": "## Terms of accreditation\n\nInstitutional accreditations that were valid on the day of the collection. "
                  "The register does not say whether an institution still works.",
         "projects": "## European research projects\n\nThe contribution that stays with the university itself, Horizon 2020 and Horizon Europe together.",
+        "places": "## Free places\n\nPlaces of one admission that the state pays for, all levels and branches together: what the decrees offer, not how many students were admitted.",
+        "contracts": "## State contracts\n\nPayments in million drams. Most of the health money goes to the Medical University for medical services, and most of the education money pays for school education. Contracts of 2020 have no purpose, and from 2024 the source shows few health contracts: see [data quality](data_quality.md).",
         "quality": "## Quality checks\n\n`WARN` marks a property of the source, explained in [data quality](data_quality.md).",
         "lineage": "## From a figure to the page of the source\n\nEvery figure of a report keeps the page and a quote.",
+        "t_places": "Free places by year of admission",
         "t_students": "Students", "t_women": "Women among the bachelor's students of the American University of Armenia, %",
         "t_works": "Works in OpenAlex by year", "t_works_top": "Works in OpenAlex in {year}", "t_terms": "Institutional accreditation is valid until",
         "t_projects": "Net contribution of the EU, thousand euros",
@@ -45,8 +48,11 @@ TEXT = {
         "terms": "## Հավատարմագրման ժամկետներ\n\nԻնստիտուցիոնալ հավատարմագրումներ, որոնք հավաքման օրը գործում էին։ "
                  "Գրանցամատյանը չի ասում՝ արդյոք հաստատությունը դեռ աշխատում է։",
         "projects": "## Եվրոպական գիտական նախագծեր\n\nՀենց համալսարանին մնացող գումարը՝ Horizon 2020 և Horizon Europe ծրագրերը միասին։",
+        "places": "## Անվճար տեղեր\n\nՄեկ ընդունելության տեղերը, որոնց վարձը վճարում է պետությունը՝ բոլոր մակարդակներն ու մասնաճյուղերը միասին։ Սա որոշումներով առաջարկված թիվն է, ոչ թե ընդունվածներինը։",
+        "contracts": "## Պետական պայմանագրեր\n\nՎճարումները՝ միլիոն դրամով։ Առողջապահության գումարի մեծ մասը ստանում է Բժշկական համալսարանը բժշկական ծառայությունների համար, իսկ կրթության գումարի մեծ մասով վճարվում է դպրոցական կրթությունը։ 2020 թվականի պայմանագրերը նպատակ չունեն, իսկ 2024 թվականից աղբյուրը քիչ առողջապահական պայմանագիր է ցույց տալիս, տե՛ս [տվյալների որակ](data_quality.md)։",
         "quality": "## Որակի ստուգումներ\n\n`WARN`-ը նշում է աղբյուրի առանձնահատկություն, որը բացատրված է [տվյալների որակ](data_quality.md) բաժնում։",
         "lineage": "## Թվից մինչև աղբյուրի էջը\n\nՀաշվետվության յուրաքանչյուր թիվ պահում է էջը և մեջբերումը։",
+        "t_places": "Անվճար տեղերն ըստ ընդունելության տարիների",
         "t_students": "Ուսանողներ", "t_women": "Կանայք Հայաստանի ամերիկյան համալսարանի բակալավրիատի ուսանողների մեջ, %",
         "t_works": "Աշխատանքները OpenAlex-ում ըստ տարիների", "t_works_top": "Աշխատանքները OpenAlex-ում, {year}",
         "t_terms": "Ինստիտուցիոնալ հավատարմագրումը գործում է մինչև", "t_projects": "ԵՄ զուտ ներդրումը, հազար եվրո",
@@ -67,8 +73,11 @@ TEXT = {
         "terms": "## Сроки аккредитации\n\nИнституциональные аккредитации, действовавшие в день сбора. "
                  "Реестр не говорит, работает ли учреждение до сих пор.",
         "projects": "## Европейские научные проекты\n\nДеньги, которые остаются у самого вуза, Horizon 2020 и Horizon Europe вместе.",
+        "places": "## Бесплатные места\n\nМеста одного приёма, которые оплачивает государство, все уровни и филиалы вместе: сколько выделено решениями, а не сколько студентов принято.",
+        "contracts": "## Государственные контракты\n\nВыплаты в миллионах драмов. Большую часть денег на здравоохранение получает Медицинский университет за медицинские услуги, а большая часть денег на образование оплачивает школьное обучение. У договоров 2020 года нет назначения, а с 2024 года источник показывает мало договоров здравоохранения: см. [качество данных](data_quality.md).",
         "quality": "## Проверки качества\n\n`WARN` отмечает особенность источника, она объяснена в разделе [качество данных](data_quality.md).",
         "lineage": "## От цифры к странице источника\n\nКаждая цифра из отчёта хранит страницу и цитату.",
+        "t_places": "Бесплатные места по годам приёма",
         "t_students": "Студенты", "t_women": "Женщины среди студентов бакалавриата Американского университета Армении, %",
         "t_works": "Работы в OpenAlex по годам", "t_works_top": "Работы в OpenAlex, {year}", "t_terms": "Институциональная аккредитация действует до",
         "t_projects": "Чистый вклад ЕС, тыс. евро",
@@ -106,7 +115,7 @@ def lines(frame, x, y, name, title):
     ax.grid(axis="y")
     ax.xaxis.set_major_locator(MaxNLocator(integer=True))
     if frame[name].nunique() > 1:
-        ax.legend(frameon=False, loc="upper left")
+        ax.legend(frameon=False, loc="upper left", bbox_to_anchor=(0, -0.08))
     fig.tight_layout()
     plt.show()
 
@@ -194,6 +203,29 @@ projects = query('''
 ''')
 bars(projects["name"], projects["amount"], "{t_projects}")
 projects"""
+PLACES = """\
+places = query('''
+    SELECT university_{lang} AS university, admission_year AS year, places
+    FROM v_state_place_year
+    WHERE university_id IN ('ysu', 'npua', 'anau')
+    ORDER BY list_position(['ysu', 'npua', 'anau'], university_id), year
+''')
+lines(places, "year", "places", "university", "{t_places}")
+query('''
+    SELECT university_{lang}, places, places_bachelor, places_master, places_postgraduate, places_in_branches, places_targeted
+    FROM v_state_place_year
+    WHERE admission_year = (SELECT max(admission_year) FROM v_state_place_year)
+    ORDER BY places DESC
+''')"""
+CONTRACTS = """\
+query('''
+    SELECT contract_year, bool_and(is_year_complete) AS is_year_complete, count(*) AS universities, sum(n_contracts)::INTEGER AS contracts,
+           round(sum(paid_amd) / 1e6) AS paid, round(sum(paid_health_amd) / 1e6) AS health, round(sum(paid_education_amd) / 1e6) AS education,
+           round(sum(paid_other_amd) / 1e6) AS other, round(sum(paid_unknown_amd) / 1e6) AS unknown
+    FROM v_state_contract_year
+    GROUP BY contract_year
+    ORDER BY contract_year
+''')"""
 QUALITY = "query('SELECT check_name, status, details FROM qc_summary ORDER BY status DESC, check_name')"
 LINEAGE = """\
 query('''
@@ -203,7 +235,7 @@ query('''
     ORDER BY period_start DESC, university_id, indicator_id LIMIT 5
 ''')"""
 SECTIONS = (("sources", SOURCES), ("profiles", PROFILES), ("students", STUDENTS), ("women", WOMEN), ("national", NATIONAL), ("works", WORKS),
-            ("works_top", WORKS_TOP), ("terms", TERMS), ("projects", PROJECTS), ("quality", QUALITY), ("lineage", LINEAGE))
+            ("works_top", WORKS_TOP), ("terms", TERMS), ("projects", PROJECTS), ("places", PLACES), ("contracts", CONTRACTS), ("quality", QUALITY), ("lineage", LINEAGE))
 
 
 def localized(code: str, lang: str) -> str:

@@ -1,6 +1,6 @@
 import pytest
 import requests
-from conftest import ENTRY, FILE_URL, figure, register_card, write_figures
+from conftest import DECREE_ROWS, ENTRY, FILE_URL, decree, figure, register_card, write_figures
 
 from arm_universities import build, catalog, config, docs, fetch, release, snapshot, translations
 from arm_universities.parsers.common import LayoutError
@@ -40,6 +40,8 @@ def test_from_the_sites_to_the_release(project, site, monkeypatch):
     assert rows("""SELECT is_accredited, accreditation_valid_to::VARCHAR, students, works, founded_year, website, n_eu_projects, eu_net_contribution_eur
         FROM v_university WHERE university_id = 'ysu'""") == [(True, "2030-09-30", 830, 10, 1919, "https://www.ysu.am", 1, 90.5)]
     assert rows("SELECT name_source, university_id FROM eu_participation ORDER BY 1") == [("INSTITUTE", None), ("YSU", "ysu")]
+    assert rows("SELECT state_places_year, state_places, state_contracts_year, state_contracts_paid_amd FROM v_university WHERE university_id = 'ysu'") == [
+        (2026, 16, 2024, 50.5)]
     assert rows("SELECT page, quote FROM observation WHERE quote IS NOT NULL AND value = 830") == [(1, "Ընդամենը 800 830")]
     assert rows("SELECT status FROM qc_summary WHERE check_name = 'translation_coverage'") == [("WARN",)]
 
@@ -70,6 +72,35 @@ def test_from_the_sites_to_the_release(project, site, monkeypatch):
     snapshot.clean()
     release.download(get=lambda url, **kwargs: Asset((config.RELEASE_DIR / url.rsplit("/", 1)[1]).read_bytes()))
     assert build.sha256_file(config.DUCKDB_PATH) == manifest["database"]["sha256"]
+
+
+def test_places_and_contracts(project, site):
+    collect(site)
+    build.build()
+    assert rows("SELECT university_id, scope, admission_year, places, places_targeted FROM v_state_place ORDER BY place_no") == [
+        ("ysu", "main", 2026, 12, 2), ("ysu", "branch_ijevan", 2026, 4, None)]
+    assert rows("SELECT speciality_code, programme_code, places, places_targeted, parts_source FROM v_state_place_programme ORDER BY place_no, programme_no") == [
+        ("061101.00.6", "061101.01.6", 7, None, None), ("023101.00.6", "023101.01.6", 5, 2, "անգլերեն: 3, չինարեն: 2"), ("011301.00.6", None, 4, None, None)]
+    assert rows("SELECT places, places_bachelor, places_master, places_in_branches FROM v_state_place_year") == [(16, 16, 0, 4)]
+    assert rows("SELECT university_id, contract_year, contract_amd, paid_amd, budget_group_en, purpose_ru FROM v_state_contract ORDER BY 2, contract_number") == [
+        ("ysu", 2023, 100.5, 50.5, None, None), ("ysu", 2024, 100.5, 50.5, "Education", "Общее образование"), (None, 2024, 100.5, 50.5, "Education", "Общее образование")]
+    assert rows("SELECT check_name, status FROM qc_summary WHERE check_name LIKE 'places%' OR check_name LIKE 'contracts%' ORDER BY 1") == [
+        ("contracts_coverage", "WARN"), ("contracts_dates", "OK"), ("contracts_names", "WARN"), ("contracts_purpose", "WARN"), ("contracts_values", "OK"),
+        ("places_coverage", "WARN"), ("places_programmes", "OK"), ("places_totals", "OK")]
+
+
+def test_decree_that_does_not_add_up_stops_the_build(project, site):
+    site.decree = decree([*DECREE_ROWS[:-1], ("Ընդամենը", "", "26", "2")])
+    collect(site)
+    with pytest.raises(RuntimeError, match="places_totals"):
+        build.build()
+
+
+def test_decree_without_its_text_is_not_stored(project, site):
+    site.decree = "<html><title>Որոշում</title></html>".encode()
+    catalog.crawl(site)
+    with pytest.raises(RuntimeError, match="1 documents were not downloaded"):
+        fetch.download_all(site)
 
 
 def test_unchanged_sources_give_no_new_files(project, site):
@@ -108,8 +139,7 @@ def test_failed_document_does_not_stop_the_others(project, site):
     catalog.crawl(site)
     with pytest.raises(RuntimeError, match="1 documents were not downloaded"):
         fetch.download_all(site)
-    assert {path.suffix for path in config.FILES_DIR.iterdir()} == {".json"}
-    assert len(list(config.FILES_DIR.iterdir())) == 4
+    assert sorted(path.suffix for path in config.FILES_DIR.iterdir()) == [".html", *[".json"] * 5]
 
 
 def test_empty_page_does_not_erase_the_catalogue(project, site):
@@ -117,7 +147,7 @@ def test_empty_page_does_not_erase_the_catalogue(project, site):
     site.files.clear()
     with pytest.raises(RuntimeError, match="previous catalogue is kept"):
         catalog.crawl(site)
-    assert len(read_json(config.CATALOG_DIR / "documents.json")) == 5
+    assert len(read_json(config.CATALOG_DIR / "documents.json")) == 7
 
 
 @pytest.mark.parametrize("change, message", [

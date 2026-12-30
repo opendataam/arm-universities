@@ -10,7 +10,8 @@ from itertools import islice
 import duckdb
 
 from . import config
-from .parsers import accreditation, factsheet, figures, science
+from .collectors import university_names
+from .parsers import accreditation, contracts, factsheet, figures, places, science
 from .parsers.common import LayoutError, read_reference
 from .translations import translated, translation_map
 from .utils import read_json, sha256_file
@@ -84,7 +85,8 @@ def load_reference(connection) -> dict:
         "openalex": {row["openalex_id"]: row["university_id"] for row in universities if row["openalex_id"]},
         "tax": {row["tax_id"]: row["university_id"] for row in universities if row["tax_id"]},
         "anqa": {row["name_source"]: row["university_id"] for row in aliases if row["source"] == "anqa"},
-        "cordis": {row["name_source"]: row["university_id"] for row in aliases if row["source"] == "cordis"}}
+        "cordis": {row["name_source"]: row["university_id"] for row in aliases if row["source"] == "cordis"},
+        "decree": university_names("decree"), "egov": university_names("egov")}
 
 
 def load_file(connection, file: dict, reference: dict, figure_rows: dict, translations) -> int:
@@ -99,6 +101,18 @@ def load_file(connection, file: dict, reference: dict, figure_rows: dict, transl
         insert(connection, "eu_project", ({**key, **record, **trilingual(translations, record["title_source"], "title")} for record in projects))
         insert(connection, "eu_participation", ({**key, **record} for record in participants))
         return len(participants)
+    if kind == "decree":
+        units, totals = places.parse(path, reference["decree"])
+        insert(connection, "state_place", ({**key, **unit} for unit in units))
+        insert(connection, "state_place_programme", (
+            {**key, "place_no": unit["place_no"], "is_sum_of_parts": False, **row, **trilingual(translations, row["speciality_source"], "speciality"),
+             **trilingual(translations, row.get("programme_source"), "programme")} for unit in units for row in unit["programmes"]))
+        insert(connection, "state_place_total", ({**key, **total} for total in totals))
+        return len(units)
+    if kind == "egov":
+        records = contracts.parse(data, reference["egov"])
+        insert(connection, "state_contract", ({**key, **record} for record in records))
+        return len(records)
     if kind == "ror":
         details = science.ror_details(data)
         connection.executemany("UPDATE dim_university SET founded_year = ?, website = ? WHERE ror_id = ?",

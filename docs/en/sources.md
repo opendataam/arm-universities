@@ -17,6 +17,8 @@ No single publisher has comparable data on every university of Armenia, so this 
 | Annual report of the Armenian State University of Economics | students by level and branch, admissions, graduates | one university |
 | Expert panel reports of ANQA | number of students in the text | Goris, Vanadzor, Armenian Medical Institute, French University |
 | [Social situation](https://www.armstat.am/) by the Statistical Committee (Armstat) | students, admissions and graduates of the whole country | national totals |
+| [Decrees of the Government](https://www.arlis.am/) on admission, 2021/22–2026/27 | places with tuition paid by the state (free places) by university, branch, speciality and programme: bachelor's and integrated, master's, postgraduate | all that get such places |
+| [Interactive budget](https://www.e-gov.am/interactive-budget/) of the Government, through the release of [arm-egov-budget](https://github.com/opendataam/arm-egov-budget) | contracts of state bodies: value, payments, dates, budget line | 20 universities found by name |
 
 ## How it is collected
 
@@ -26,6 +28,8 @@ Registers and interfaces for programs are stored as JSON with the published valu
 
 Figures from reports are listed in `data/reference/report_figures.csv` with the page and a quote. The build looks for the quote on that page and takes the number from it, so a wrong page, a wrong quote or a replaced file stops the build.
 
+Three decrees a year give the free places. They are read from the legal database arlis.am with the tables of their annexes, those of the bachelor's decree of 2022 from PDF files. The decrees have no common list, so the numbers of the acts are in `DECREES` in `config.py`. Contracts are not read from the site again: the collector takes the published release of arm-egov-budget and stores only the contracts whose contractor is a known university or has the word "university" in its name. Names of both sources are compared by their letters, without spaces, quotation marks and capitals (`aliases.csv`).
+
 ## What is not collected
 
 - **Higher Education and Science Committee (hesc.am)**: the list of universities with their type, and the lists of research grants. Its `robots.txt` forbids programs such as `python` and `curl` and allows other robots one request a day. The type of a university (state, private, foreign) is therefore missing.
@@ -34,7 +38,8 @@ Figures from reports are listed in `data/reference/report_figures.csv` with the 
 - **Yerevan State University**: the server with the annual reports did not answer. The site shows a number of students without a date.
 - **Gavar State University and Armenian State Pedagogical University**: the reports are scans without text and need OCR.
 - **Counters without a date** on the sites of universities: they cannot be compared.
-- **Taxes, state contracts and state-funded places**: taxes are in [arm-tax-major](https://github.com/opendataam/arm-tax-major) and join by `tax_id`; the other two are not matched to universities yet.
+- **Taxes**: they are in [arm-tax-major](https://github.com/opendataam/arm-tax-major) and join by `tax_id`.
+- **Other free places**: decrees before 2021/22, places of clinical residency, and the places that the summaries of the decrees do not give to any university (a reserve, agreements with other states, targeted places of ministries).
 
 The law on higher education and science adopted in September 2025 ([HO-285-N](https://www.arlis.am/hy/acts/214346), article 7) obliges every university to publish on its site by 1 May a report on the results of the previous year. The article does not say which figures the report must have.
 

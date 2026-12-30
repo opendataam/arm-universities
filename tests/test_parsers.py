@@ -1,11 +1,12 @@
 import json
 
 import pytest
+from conftest import DECREE_ROWS, decree
 
 from arm_universities.catalog import document_title
 from arm_universities.collectors import collect_ror, link_matches, register_card, register_rows
-from arm_universities.parsers import accreditation, factsheet, science
-from arm_universities.parsers.common import LayoutError, numbers
+from arm_universities.parsers import accreditation, factsheet, places, science
+from arm_universities.parsers.common import LayoutError, name_key, numbers
 
 GROUP = "Male-{0}; Female-{1} RoA citizens-{2} (5)1; Non-RoA citizens –{3} "
 
@@ -111,3 +112,48 @@ def test_title_of_a_link_without_words():
     assert document_title("ENG", "2017_2018-FactsheetENG.pdf", "Factsheet, {}–{}") == "Factsheet, 2017–2018"
     assert document_title("ENG", "factsheet.pdf", "Factsheet, {}–{}") == "factsheet"
     assert document_title("Տարեկան հաշվետվություն (2016)", "a.pdf", None) == "Տարեկան հաշվետվություն (2016)"
+
+
+UNIVERSITIES = {name_key("Երևանի պետական համալսարան"): "ysu", name_key("ԵՊՀ"): "ysu"}
+SCIENCE_TITLE = "ԱՍՊԻՐԱՆՏՈՒՐԱ 2025-2026 ՈՒՍՈՒՄՆԱԿԱՆ ՏԱՐԻ"
+
+
+def parse_decree(folder, *arguments):
+    path = folder / "decree.html"
+    path.write_bytes(decree(*arguments))
+    return places.parse(path, UNIVERSITIES)
+
+
+def test_decree(tmp_path):
+    (main, branch), totals = parse_decree(tmp_path)
+    assert (main["name_source"], main["places"], main["places_targeted"], main["scope"], main["period_start"]) == (
+        "Երևանի պետական համալսարան", 12, 2, "main", "2026-09-01")
+    assert (branch["university_id"], branch["scope"], branch["place_type"]) == ("ysu", "branch_ijevan", "regular")
+    assert [row["is_sum_of_parts"] for row in main["programmes"]] == [False, True]
+    assert totals == [{"table_no": 1, "places": 16, "places_part_time": None, "places_targeted": 2}]
+
+
+def test_postgraduate_decree(tmp_path):
+    rows = [("Հ/Հ", "Հաստատությունը", "Ամբիոնը", "Դասիչը", "Մասնագիտությունը", "առկա", "հեռակա"),
+            ("1.", "Երևանի պետական համալսարան", "", "Ա. 01. 01", "Մաթեմատիկական անալիզ", "2", "1"), ("", "", "", "Ա.01.02", "Հանրահաշիվ", "1", ""),
+            ("", "Ընդամենը", "", "", "", "3", "1"), ("", "Ընդամենը", "", "", "", "3", "1")]
+    units, totals = parse_decree(tmp_path, rows, SCIENCE_TITLE)
+    assert [(unit["study_form"], unit["places"], [row["speciality_code"] for row in unit["programmes"]]) for unit in units] == [
+        ("full_time", 3, ["Ա.01.01", "Ա.01.02"]), ("part_time", 1, ["Ա.01.01"])]
+    assert (totals[0]["places"], totals[0]["places_part_time"]) == (3, 1)
+
+
+@pytest.mark.parametrize("row, message", [
+    (("3. Նոր համալսարան", "", "5", ""), "aliases.csv"), (("", "061101.02.6 Ծրագիր", "մեկ", ""), "Not a number"), (("3. Ինստիտուտ", "", "", ""), "no places"), (("3 այլ", "", "", ""), "no places")])
+def test_unknown_row_of_a_decree_is_an_error(tmp_path, row, message):
+    with pytest.raises(LayoutError, match=message):
+        parse_decree(tmp_path, [*DECREE_ROWS[:-1], row, DECREE_ROWS[-1]])
+
+
+def test_other_decree_is_an_error(tmp_path):
+    with pytest.raises(LayoutError, match="Not a decree"):
+        parse_decree(tmp_path, DECREE_ROWS, "ՄԱԳԻՍՏՐՈՍԻ ԾՐԱԳԻՐ 2026")
+
+
+def test_names_are_compared_by_letters():
+    assert name_key("«ԵՐԵՎԱՆԻ ՊԵՏԱԿԱՆ ՀԱՄԱԼՍԱ ՐԱՆ»") == name_key("Երեւանի պետական համալսարան")
