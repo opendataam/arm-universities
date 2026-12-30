@@ -8,9 +8,9 @@
 |---|---|---|
 | Sources | `meta_page`, `meta_document`, `meta_file`, `meta_document_file` | pages, documents, files, editions |
 | Dimensions | `dim_university`, `dim_university_alias`, `dim_territory`, `dim_indicator`, `dim_category`, `dim_unit` | names in three languages, identifiers, codes |
-| Data | `observation`, `accreditation`, `eu_project`, `eu_participation`, `state_place`, `state_place_programme`, `state_place_total`, `state_contract` | published figures, decisions, European projects |
+| Data | `observation`, `accreditation`, `eu_project`, `eu_participation`, `eu_erasmus_project`, `eu_erasmus_participation`, `state_place`, `state_place_programme`, `state_place_total`, `state_contract` | published figures, decisions, European projects |
 | Service | `translation`, `qc_summary`, `meta_language` | translation memory, quality checks, languages |
-| Views | `v_university`, `v_students`, `v_observation_latest`, `v_observation`, `v_accreditation`, `v_eu_participation`, `v_state_place_year`, `v_state_place`, `v_state_place_programme`, `v_state_contract_year`, `v_state_contract`, `v_sources`, `v_translation_required` | what to query |
+| Views | `v_university`, `v_students`, `v_observation_latest`, `v_observation`, `v_accreditation`, `v_eu_participation`, `v_erasmus_participation`, `v_state_place_year`, `v_state_place`, `v_state_place_programme`, `v_state_contract_year`, `v_state_contract`, `v_sources`, `v_translation_required` | what to query |
 
 Every column is described in the [data dictionary](../data_dictionary.md).
 

@@ -8,9 +8,9 @@
 |---|---|---|
 | Աղբյուրներ | `meta_page`, `meta_document`, `meta_file`, `meta_document_file` | էջեր, փաստաթղթեր, ֆայլեր, խմբագրություններ |
 | Չափումներ | `dim_university`, `dim_university_alias`, `dim_territory`, `dim_indicator`, `dim_category`, `dim_unit` | անվանումներ երեք լեզվով, նույնացուցիչներ, ծածկագրեր |
-| Տվյալներ | `observation`, `accreditation`, `eu_project`, `eu_participation`, `state_place`, `state_place_programme`, `state_place_total`, `state_contract` | հրապարակված թվեր, որոշումներ, եվրոպական նախագծեր |
+| Տվյալներ | `observation`, `accreditation`, `eu_project`, `eu_participation`, `eu_erasmus_project`, `eu_erasmus_participation`, `state_place`, `state_place_programme`, `state_place_total`, `state_contract` | հրապարակված թվեր, որոշումներ, եվրոպական նախագծեր |
 | Ծառայողական | `translation`, `qc_summary`, `meta_language` | թարգմանությունների հիշողություն, որակի ստուգումներ, լեզուներ |
-| Տեսքեր | `v_university`, `v_students`, `v_observation_latest`, `v_observation`, `v_accreditation`, `v_eu_participation`, `v_state_place_year`, `v_state_place`, `v_state_place_programme`, `v_state_contract_year`, `v_state_contract`, `v_sources`, `v_translation_required` | հարցումների համար |
+| Տեսքեր | `v_university`, `v_students`, `v_observation_latest`, `v_observation`, `v_accreditation`, `v_eu_participation`, `v_erasmus_participation`, `v_state_place_year`, `v_state_place`, `v_state_place_programme`, `v_state_contract_year`, `v_state_contract`, `v_sources`, `v_translation_required` | հարցումների համար |
 
 Յուրաքանչյուր սյունակ նկարագրված է [տվյալների բառարանում](../data_dictionary.md)։
 

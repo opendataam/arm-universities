@@ -30,6 +30,8 @@ FROM (
     WHERE i.indicator_id IS NULL OR (o.university_id IS NOT NULL AND u.university_id IS NULL)
     UNION ALL SELECT 1 FROM accreditation ANTI JOIN dim_university USING (university_id)
     UNION ALL SELECT 1 FROM eu_participation WHERE university_id IS NOT NULL AND university_id NOT IN (SELECT university_id FROM dim_university)
+    UNION ALL SELECT 1 FROM eu_erasmus_participation WHERE university_id IS NOT NULL AND university_id NOT IN (SELECT university_id FROM dim_university)
+    UNION ALL SELECT 1 FROM eu_erasmus_participation ANTI JOIN eu_erasmus_project USING (project_id)
     UNION ALL SELECT 1 FROM dim_university WHERE territory_code IS NOT NULL AND territory_code NOT IN (SELECT territory_code FROM dim_territory)
     UNION ALL SELECT 1 FROM (UNPIVOT (SELECT scope, education_level, study_form, sex, citizenship, period_type FROM observation)
         ON COLUMNS(*) INTO NAME dimension VALUE code) ANTI JOIN dim_category USING (dimension, code)
@@ -39,6 +41,18 @@ FROM (
     UNION ALL SELECT 1 FROM (SELECT university_id FROM state_place UNION ALL SELECT university_id FROM state_contract)
         WHERE university_id IS NOT NULL AND university_id NOT IN (SELECT university_id FROM dim_university)
 );
+
+-- Erasmus+. The source has no identifiers of organisations: a new spelling of a university needs a line in aliases.csv.
+INSERT INTO qc_summary
+SELECT 'erasmus_names', if(count(*) = 0, 'OK', 'WARN'),
+       count(*) || ' participations of ' || count(DISTINCT name_source) || ' organisations called university, academy, institute or conservatory that are not in dim_university'
+FROM eu_erasmus_participation
+WHERE university_id IS NULL AND regexp_matches(name_source, 'universi|academy|institute|conservatory|համալսարան|ակադեմիա|ինստիտուտ|կոնսերվատորիա|университет|академия|институт|консерватория', 'i');
+
+INSERT INTO qc_summary
+SELECT 'erasmus_participants', if(count(*) = 0, 'OK', 'WARN'),
+       count(*) || ' of ' || (SELECT count(*) FROM eu_erasmus_project) || ' projects that name Armenia but no participant from it'
+FROM eu_erasmus_project ANTI JOIN eu_erasmus_participation USING (project_id);
 
 -- Free places. The annexes have misprints of a few places, a larger difference means that the table was read wrongly.
 INSERT INTO qc_summary
@@ -147,6 +161,7 @@ FROM (SELECT title_hy AS hy, title_en AS en, title_ru AS ru FROM meta_document W
       UNION ALL SELECT title_hy, title_en, title_ru FROM meta_page
       UNION ALL SELECT programme_hy, programme_en, programme_ru FROM accreditation WHERE programme_source IS NOT NULL
       UNION ALL SELECT title_hy, title_en, title_ru FROM eu_project
+      UNION ALL SELECT title_hy, title_en, title_ru FROM eu_erasmus_project
       UNION ALL SELECT speciality_hy, speciality_en, speciality_ru FROM state_place_programme
       UNION ALL SELECT programme_hy, programme_en, programme_ru FROM state_place_programme WHERE programme_source IS NOT NULL
       UNION ALL SELECT group_name_hy, group_name_en, group_name_ru FROM state_contract WHERE group_name_hy IS NOT NULL)
@@ -155,5 +170,6 @@ WHERE hy IS NULL OR en IS NULL OR ru IS NULL;
 INSERT INTO qc_summary
 SELECT 'personal_data', if(count(*) = 0, 'OK', 'ERROR'), count(*) || ' texts with an e-mail address'
 FROM (SELECT quote AS text FROM observation UNION ALL SELECT note FROM observation UNION ALL SELECT programme_source FROM accreditation
-      UNION ALL SELECT name_source FROM eu_participation UNION ALL SELECT name_source FROM state_place UNION ALL SELECT name_source FROM state_contract)
+      UNION ALL SELECT name_source FROM eu_participation UNION ALL SELECT name_source FROM eu_erasmus_participation
+      UNION ALL SELECT name_source FROM state_place UNION ALL SELECT name_source FROM state_contract)
 WHERE regexp_matches(text, '[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}');

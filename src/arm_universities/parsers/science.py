@@ -1,6 +1,6 @@
-"""Publications (OpenAlex), identifiers (ROR) and European projects (CORDIS)."""
+"""Publications (OpenAlex), identifiers (ROR) and European projects (CORDIS, Erasmus+)."""
 
-from .common import LayoutError
+from .common import LayoutError, name_key
 
 WORKS = {"works_count": "works", "oa_works_count": "works_open_access", "cited_by_count": "citations"}
 
@@ -50,4 +50,24 @@ def cordis_records(data: dict, by_tax_id: dict[str, str], aliases: dict[str, str
         "role": row["role"], "ec_contribution_eur": amount(row["ecContribution"]), "net_ec_contribution_eur": amount(row["netEcContribution"]),
         "total_cost_eur": amount(row["totalCost"]),
         "has_left": row["endOfParticipation"].casefold() == "true"} for number, row in enumerate(data["organisations"], 1)]
+    return projects, participants
+
+
+def erasmus_records(data: list[dict], universities: dict[str, str]) -> tuple[list[dict], list[dict]]:
+    """The lists have no identifiers of organisations: a university is recognised only by its whole name (see aliases.csv)."""
+    projects, participants = [], []
+    for row in data:
+        if not (row["call_year"] or "").isdigit():
+            raise LayoutError(f"Erasmus+, project {row['id']}: not a year: {row['call_year']!r}")
+        projects.append({
+            "project_id": row["id"], "key_action": row["key_action"], "action_type": row["action_type"], "call_year": int(row["call_year"]),
+            "title_source": row["title"], "status": row["status"], "grant_eur": amount(row["grant"]), "countries_source": row["countries"],
+            "topics": row["topics"], "url": row["url"], "source_list": row["list"]})
+        for organisation in row["organisations"]:
+            if not organisation["name"]:
+                raise LayoutError(f"Erasmus+, project {row['id']}: a participant without a name")
+            participants.append({
+                "project_id": row["id"], "row_no": len(participants) + 1, "name_source": organisation["name"],
+                "university_id": universities.get(name_key(organisation["name"])), "organisation_type": organisation["type"],
+                "region_source": organisation["region"], "role": organisation["role"]})
     return projects, participants

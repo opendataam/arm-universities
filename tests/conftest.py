@@ -10,7 +10,7 @@ import duckdb
 import pytest
 
 from arm_universities import config
-from arm_universities.collectors import CORDIS_ORGANISATION, CORDIS_PROJECT
+from arm_universities.collectors import CORDIS_ORGANISATION, CORDIS_PROJECT, ERASMUS_COORDINATOR, ERASMUS_GRANT, ERASMUS_PROJECT
 from arm_universities.parsers import factsheet, figures
 from arm_universities.parsers.contracts import CONTRACT, PURPOSE
 
@@ -18,6 +18,7 @@ PAGE_URL = "https://example.test/reports/"
 FILE_URL = "https://example.test/files/հաշվետվություն 2024.pdf"
 REGISTER_URL = "https://register.anqa.am/Accreditations?type=Institutional&institutionType=0"
 ROR_URL, OPENALEX_URL, CORDIS_URL = "https://ror.test/?q=AM", "https://openalex.test/", "https://cordis.test/projects.zip"
+ERASMUS_URL = "https://erasmus.test/projects-lists"
 DECREE_URL, EGOV_URL = "https://decrees.test/1", "https://budget.test/parquet.zip"
 DECREE_TITLE = "ԲԱԿԱԼԱՎՐԻ ԿՐԹԱԿԱՆ ԾՐԱԳՐԵՐՈՎ 2026-2027 ՈՒՍՈՒՄՆԱԿԱՆ ՏԱՐՎԱ ԸՆԴՈՒՆԵԼՈՒԹՅԱՆ ՏԵՂԵՐԸ"
 DECREE_ROWS = (("Դասիչը", "Մասնագիտությունը", "Պետության կողմից ֆինանսավորվող տեղերը", "այդ թվում՝ նպատակային"),
@@ -66,6 +67,31 @@ def cordis_archive() -> bytes:
     return stream.getvalue()
 
 
+def erasmus_list(*projects, partners: int = 2) -> bytes:
+    """A list of Erasmus+ projects as published: one line for a project, six columns for every organisation. Organisations: name, country."""
+    header = ["Programme", *ERASMUS_PROJECT, f"{ERASMUS_GRANT} (This amount is indicative.)", *ERASMUS_COORDINATOR.values(), "Coordinator's address",
+              *(f"Partner {number} {field}" for number in range(1, partners + 1)
+                for field in ("name", "organisation type", "address", "region", "country", "website"))]
+    text = io.StringIO()
+    writer = csv.DictWriter(text, header, restval="")
+    writer.writeheader()
+    for number, (coordinator, *others) in projects:
+        row = {"Programme": "Erasmus+", "Project Identifier": number, "Key Action": "Cooperation", "Action Type": "Capacity Building in higher education",
+               "Call year": "2023", "Project Title": "Partnership of universities", "Project Status": "ongoing", header[len(ERASMUS_PROJECT) + 1]: "800000.50",
+               "Participating countries": ",".join(dict.fromkeys(country for _, country in (coordinator, *others))),
+               "Coordinating organisation name": coordinator[0], "Coordinator's country": coordinator[1], "Coordinator's address": "Secret street 1"}
+        for index, (name, country) in enumerate(others, 1):
+            row |= {f"Partner {index} name": name, f"Partner {index} country": country, f"Partner {index} address": "Secret street 2"}
+        writer.writerow(row)
+    return text.getvalue().encode("utf-8")
+
+
+ERASMUS_LISTS = {
+    "ErasmusPlus_KA1_2023_Mobility": erasmus_list(("A-1", (("Lycée", "FR"), ("YEREVANI PETAKAN HAMALSARAN", "AM")))),
+    "ErasmusPlus_KA2_2021-2027_Partnerships": erasmus_list(
+        ("B-1", (("YEREVAN STATE UNIVERSITY", "AM"), ("Universität", "DE"), ("Youth Centre", "AM"))), ("B-2", (("Elsewhere", "PL"),)))}
+
+
 def decree(rows=DECREE_ROWS, title: str = DECREE_TITLE) -> bytes:
     return f"<html><title>{title}</title><p>Հավելված</p><table>{''.join(table_row(*row) for row in rows)}</table></html>".encode()
 
@@ -110,6 +136,7 @@ class FakeSite:
         self.files = {FILE_URL: b"%PDF one"}
         self.entries, self.card = [ENTRY], register_card()
         self.works, self.requests, self.request_time = 10, [], 0
+        self.erasmus, self.erasmus_day = dict(ERASMUS_LISTS), "2026-12-23"
 
     def get(self, url, etag=None, last_modified=None, headers=None, **kwargs):
         self.requests.append(url)
@@ -130,6 +157,11 @@ class FakeSite:
                     {"year": 2023, "works_count": self.works, "oa_works_count": 4, "cited_by_count": 7}]}]}).encode())
         if url == CORDIS_URL:
             return Response(cordis_archive())
+        if url == ERASMUS_URL:
+            return Response("".join(f'<a href="https://erasmus.test/{number}/{name}_Projects_Overview_{self.erasmus_day}.{ext}">list</a>'
+                                    for number, name in enumerate(self.erasmus) for ext in ("xls", "csv")).encode())
+        if url.startswith("https://erasmus.test/"):
+            return Response(self.erasmus[url.rsplit("/", 1)[1].split("_Projects_Overview_")[0]])
         if url in (DECREE_URL, EGOV_URL):
             return Response(self.decree if url == DECREE_URL else self.egov)
         content = self.files[url]
@@ -172,7 +204,7 @@ def project(tmp_path, monkeypatch):
     common = {"ext": "json", "lang": "en", "publisher": "Publisher"}
     monkeypatch.setattr(config, "DOCUMENTS", tuple(
         {**common, "url": url, "kind": kind, "original_filename": f"{kind}.json", "title": f"Source {kind}", "ext": "html" if kind == "decree" else "json"}
-        for url, kind in ((REGISTER_URL, "register"), (ROR_URL, "ror"), (OPENALEX_URL, "openalex"), (CORDIS_URL, "cordis"),
+        for url, kind in ((REGISTER_URL, "register"), (ROR_URL, "ror"), (OPENALEX_URL, "openalex"), (CORDIS_URL, "cordis"), (ERASMUS_URL, "erasmus"),
                           (DECREE_URL, "decree"), (EGOV_URL, "egov"))))
     for module in (figures, factsheet):
         monkeypatch.setattr(module, "pdf_text", lambda path, page: PAGE_TEXT)

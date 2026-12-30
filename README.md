@@ -18,7 +18,7 @@ The database covers accreditation (institutions and programmes), students, admis
 | Institutions in the decrees on free places, all years | 772 |
 | State contracts | 809 |
 | Periods | 2010-01-01 – 2026-12-31 |
-| Quality checks | 16 OK, 10 WARN |
+| Quality checks | 18 OK, 10 WARN |
 <!-- stats:end -->
 
 ## Get the data

@@ -50,6 +50,10 @@ DOCUMENTS = (
     {"url": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip", "kind": "cordis", "ext": "json", "lang": "en",
      "publisher": "European Commission, CORDIS", "original_filename": "cordis-h2020-armenia.json",
      "title": "CORDIS: Horizon 2020 projects with participants from Armenia, 2014–2020"},
+    # The page with the lists: the addresses of the lists contain the day of the publication, the collector finds them itself.
+    {"url": "https://erasmus-plus.ec.europa.eu/projects/projects-lists", "kind": "erasmus", "ext": "json", "lang": "en",
+     "publisher": "European Commission, Erasmus+", "original_filename": "erasmus-armenia.json",
+     "title": "Erasmus+: projects with participants from Armenia, since 2014"},
     {"url": "https://asue.am/upload/files/reports/2025-report.pdf", "kind": "report", "ext": "pdf", "lang": "hy",
      "publisher": "Armenian State University of Economics", "original_filename": "asue-2025-report.pdf",
      "title": "Annual report of the Armenian State University of Economics, 2025"},

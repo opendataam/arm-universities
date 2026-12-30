@@ -12,6 +12,7 @@ No single publisher has comparable data on every university of Armenia, so this 
 | [OpenAlex](https://openalex.org/) | publications, open access and citations by year | those with an OpenAlex identifier |
 | [Research Organization Registry](https://ror.org/) (ROR) | identifiers, year of foundation, site | those with a ROR identifier |
 | [CORDIS](https://cordis.europa.eu/) of the European Commission | projects of Horizon 2020 and Horizon Europe with participants from Armenia | all participants, institutes and companies included |
+| [Erasmus+](https://erasmus-plus.ec.europa.eu/projects/projects-lists) of the European Commission | projects since 2014 with participants from Armenia: call, type of action, grant of the project. **Not in the database yet**: the Commission has closed the files until 4 January 2027 | all participants, schools and companies included |
 | [Factsheets](https://oie.aua.am/factbook/) of the American University of Armenia | students, admissions, degrees, staff, by sex and citizenship | one university, every year since 2012 |
 | [Annual reports](https://fineart.ac.am/հաշվետվություններ/) of the State Academy of Fine Arts | students by campus, admissions, graduates | one university |
 | Annual report of the Armenian State University of Economics | students by level and branch, admissions, graduates | one university |
@@ -24,7 +25,7 @@ No single publisher has comparable data on every university of Armenia, so this 
 
 `make catalog` reads the pages of the American University and of the Academy of Fine Arts, so a report of a new year is found without a change of the code; the other addresses are fixed. `make fetch` downloads the files. The collector names itself in the User-Agent, pauses between requests, repeats only transient errors and asks for a file again only if it has changed. When one site fails, the others are still collected and the command ends with an error that names the document.
 
-Registers and interfaces for programs are stored as JSON with the published values: the pages of the ANQA register in English and Armenian with the card of every entry, the answers of OpenAlex and ROR without the time of the request, and the rows of the CORDIS archives that concern Armenia. Members of the expert panels and contacts on the cards of the register are not stored.
+Registers and interfaces for programs are stored as JSON with the published values: the pages of the ANQA register in English and Armenian with the card of every entry, the answers of OpenAlex and ROR without the time of the request, and the rows of the CORDIS archives that concern Armenia. Members of the expert panels and contacts on the cards of the register are not stored. The lists of Erasmus+ are found on their page, because their addresses contain the day of the publication; the rows that concern Armenia are stored without addresses, sites and summaries.
 
 Figures from reports are listed in `data/reference/report_figures.csv` with the page and a quote. The build looks for the quote on that page and takes the number from it, so a wrong page, a wrong quote or a replaced file stops the build.
 
