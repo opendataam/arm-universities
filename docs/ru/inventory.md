@@ -1,0 +1,40 @@
+# Перечень источников
+
+Создано из базы командой `make docs`; не редактировать вручную.
+
+| документ | издатель | файл | формат | размер, КиБ | записей | редакция | на сайте |
+|---|---|---|---|---|---|---|---|
+| [Справка об Американском университете Армении, 2012–2013](https://oie.aua.am/wp-content/uploads/2014/02/2012-2013-factsheet-engl.pdf) | American University of Armenia | 4ed4d047a755f99e | pdf | 130 | 37 | 1 | да |
+| [Справка об Американском университете Армении, 2013–2014](https://oie.aua.am/wp-content/uploads/2012/02/2013-2014-factsheet-engl1.pdf) | American University of Armenia | b0fe59a8b1c029e4 | pdf | 293 | 57 | 1 | да |
+| [Справка об Американском университете Армении, 2014–2015](https://oie.aua.am/wp-content/uploads/2012/02/2014-2015-Factsheet-eng.pdf) | American University of Armenia | b9f89a4ef7933c5d | pdf | 582 | 57 | 1 | да |
+| [Справка об Американском университете Армении, 2015–2016](https://oie.aua.am/wp-content/uploads/2012/02/2015-2016-Factsheet-engl-final.pdf) | American University of Armenia | 441b5320b3bf35f7 | pdf | 292 | 57 | 1 | да |
+| [Справка об Американском университете Армении, 2016–2017](https://oie.aua.am/wp-content/uploads/2012/02/2016-2017-Factsheet-engl-final.pdf) | American University of Armenia | 6f0ee0fe5b5da288 | pdf | 385 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2017–2018](https://oie.aua.am/wp-content/uploads/2018/10/2017_2018-FactsheetENG.pdf) | American University of Armenia | a08b578b265540d7 | pdf | 186 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2018–2019](https://oie.aua.am/wp-content/uploads/2019/12/2018_2019-Factsheet-eng-Revised-December-2019.pdf) | American University of Armenia | 4fac1bf0a70e6bf4 | pdf | 461 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2019–2020](https://oie.aua.am/wp-content/uploads/2020/09/2019-2020-Factsheet-ENG.pdf) | American University of Armenia | ab16b908597620b3 | pdf | 463 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2020–2021](https://oie.aua.am/wp-content/uploads/2021/09/2020-2021-Factsheet.ENG_-1.pdf) | American University of Armenia | d8bf6e73d3759f6a | pdf | 465 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2021–2022](https://oie.aua.am/wp-content/uploads/2023/05/2021-2022-Factsheet.ENG_.pdf) | American University of Armenia | be747fb05fdb2450 | pdf | 464 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2022–2023](https://oie.aua.am/wp-content/uploads/2023/11/2022-2023-Factsheet.ENG_.pdf) | American University of Armenia | 74579492efeaee27 | pdf | 462 | 58 | 1 | да |
+| [Справка об Американском университете Армении, 2023–2024](https://oie.aua.am/wp-content/uploads/2024/10/2023-2024-Factsheet.ENG_.pdf) | American University of Armenia | 02f36e8d39e12a05 | pdf | 462 | 58 | 1 | да |
+| [Годовой отчёт (2023)](http://fineart.ac.am/wp-content/uploads/2024/06/2023թ.-Հաշվետվություն.pdf) | State Academy of Fine Arts of Armenia | bc1e60f7d0741db8 | pdf | 978 | 32 | 1 | да |
+| [Справка об Американском университете Армении, 2024–2025](https://oie.aua.am/wp-content/uploads/2025/10/2024-2025-Factsheet.ENG_.pdf) | American University of Armenia | 42ce3d55a80ba69c | pdf | 179 | 58 | 1 | да |
+| [Годовой отчёт (2024)](http://fineart.ac.am/wp-content/uploads/2025/03/2024-թվականի-հաշվետվություն4_compressed.pdf) | State Academy of Fine Arts of Armenia | 8775bd324c2b0a8b | pdf | 653 | 34 | 1 | да |
+| [Справка об Американском университете Армении, 2025–2026](https://oie.aua.am/wp-content/uploads/2026/11/2025-2026-Factsheet.ENG_.pdf) | American University of Armenia | f6e2062b3dda979b | pdf | 178 | 58 | 1 | да |
+| [Годовой отчёт (2012)](http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2012.pdf) | State Academy of Fine Arts of Armenia | a51210c44f8bf584 | pdf | 1437 | 4 | 1 | да |
+| [Годовой отчёт (2013)](http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2013.pdf) | State Academy of Fine Arts of Armenia | 30040a30e1c039dc | pdf | 222 | 10 | 1 | да |
+| [Годовой отчёт (2014)](http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2014.pdf) | State Academy of Fine Arts of Armenia | 9592249131921f7a | pdf | 1021 | 15 | 1 | да |
+| [Годовой отчёт (2015)](http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2015.pdf) | State Academy of Fine Arts of Armenia | c2cfc24b1bfccd1a | pdf | 1092 | 20 | 1 | да |
+| [Годовой отчёт (2016)](http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2016.pdf) | State Academy of Fine Arts of Armenia | 827f79dbe362f675 | pdf | 1221 | 2 | 1 | да |
+| [Годовой отчёт (2017)](http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2017.pdf) | State Academy of Fine Arts of Armenia | 19716560c6a4d2b2 | pdf | 1266 | 20 | 1 | да |
+| [Отчёт экспертной комиссии об институциональной аккредитации Армянского медицинского института, 2025](https://backend.deqar.eu/reports/ANQA/355796_20250825_0847_Expert%20panel%20report%20AMI_cda0bc05-e3eb-4330-8180-7fa6acc92dea.pdf) | National Center for Professional Education Quality Assurance (ANQA) | 595e6ab21395ac95 | pdf | 717 | 1 | 1 | да |
+| [Отчёт экспертной комиссии об институциональной аккредитации Горисского государственного университета, 2026](https://www.anqa.am/en/accreditation/expert-reports/expert-panel-report-on-institutional-accreditation-carried-out-at-goris-state-university-2026/) | National Center for Professional Education Quality Assurance (ANQA) | ab66bf2fde864e00 | pdf | 914 | 4 | 1 | да |
+| [Государственный реестр аккредитации: высшие учебные заведения](https://register.anqa.am/Accreditations?type=Institutional&institutionType=0) | National Center for Professional Education Quality Assurance (ANQA) | b1ad372f3b682db0 | json | 80 | 83 | 1 | да |
+| [Государственный реестр аккредитации: образовательные программы высших учебных заведений](https://register.anqa.am/Accreditations?type=Programm&institutionType=0) | National Center for Professional Education Quality Assurance (ANQA) | 9492f172c2782d69 | json | 31 | 28 | 1 | да |
+| [Отчёт об оценке Французского университета в Армении, 2024](https://backend.deqar.eu/reports/ANQA/295121_20241226_1108_UFAR_evaluation_report_29.02.2024%20(1)_eacca36c-2b16-4a76-ab94-54d7ee6aaeec.pdf) | National Center for Professional Education Quality Assurance (ANQA) | 8a7a65a480763aea | pdf | 656 | 3 | 1 | да |
+| [Отчёт экспертной комиссии об институциональной аккредитации Ванадзорского государственного университета, 2025](https://backend.deqar.eu/reports/ANQA/352345_20250620_1232_VSU%20Expert%20panel%20final%20report_ARM_13cef6fe-6f40-4171-93dd-6337b14d3519.pdf) | National Center for Professional Education Quality Assurance (ANQA) | 34fe30ab0462f739 | pdf | 3231 | 1 | 1 | да |
+| [Социальное положение Республики Армения в 2025 году: высшее образование](https://www.armstat.am/file/article/soc_sit_2025_03.pdf) | Statistical Committee of the Republic of Armenia (Armstat) | de069ce1b76307af | pdf | 169 | 12 | 1 | да |
+| [Годовой отчёт Армянского государственного экономического университета, 2025](https://asue.am/upload/files/reports/2025-report.pdf) | Armenian State University of Economics | 5d5e286d48a24329 | pdf | 3109 | 32 | 1 | да |
+| [CORDIS: проекты «Горизонт 2020» с участниками из Армении, 2014–2020](https://cordis.europa.eu/data/cordis-h2020projects-csv.zip) | European Commission, CORDIS | cb40ee775e763d31 | json | 38 | 45 | 1 | да |
+| [CORDIS: проекты «Горизонт Европа» с участниками из Армении, 2021–2027](https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip) | European Commission, CORDIS | d33025e7b9486770 | json | 36 | 44 | 1 | да |
+| [OpenAlex: публикации образовательных учреждений Армении по годам](https://api.openalex.org/institutions?filter=country_code:AM,type:education&per_page=100) | OpenAlex | 47be337dfe40241a | json | 41 | 939 | 1 | да |
+| [Research Organization Registry: образовательные организации Армении](https://api.ror.org/v2/organizations?filter=country.country_code:AM,types:education) | Research Organization Registry (ROR) | 8bdddefdc35fbd69 | json | 39 | 0 | 1 | да |
