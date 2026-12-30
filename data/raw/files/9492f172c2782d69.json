@@ -1,0 +1,805 @@
+[
+ {
+  "id": "019c26b2-c9c2-41b8-ff67-08deebbd1f5c",
+  "en": {
+   "name": "Erebuni Medical Academy",
+   "programme": "«Բուժքույրական գործ» (Բակալավրիատ) / «Nursing» (Bachelor's degree)",
+   "decision": "Positive",
+   "valid_from": "12 June 2026",
+   "valid_to": "11 June 2031",
+   "next_accreditation": "11 June 2030"
+  },
+  "hy": {
+   "name": "«Էրեբունի» բժշկական ակադեմիա",
+   "programme": "«Բուժքույրական գործ» (Բակալավրիատ) / «Nursing» (Bachelor's degree)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 հունիսի 2026",
+   "valid_to": "11 հունիսի 2031",
+   "next_accreditation": "11 հունիսի 2030"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "decision_no": null,
+   "decision_date": "12 June 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "03e09400-c84d-4f1b-a6e8-08ded27f151b",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "«Մաթեմատիկա» (բակալավր) / „Mathematics“(Bachelor of Mathematics)",
+   "decision": "Positive",
+   "valid_from": "17 April 2026",
+   "valid_to": "30 September 2030",
+   "next_accreditation": "30 September 2029"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "«Մաթեմատիկա» (բակալավր) / „Mathematics“(Bachelor of Mathematics)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 ապրիլի 2026",
+   "valid_to": "30 սեպտեմբերի 2030",
+   "next_accreditation": "30 սեպտեմբերի 2029"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "17 April 2026",
+   "decision_no": null,
+   "decision_date": "27 March 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1164cf4f-82f8-4245-cc9e-08dc48121576",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "Ֆարմացիա (մագիստրատուրա)/ Pharmacy (Master of Science)",
+   "decision": "Positive",
+   "valid_from": "08 December 2023",
+   "valid_to": "30 September 2029",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "Ֆարմացիա (մագիստրատուրա)/ Pharmacy (Master of Science)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "08 դեկտեմբերի 2023",
+   "valid_to": "30 սեպտեմբերի 2029",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "18 March 2024",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "32aafa14-c12b-4fdf-cc9c-08dc48121576",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "Ընդհանուր և բժշկական կենսաքիմիա (մագիստրատուրա)/ General and Medical Biochemistry (Master of Science)",
+   "decision": "Positive",
+   "valid_from": "08 December 2023",
+   "valid_to": "30 September 2029",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "Ընդհանուր և բժշկական կենսաքիմիա (մագիստրատուրա)/ General and Medical Biochemistry (Master of Science)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "08 դեկտեմբերի 2023",
+   "valid_to": "30 սեպտեմբերի 2029",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "18 March 2024",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "35e12bb6-bc93-490b-2c9e-08de750ca7e5",
+  "en": {
+   "name": "Armenian State University of Economics",
+   "programme": "Ֆինանսներ (Ըստ ոլորտների), (Բակալավր) / Finance (by Specialization), (Bachelor)",
+   "decision": "Positive",
+   "valid_from": "23 February 2026",
+   "valid_to": "23 February 2031",
+   "next_accreditation": "23 February 2030"
+  },
+  "hy": {
+   "name": "Հայաստանի պետական տնտեսագիտական համալսարան",
+   "programme": "Ֆինանսներ (Ըստ ոլորտների), (Բակալավր) / Finance (by Specialization), (Bachelor)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "23 փետրվարի 2026",
+   "valid_to": "23 փետրվարի 2031",
+   "next_accreditation": "23 փետրվարի 2030"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Programme",
+   "report_no": "Ներդիր Nº 003",
+   "registration_date": "23 February 2026",
+   "decision_no": "Nº 144",
+   "decision_date": "14 November 2025",
+   "order_no": "Nº 217-Ա/2",
+   "order_date": "13 February 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "3ac80290-94f0-4857-ff66-08deebbd1f5c",
+  "en": {
+   "name": "Erebuni Medical Academy",
+   "programme": "«Բուժական գործ» (Բժիշկ-մասնագետ) / «General Medicine» (Medical Doctor)",
+   "decision": "Positive",
+   "valid_from": "12 June 2026",
+   "valid_to": "11 June 2031",
+   "next_accreditation": "11 June 2030"
+  },
+  "hy": {
+   "name": "«Էրեբունի» բժշկական ակադեմիա",
+   "programme": "«Բուժական գործ» (Բժիշկ-մասնագետ) / «General Medicine» (Medical Doctor)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 հունիսի 2026",
+   "valid_to": "11 հունիսի 2031",
+   "next_accreditation": "11 հունիսի 2030"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "27 July 2026",
+   "decision_no": null,
+   "decision_date": "12 June 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "4933471e-bc28-4941-dcf0-08de8e6f7a7b",
+  "en": {
+   "name": "Eurasia International University",
+   "programme": "«Քաղաքագիտություն․ ինտեգրացիա և կառավարում» համատեղ մագիստրոսական ծրագիր / “Political Science – Integration and Governance” Joint Master’s Programme",
+   "decision": "Positive",
+   "valid_from": "25 June 2025",
+   "valid_to": "24 June 2031",
+   "next_accreditation": "24 June 2030"
+  },
+  "hy": {
+   "name": "Եվրասիա միջազգային համալսարան",
+   "programme": "«Քաղաքագիտություն․ ինտեգրացիա և կառավարում» համատեղ մագիստրոսական ծրագիր / “Political Science – Integration and Governance” Joint Master’s Programme",
+   "decision": "Հավատարմագրված",
+   "valid_from": "25 հունիսի 2025",
+   "valid_to": "24 հունիսի 2031",
+   "next_accreditation": "24 հունիսի 2030"
+  },
+  "card": {
+   "agency": "Agency for Quality Assurance and Accreditation Austria Armenia",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "30 March 2026",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "59e363ff-17fa-4264-f300-08dab65455a9",
+  "en": {
+   "name": "National Polytechnic University of Armenia",
+   "programme": "Տեղեկատվական տեխնոլոգիաների անվտանգություն, մագիստրատուրա/Master's Programme Information Security",
+   "decision": "Positive",
+   "valid_from": "07 March 2017",
+   "valid_to": "07 March 2021",
+   "next_accreditation": "30 September 2021"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային պոլիտեխնիկական համալսարան",
+   "programme": "Տեղեկատվական տեխնոլոգիաների անվտանգություն, մագիստրատուրա/Master's Programme Information Security",
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 մարտի 2017",
+   "valid_to": "07 մարտի 2021",
+   "next_accreditation": "30 սեպտեմբերի 2021"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": "ԻՀ №003",
+   "registration_date": "07 March 2017",
+   "decision_no": null,
+   "decision_date": "30 September 2016",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "611c3a8d-72eb-4d23-a6e4-08ded27f151b",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "«Ֆինանսական մաթեմատիկա» (մագիստրատուրա) / „Financial Mathematics“ (Master of Financial Mathematics)",
+   "decision": "Positive",
+   "valid_from": "17 April 2026",
+   "valid_to": "30 September 2030",
+   "next_accreditation": "30 September 2029"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "«Ֆինանսական մաթեմատիկա» (մագիստրատուրա) / „Financial Mathematics“ (Master of Financial Mathematics)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 ապրիլի 2026",
+   "valid_to": "30 սեպտեմբերի 2030",
+   "next_accreditation": "30 սեպտեմբերի 2029"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "17 April 2026",
+   "decision_no": null,
+   "decision_date": "27 March 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "6465f248-b50a-46ce-a6e9-08ded27f151b",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "«Ակտուարական և ֆինանսական մաթեմատիկա» (բակալավր) / „Actuarial and Financial Mathematics“ (Bachelor of Financial Mathematics)",
+   "decision": "Positive",
+   "valid_from": "17 April 2026",
+   "valid_to": "30 September 2030",
+   "next_accreditation": "30 September 2029"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "«Ակտուարական և ֆինանսական մաթեմատիկա» (բակալավր) / „Actuarial and Financial Mathematics“ (Bachelor of Financial Mathematics)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 ապրիլի 2026",
+   "valid_to": "30 սեպտեմբերի 2030",
+   "next_accreditation": "30 սեպտեմբերի 2029"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "17 April 2026",
+   "decision_no": null,
+   "decision_date": "27 March 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "7eccd996-f9b7-49c6-da67-08db93313880",
+  "en": {
+   "name": "Erebuni Medical Academy",
+   "programme": "Բուժքույրական գործ/Nursing (Level: Bachelor)",
+   "decision": "Positive",
+   "valid_from": "30 June 2023",
+   "valid_to": "29 June 2026",
+   "next_accreditation": "29 June 2025"
+  },
+  "hy": {
+   "name": "«Էրեբունի» բժշկական ակադեմիա",
+   "programme": "Բուժքույրական գործ/Nursing (Level: Bachelor)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "30 հունիսի 2023",
+   "valid_to": "29 հունիսի 2026",
+   "next_accreditation": "29 հունիսի 2025"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "02 August 2023",
+   "decision_no": "N 76",
+   "decision_date": "30 June 2023",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "97e4c023-0ea7-424f-a728-08dc5a247b98",
+  "en": {
+   "name": "Yerevan State Medical University after Mkitar Heratsi",
+   "programme": "Ընդհանուր բժշկություն (ռուսալեզու)/ General medicine (in Russian)",
+   "decision": "Positive",
+   "valid_from": "14 February 2024",
+   "valid_to": "14 February 2031",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան",
+   "programme": "Ընդհանուր բժշկություն (ռուսալեզու)/ General medicine (in Russian)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "14 փետրվարի 2024",
+   "valid_to": "14 փետրվարի 2031",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "National Center for Educational Quality Enhancement Վրաստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "a0054c10-08fb-4dab-a6e5-08ded27f151b",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "«Կիրառական վիճակագրություն և տվյալների գիտություն» (մագիստրատուրա) / „Applied Statistics and Data Science“ (Master of Statistics)",
+   "decision": "Positive",
+   "valid_from": "17 April 2026",
+   "valid_to": "30 September 2030",
+   "next_accreditation": "30 September 2029"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "«Կիրառական վիճակագրություն և տվյալների գիտություն» (մագիստրատուրա) / „Applied Statistics and Data Science“ (Master of Statistics)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 ապրիլի 2026",
+   "valid_to": "30 սեպտեմբերի 2030",
+   "next_accreditation": "30 սեպտեմբերի 2029"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "17 April 2026",
+   "decision_no": null,
+   "decision_date": "27 March 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b1f3a8e1-251e-4660-cc9b-08dc48121576",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "Կենսաքիմիա և կենսատեխնոլոգիա (բակալավր) / Biochemistry and Biotechnology (Bachelor)",
+   "decision": "Positive",
+   "valid_from": "08 December 2023",
+   "valid_to": "30 September 2029",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "Կենսաքիմիա և կենսատեխնոլոգիա (բակալավր) / Biochemistry and Biotechnology (Bachelor)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "08 դեկտեմբերի 2023",
+   "valid_to": "30 սեպտեմբերի 2029",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "18 March 2024",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b3aac356-1d27-4b30-cc9d-08dc48121576",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "Ֆարմացիա (բակալավր)/ Pharmacy (Bachelor of Science)",
+   "decision": "Positive",
+   "valid_from": "08 December 2023",
+   "valid_to": "30 September 2029",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "Ֆարմացիա (բակալավր)/ Pharmacy (Bachelor of Science)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "08 դեկտեմբերի 2023",
+   "valid_to": "30 սեպտեմբերի 2029",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "18 March 2024",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b789ee8c-d635-4f7e-a727-08dc5a247b98",
+  "en": {
+   "name": "Yerevan State Medical University after Mkitar Heratsi",
+   "programme": "Ընդհանուր բժշկություն (անգլիալեզու)/ General medicine (in English)",
+   "decision": "Positive",
+   "valid_from": "14 February 2024",
+   "valid_to": "14 February 2031",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան",
+   "programme": "Ընդհանուր բժշկություն (անգլիալեզու)/ General medicine (in English)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "14 փետրվարի 2024",
+   "valid_to": "14 փետրվարի 2031",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "National Center for Educational Quality Enhancement Վրաստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "02 April 2024",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b7e27d53-51d2-4297-da66-08db93313880",
+  "en": {
+   "name": "Erebuni Medical Academy",
+   "programme": "Բուժական գործ/ General Medicine",
+   "decision": "Positive",
+   "valid_from": "30 June 2023",
+   "valid_to": "29 June 2026",
+   "next_accreditation": "29 June 2025"
+  },
+  "hy": {
+   "name": "«Էրեբունի» բժշկական ակադեմիա",
+   "programme": "Բուժական գործ/ General Medicine",
+   "decision": "Հավատարմագրված",
+   "valid_from": "30 հունիսի 2023",
+   "valid_to": "29 հունիսի 2026",
+   "next_accreditation": "29 հունիսի 2025"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "02 August 2023",
+   "decision_no": "N 76",
+   "decision_date": "30 June 2023",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c3bd9db8-3243-4157-f2ff-08dab65455a9",
+  "en": {
+   "name": "National Polytechnic University of Armenia",
+   "programme": "Ինֆորմատիկա և հաշվողական տեխնիկա, մագիստրատուրա/Master's Programme Software Engineering",
+   "decision": "Positive",
+   "valid_from": "07 March 2017",
+   "valid_to": "07 March 2020",
+   "next_accreditation": "30 September 2021"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային պոլիտեխնիկական համալսարան",
+   "programme": "Ինֆորմատիկա և հաշվողական տեխնիկա, մագիստրատուրա/Master's Programme Software Engineering",
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 մարտի 2017",
+   "valid_to": "07 մարտի 2020",
+   "next_accreditation": "30 սեպտեմբերի 2021"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": "ԻՀ №003",
+   "registration_date": "07 March 2007",
+   "decision_no": null,
+   "decision_date": "30 September 2016",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c5f58ee5-029d-467a-a6e6-08ded27f151b",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "«Կիրառական վիճակագրություն և տվյալների գիտություն» (բակալավր) /„Applied Statistics and Data Science“ (Bachelor of Statistics)",
+   "decision": "Positive",
+   "valid_from": "17 April 2026",
+   "valid_to": "30 September 2030",
+   "next_accreditation": "30 September 2029"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "«Կիրառական վիճակագրություն և տվյալների գիտություն» (բակալավր) /„Applied Statistics and Data Science“ (Bachelor of Statistics)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 ապրիլի 2026",
+   "valid_to": "30 սեպտեմբերի 2030",
+   "next_accreditation": "30 սեպտեմբերի 2029"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "17 April 2026",
+   "decision_no": null,
+   "decision_date": "27 March 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c9964345-bd1f-48be-f2fe-08dab65455a9",
+  "en": {
+   "name": "National Polytechnic University of Armenia",
+   "programme": "Ինֆորմատիկա և հաշվողական տեխնիկա, բակալավրիատ/ Bachelor's Programme Software Engineering",
+   "decision": "Positive",
+   "valid_from": "07 March 2017",
+   "valid_to": "07 March 2020",
+   "next_accreditation": "30 September 2020"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային պոլիտեխնիկական համալսարան",
+   "programme": "Ինֆորմատիկա և հաշվողական տեխնիկա, բակալավրիատ/ Bachelor's Programme Software Engineering",
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 մարտի 2017",
+   "valid_to": "07 մարտի 2020",
+   "next_accreditation": "30 սեպտեմբերի 2020"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": "ԻՀ №003",
+   "registration_date": "07 March 2017",
+   "decision_no": null,
+   "decision_date": "25 September 2015",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "d21080f2-3198-4805-6567-08ddf12ca6b6",
+  "en": {
+   "name": "«Progress» University of Gyumri",
+   "programme": "Բուժական գործ (անընդհատ և ինտեգրացված)/ General medicine (Continuous and Integrated)",
+   "decision": "Positive",
+   "valid_from": "11 July 2025",
+   "valid_to": "11 July 2030",
+   "next_accreditation": "11 July 2029"
+  },
+  "hy": {
+   "name": "Գյումրի «Պրոգրես» համալսարան",
+   "programme": "Բուժական գործ (անընդհատ և ինտեգրացված)/ General medicine (Continuous and Integrated)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "11 հուլիսի 2025",
+   "valid_to": "11 հուլիսի 2030",
+   "next_accreditation": "11 հուլիսի 2029"
+  },
+  "card": {
+   "agency": "Eurasian Сentre for Accreditation and Quality Assurance in Higher Education and Health Care Ղազախստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "28 August 2025",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "e6c3d6a6-86f2-4964-a6e7-08ded27f151b",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": "«Մաթեմատիկա և կիրառություններ» (մագիստրատուրա) / „Mathematics and Applications“ (Master of Mathematics)",
+   "decision": "Positive",
+   "valid_from": "17 April 2026",
+   "valid_to": "30 September 2030",
+   "next_accreditation": "30 September 2029"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": "«Մաթեմատիկա և կիրառություններ» (մագիստրատուրա) / „Mathematics and Applications“ (Master of Mathematics)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 ապրիլի 2026",
+   "valid_to": "30 սեպտեմբերի 2030",
+   "next_accreditation": "30 սեպտեմբերի 2029"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "17 April 2026",
+   "decision_no": null,
+   "decision_date": "27 March 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "ebe3bebe-92c7-4c82-1745-08dc5a1ac951",
+  "en": {
+   "name": "Yerevan State Medical University after Mkitar Heratsi",
+   "programme": "Ընդհանուր բժշկություն (հայալեզու)/ General medicine (in Armenian)",
+   "decision": "Positive",
+   "valid_from": "14 February 2024",
+   "valid_to": "14 February 2031",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան",
+   "programme": "Ընդհանուր բժշկություն (հայալեզու)/ General medicine (in Armenian)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "14 փետրվարի 2024",
+   "valid_to": "14 փետրվարի 2031",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "National Center for Educational Quality Enhancement Վրաստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "02 April 2024",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "ed3d9e13-8732-4730-f2fd-08dab65455a9",
+  "en": {
+   "name": "National Polytechnic University of Armenia",
+   "programme": "Տեղեկատվական տեխնոլոգիաների անվտանգություն, բակալավրիատ/ Bachelor's Programme information Security",
+   "decision": "Positive",
+   "valid_from": "07 March 2017",
+   "valid_to": "07 March 2020",
+   "next_accreditation": "30 September 2019"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային պոլիտեխնիկական համալսարան",
+   "programme": "Տեղեկատվական տեխնոլոգիաների անվտանգություն, բակալավրիատ/ Bachelor's Programme information Security",
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 մարտի 2017",
+   "valid_to": "07 մարտի 2020",
+   "next_accreditation": "30 սեպտեմբերի 2019"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Programme",
+   "report_no": "ԻՀ №003",
+   "registration_date": "07 March 2017",
+   "decision_no": null,
+   "decision_date": "25 September 2015",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "f28bd03e-0313-415a-2c9b-08de750ca7e5",
+  "en": {
+   "name": "Armenian State University of Economics",
+   "programme": "Կառավարում (Ըստ ոլորտների), (Բակալավր) / Management (by Specialization), (Bachelor)",
+   "decision": "Positive",
+   "valid_from": "23 February 2026",
+   "valid_to": "23 February 2031",
+   "next_accreditation": "23 February 2030"
+  },
+  "hy": {
+   "name": "Հայաստանի պետական տնտեսագիտական համալսարան",
+   "programme": "Կառավարում (Ըստ ոլորտների), (Բակալավր) / Management (by Specialization), (Bachelor)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "23 փետրվարի 2026",
+   "valid_to": "23 փետրվարի 2031",
+   "next_accreditation": "23 փետրվարի 2030"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Programme",
+   "report_no": "Ներդիր Nº 002",
+   "registration_date": "23 February 2026",
+   "decision_no": "Nº 143",
+   "decision_date": "14 November 2025",
+   "order_no": "Nº 217-Ա/2",
+   "order_date": "13 February 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "f48d52d9-df0d-4e81-f301-08dab65455a9",
+  "en": {
+   "name": "Armenian-Russian International University «Mkitar Gosh»",
+   "programme": "Բուժական գործ/ General Medicine",
+   "decision": "Negative",
+   "valid_from": "11 October 2021",
+   "valid_to": "12 October 2021",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "«Մխիթար Գոշ» հայ-ռուսական միջազգային համալսարան",
+   "programme": "Բուժական գործ/ General Medicine",
+   "decision": "Չհավատարմագրված",
+   "valid_from": "11 հոկտեմբերի 2021",
+   "valid_to": "12 հոկտեմբերի 2021",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Programme",
+   "report_no": null,
+   "registration_date": "11 October 2021",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "fb66c5d2-ad31-4b1e-7045-08de7e9e5a29",
+  "en": {
+   "name": "Armenian State University of Economics",
+   "programme": "Տնտեսագիտություն (բակալավր)/Economics (Bachelor)",
+   "decision": "Positive",
+   "valid_from": "23 February 2026",
+   "valid_to": "23 February 2031",
+   "next_accreditation": "23 February 2030"
+  },
+  "hy": {
+   "name": "Հայաստանի պետական տնտեսագիտական համալսարան",
+   "programme": "Տնտեսագիտություն (բակալավր)/Economics (Bachelor)",
+   "decision": "Հավատարմագրված",
+   "valid_from": "23 փետրվարի 2026",
+   "valid_to": "23 փետրվարի 2031",
+   "next_accreditation": "23 փետրվարի 2030"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Programme",
+   "report_no": "Ներդիր Nº 001",
+   "registration_date": "23 February 2026",
+   "decision_no": "Nº 142",
+   "decision_date": "14 November 2025",
+   "order_no": "Nº 217-Ա/2",
+   "order_date": "13 February 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "fdafa194-c8cb-4499-2348-08daacf05516",
+  "en": {
+   "name": "Armenian-Russian International University «Mkitar Gosh»",
+   "programme": "Բուժական գործ",
+   "decision": "Positive with some conditions",
+   "valid_from": "18 October 2018",
+   "valid_to": "18 October 2020",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "«Մխիթար Գոշ» հայ-ռուսական միջազգային համալսարան",
+   "programme": "Բուժական գործ",
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "18 հոկտեմբերի 2018",
+   "valid_to": "18 հոկտեմբերի 2020",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Agency for Higher Education Quality Assurance and Career Development Ռուսաստան",
+   "accreditation_type": "Programme",
+   "report_no": "А-274/092019",
+   "registration_date": "18 October 2019",
+   "decision_no": "N 37",
+   "decision_date": "15 September 2019",
+   "order_no": null,
+   "revocation_no": null
+  }
+ }
+]

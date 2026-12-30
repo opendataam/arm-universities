@@ -1,0 +1,648 @@
+[
+  {
+    "document_id": "doc_0564abfa4d9a",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2012/02/2016-2017-Factsheet-engl-final.pdf",
+    "title": "Factsheet of the American University of Armenia, 2016–2017",
+    "ext": "pdf",
+    "original_filename": "2016-2017-Factsheet-engl-final.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "6f0ee0fe5b5da288"
+    ],
+    "etag": "\"60351-5f8828813f700\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_08c6998117b4",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2023/11/2022-2023-Factsheet.ENG_.pdf",
+    "title": "Factsheet of the American University of Armenia, 2022–2023",
+    "ext": "pdf",
+    "original_filename": "2022-2023-Factsheet.ENG_.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "74579492efeaee27"
+    ],
+    "etag": "\"73631-609cb2883c7c0\"",
+    "last_modified": "Fri, 10 Nov 2023 12:07:03 GMT"
+  },
+  {
+    "document_id": "doc_1210780d311c",
+    "page_id": null,
+    "url": "https://api.openalex.org/institutions?filter=country_code:AM,type:education&per_page=100",
+    "kind": "openalex",
+    "ext": "json",
+    "lang": "en",
+    "publisher": "OpenAlex",
+    "original_filename": "openalex-armenia-education.json",
+    "title": "OpenAlex: publications of the educational institutions of Armenia by year",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "47be337dfe40241a"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_14860a51f6d1",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2018/10/2017_2018-FactsheetENG.pdf",
+    "title": "Factsheet of the American University of Armenia, 2017–2018",
+    "ext": "pdf",
+    "original_filename": "2017_2018-FactsheetENG.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "a08b578b265540d7"
+    ],
+    "etag": "\"2e9fd-5f88288233940\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:57 GMT"
+  },
+  {
+    "document_id": "doc_14fdb03f0507",
+    "page_id": null,
+    "url": "https://backend.deqar.eu/reports/ANQA/355796_20250825_0847_Expert%20panel%20report%20AMI_cda0bc05-e3eb-4330-8180-7fa6acc92dea.pdf",
+    "kind": "report",
+    "ext": "pdf",
+    "lang": "en",
+    "publisher": "National Center for Professional Education Quality Assurance (ANQA)",
+    "original_filename": "anqa-ami-2025.pdf",
+    "title": "Expert panel report on the institutional accreditation of the Armenian Medical Institute, 2025",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "595e6ab21395ac95"
+    ],
+    "etag": "\"68ac2338-b350b\"",
+    "last_modified": "Mon, 25 Aug 2025 08:47:52 GMT"
+  },
+  {
+    "document_id": "doc_1598f1e41b9c",
+    "page_id": null,
+    "url": "https://cordis.europa.eu/data/cordis-HORIZONprojects-csv.zip",
+    "kind": "cordis",
+    "ext": "json",
+    "lang": "en",
+    "publisher": "European Commission, CORDIS",
+    "original_filename": "cordis-horizon-europe-armenia.json",
+    "title": "CORDIS: Horizon Europe projects with participants from Armenia, 2021–2027",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "d33025e7b9486770"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_1a8ff990bd8b",
+    "page_id": null,
+    "url": "https://api.ror.org/v2/organizations?filter=country.country_code:AM,types:education",
+    "kind": "ror",
+    "ext": "json",
+    "lang": "en",
+    "publisher": "Research Organization Registry (ROR)",
+    "original_filename": "ror-armenia-education.json",
+    "title": "Research Organization Registry: educational organisations of Armenia",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "8bdddefdc35fbd69"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_1bc82e7063f7",
+    "page_id": null,
+    "url": "https://asue.am/upload/files/reports/2025-report.pdf",
+    "kind": "report",
+    "ext": "pdf",
+    "lang": "hy",
+    "publisher": "Armenian State University of Economics",
+    "original_filename": "asue-2025-report.pdf",
+    "title": "Annual report of the Armenian State University of Economics, 2025",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "5d5e286d48a24329"
+    ],
+    "etag": "\"696df5a2-30927b\"",
+    "last_modified": "Mon, 19 Jan 2026 09:13:06 GMT"
+  },
+  {
+    "document_id": "doc_3395ab21c801",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2023/05/2021-2022-Factsheet.ENG_.pdf",
+    "title": "Factsheet of the American University of Armenia, 2021–2022",
+    "ext": "pdf",
+    "original_filename": "2021-2022-Factsheet.ENG_.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "be747fb05fdb2450"
+    ],
+    "etag": "\"73e53-5fbe34091d3c0\"",
+    "last_modified": "Wed, 17 May 2023 12:59:03 GMT"
+  },
+  {
+    "document_id": "doc_47e5897c54d8",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2012.pdf",
+    "title": "Տարեկան հաշվետվություն (2012)",
+    "ext": "pdf",
+    "original_filename": "Tarekan-Hashvetvutyun-2012.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "a51210c44f8bf584"
+    ],
+    "etag": "\"1673bb-57402d6f9b940\"",
+    "last_modified": "Wed, 22 Aug 2018 09:33:49 GMT"
+  },
+  {
+    "document_id": "doc_571f575b4eac",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2026/11/2025-2026-Factsheet.ENG_.pdf",
+    "title": "Factsheet of the American University of Armenia, 2025–2026",
+    "ext": "pdf",
+    "original_filename": "2025-2026-Factsheet.ENG_.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "f6e2062b3dda979b"
+    ],
+    "etag": "\"2c99c-660a1f6e00aed\"",
+    "last_modified": "Thu, 19 Nov 2026 14:30:08 GMT"
+  },
+  {
+    "document_id": "doc_6042d51feaf8",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2020/09/2019-2020-Factsheet-ENG.pdf",
+    "title": "Factsheet of the American University of Armenia, 2019–2020",
+    "ext": "pdf",
+    "original_filename": "2019-2020-Factsheet-ENG.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "ab16b908597620b3"
+    ],
+    "etag": "\"73cfc-5f88288327b80\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:58 GMT"
+  },
+  {
+    "document_id": "doc_6447feb1c3e1",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2019/12/2018_2019-Factsheet-eng-Revised-December-2019.pdf",
+    "title": "Factsheet of the American University of Armenia, 2018–2019",
+    "ext": "pdf",
+    "original_filename": "2018_2019-Factsheet-eng-Revised-December-2019.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "4fac1bf0a70e6bf4"
+    ],
+    "etag": "\"732b0-5f88288327b80\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:58 GMT"
+  },
+  {
+    "document_id": "doc_64ce1754965f",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2024/10/2023-2024-Factsheet.ENG_.pdf",
+    "title": "Factsheet of the American University of Armenia, 2023–2024",
+    "ext": "pdf",
+    "original_filename": "2023-2024-Factsheet.ENG_.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "02f36e8d39e12a05"
+    ],
+    "etag": "\"7384f-625b1cc4866c0\"",
+    "last_modified": "Wed, 30 Oct 2024 13:37:07 GMT"
+  },
+  {
+    "document_id": "doc_651c18214011",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2015.pdf",
+    "title": "Տարեկան հաշվետվություն (2015)",
+    "ext": "pdf",
+    "original_filename": "Tarekan-Hashvetvutyun-2015.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "c2cfc24b1bfccd1a"
+    ],
+    "etag": "\"111055-57402d8e20140\"",
+    "last_modified": "Wed, 22 Aug 2018 09:34:21 GMT"
+  },
+  {
+    "document_id": "doc_65b3ab911179",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2021/09/2020-2021-Factsheet.ENG_-1.pdf",
+    "title": "Factsheet of the American University of Armenia, 2020–2021",
+    "ext": "pdf",
+    "original_filename": "2020-2021-Factsheet.ENG_-1.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "d8bf6e73d3759f6a"
+    ],
+    "etag": "\"74299-5f8828813f700\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_67b787c4ede1",
+    "page_id": null,
+    "url": "https://www.armstat.am/file/article/soc_sit_2025_03.pdf",
+    "kind": "report",
+    "ext": "pdf",
+    "lang": "hy",
+    "publisher": "Statistical Committee of the Republic of Armenia (Armstat)",
+    "original_filename": "armstat-soc-sit-2025-education.pdf",
+    "title": "Social situation of the Republic of Armenia in 2025: higher education",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "de069ce1b76307af"
+    ],
+    "etag": "\"82b8ea-2a3c0-65cc3759f0d80\"",
+    "last_modified": "Thu, 01 Oct 2026 08:47:02 GMT"
+  },
+  {
+    "document_id": "doc_709981049036",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2013.pdf",
+    "title": "Տարեկան հաշվետվություն (2013)",
+    "ext": "pdf",
+    "original_filename": "Tarekan-Hashvetvutyun-2013.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "30040a30e1c039dc"
+    ],
+    "etag": "\"37608-57402d7648900\"",
+    "last_modified": "Wed, 22 Aug 2018 09:33:56 GMT"
+  },
+  {
+    "document_id": "doc_77f72c7ce8cb",
+    "page_id": null,
+    "url": "https://www.anqa.am/en/accreditation/expert-reports/expert-panel-report-on-institutional-accreditation-carried-out-at-goris-state-university-2026/",
+    "kind": "report",
+    "ext": "pdf",
+    "lang": "en",
+    "publisher": "National Center for Professional Education Quality Assurance (ANQA)",
+    "original_filename": "anqa-goris-2026.pdf",
+    "title": "Expert panel report on the institutional accreditation of the Goris State University, 2026",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "ab66bf2fde864e00"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_8d624baee3a5",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2024/06/2023թ.-Հաշվետվություն.pdf",
+    "title": "Տարեկան հաշվետվություն (2023)",
+    "ext": "pdf",
+    "original_filename": "2023թ.-Հաշվետվություն.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "bc1e60f7d0741db8"
+    ],
+    "etag": "\"f49ca-61b3cd8a5dbc0\"",
+    "last_modified": "Wed, 19 Jun 2024 11:53:27 GMT"
+  },
+  {
+    "document_id": "doc_8ec8d081967b",
+    "page_id": null,
+    "url": "https://register.anqa.am/Accreditations?type=Institutional&institutionType=0",
+    "kind": "register",
+    "ext": "json",
+    "lang": "en",
+    "publisher": "National Center for Professional Education Quality Assurance (ANQA)",
+    "original_filename": "anqa-institutional.json",
+    "title": "State accreditation register: higher education institutions",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "b1ad372f3b682db0"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_9911bc8c99b4",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2012/02/2015-2016-Factsheet-engl-final.pdf",
+    "title": "Factsheet of the American University of Armenia, 2015–2016",
+    "ext": "pdf",
+    "original_filename": "2015-2016-Factsheet-engl-final.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "441b5320b3bf35f7"
+    ],
+    "etag": "\"48f68-5f8828813f700\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_a4c4b1f9fc9d",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2017.pdf",
+    "title": "Տարեկան հաշվետվություն (2017)",
+    "ext": "pdf",
+    "original_filename": "Tarekan-Hashvetvutyun-2017.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "19716560c6a4d2b2"
+    ],
+    "etag": "\"13c746-57402d9b7a0c0\"",
+    "last_modified": "Wed, 22 Aug 2018 09:34:35 GMT"
+  },
+  {
+    "document_id": "doc_a6ef1434caeb",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2012/02/2014-2015-Factsheet-eng.pdf",
+    "title": "Factsheet of the American University of Armenia, 2014–2015",
+    "ext": "pdf",
+    "original_filename": "2014-2015-Factsheet-eng.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "b9f89a4ef7933c5d"
+    ],
+    "etag": "\"91831-5f8828813f700\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_b6365a0e8916",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2025/03/2024-թվականի-հաշվետվություն4_compressed.pdf",
+    "title": "Տարեկան հաշվետվություն(2024)",
+    "ext": "pdf",
+    "original_filename": "2024-թվականի-հաշվետվություն4_compressed.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "8775bd324c2b0a8b"
+    ],
+    "etag": "\"a32be-630c2a9debf00\"",
+    "last_modified": "Thu, 20 Mar 2025 09:21:32 GMT"
+  },
+  {
+    "document_id": "doc_b708bf93e8a3",
+    "page_id": null,
+    "url": "https://cordis.europa.eu/data/cordis-h2020projects-csv.zip",
+    "kind": "cordis",
+    "ext": "json",
+    "lang": "en",
+    "publisher": "European Commission, CORDIS",
+    "original_filename": "cordis-h2020-armenia.json",
+    "title": "CORDIS: Horizon 2020 projects with participants from Armenia, 2014–2020",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "cb40ee775e763d31"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_be5319fdcc34",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2025/10/2024-2025-Factsheet.ENG_.pdf",
+    "title": "Factsheet of the American University of Armenia, 2024–2025",
+    "ext": "pdf",
+    "original_filename": "2024-2025-Factsheet.ENG_.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "42ce3d55a80ba69c"
+    ],
+    "etag": "\"2cd04-6424686cd2840\"",
+    "last_modified": "Wed, 29 Oct 2025 06:48:57 GMT"
+  },
+  {
+    "document_id": "doc_c18c0e0f7284",
+    "page_id": null,
+    "url": "https://register.anqa.am/Accreditations?type=Programm&institutionType=0",
+    "kind": "register",
+    "ext": "json",
+    "lang": "en",
+    "publisher": "National Center for Professional Education Quality Assurance (ANQA)",
+    "original_filename": "anqa-programme.json",
+    "title": "State accreditation register: academic programmes of higher education institutions",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "9492f172c2782d69"
+    ],
+    "etag": null,
+    "last_modified": null
+  },
+  {
+    "document_id": "doc_c687c8afc2d1",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2016.pdf",
+    "title": "Տարեկան հաշվետվություն (2016)",
+    "ext": "pdf",
+    "original_filename": "Tarekan-Hashvetvutyun-2016.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "827f79dbe362f675"
+    ],
+    "etag": "\"13146f-57402d94cd100\"",
+    "last_modified": "Wed, 22 Aug 2018 09:34:28 GMT"
+  },
+  {
+    "document_id": "doc_cf7ed0f1158d",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2012/02/2013-2014-factsheet-engl1.pdf",
+    "title": "Factsheet of the American University of Armenia, 2013–2014",
+    "ext": "pdf",
+    "original_filename": "2013-2014-factsheet-engl1.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "b0fe59a8b1c029e4"
+    ],
+    "etag": "\"494c3-5f8828813f700\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:56 GMT"
+  },
+  {
+    "document_id": "doc_dae0e632cf26",
+    "page_id": null,
+    "url": "https://backend.deqar.eu/reports/ANQA/352345_20250620_1232_VSU%20Expert%20panel%20final%20report_ARM_13cef6fe-6f40-4171-93dd-6337b14d3519.pdf",
+    "kind": "report",
+    "ext": "pdf",
+    "lang": "hy",
+    "publisher": "National Center for Professional Education Quality Assurance (ANQA)",
+    "original_filename": "anqa-vanadzor-2025.pdf",
+    "title": "Expert panel report on the institutional accreditation of the Vanadzor State University, 2025",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "34fe30ab0462f739"
+    ],
+    "etag": "\"685554ca-327acf\"",
+    "last_modified": "Fri, 20 Jun 2025 12:32:10 GMT"
+  },
+  {
+    "document_id": "doc_dd43e78da013",
+    "page_id": null,
+    "url": "https://backend.deqar.eu/reports/ANQA/295121_20241226_1108_UFAR_evaluation_report_29.02.2024%20(1)_eacca36c-2b16-4a76-ab94-54d7ee6aaeec.pdf",
+    "kind": "report",
+    "ext": "pdf",
+    "lang": "en",
+    "publisher": "National Center for Professional Education Quality Assurance (ANQA)",
+    "original_filename": "anqa-ufar-2024.pdf",
+    "title": "Evaluation report on the French University in Armenia, 2024",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "8a7a65a480763aea"
+    ],
+    "etag": "\"676d392a-a4087\"",
+    "last_modified": "Thu, 26 Dec 2024 11:08:26 GMT"
+  },
+  {
+    "document_id": "doc_f552dec1b54a",
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "kind": "factsheet",
+    "publisher": "American University of Armenia",
+    "url": "https://oie.aua.am/wp-content/uploads/2014/02/2012-2013-factsheet-engl.pdf",
+    "title": "Factsheet of the American University of Armenia, 2012–2013",
+    "ext": "pdf",
+    "original_filename": "2012-2013-factsheet-engl.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "4ed4d047a755f99e"
+    ],
+    "etag": "\"2088d-5f8828804b4c0\"",
+    "last_modified": "Tue, 04 Apr 2023 13:19:55 GMT"
+  },
+  {
+    "document_id": "doc_ffd6a6d63219",
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "kind": "report",
+    "publisher": "State Academy of Fine Arts of Armenia",
+    "url": "http://fineart.ac.am/wp-content/uploads/2018/08/Tarekan-Hashvetvutyun-2014.pdf",
+    "title": "Տարեկան հաշվետվություն (2014)",
+    "ext": "pdf",
+    "original_filename": "Tarekan-Hashvetvutyun-2014.pdf",
+    "is_listed": true,
+    "first_seen_at": "2026-12-30T15:55:32+00:00",
+    "last_seen_at": "2026-12-30T16:17:48+00:00",
+    "file_ids": [
+      "9592249131921f7a"
+    ],
+    "etag": "\"ff5c0-57402d80c61c0\"",
+    "last_modified": "Wed, 22 Aug 2018 09:34:07 GMT"
+  }
+]

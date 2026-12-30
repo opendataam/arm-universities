@@ -1,0 +1,2266 @@
+[
+ {
+  "admin": {
+   "created": {
+    "date": "2026-12-11",
+    "schema_version": "2.1"
+   },
+   "last_modified": {
+    "date": "2026-12-14",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "nwiu.ac"
+  ],
+  "established": 2022,
+  "external_ids": [],
+  "id": "https://ror.org/000s41898",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://nwiu.ac"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://fa.wikipedia.org/wiki/%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87_%D8%A8%DB%8C%D9%86%E2%80%8C%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C_%D9%86%D9%88%D8%B1%D8%AB%E2%80%8C%D9%88%D8%B3%D8%AA"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "acronym"
+    ],
+    "value": "NWIU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "Northwest International University"
+   },
+   {
+    "lang": "fa",
+    "types": [
+     "label"
+    ],
+    "value": "دانشگاه بینالمللی نورثوست"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2025-11-24",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "nuaca.am"
+  ],
+  "established": 1921,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449360.c"
+    ],
+    "preferred": "grid.449360.c",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 4673 1378"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q8052583"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/002s77n28",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://nuaca.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/National_University_of_Architecture_and_Construction_of_Armenia"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "NUACA"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "National University of Architecture and Construction of Armenia"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Yerevan State University of Architecture and Construction"
+   },
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "ՃՇՀԱՀ"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Ճարտարապետության և շինարարարության Հայաստանի ազգային համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1933,
+  "external_ids": [
+   {
+    "all": [
+     "grid.26194.38"
+    ],
+    "preferred": "grid.26194.38",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0436 2607"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q952960"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/007b9cn27",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://npua.am/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "http://en.wikipedia.org/wiki/National_Polytechnic_University_of_Armenia"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Karl Marx Institute of Polytechnic"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "National Polytechnic University of Armenia"
+   },
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "SEUA"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "State Engineering University of Armenia"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանի ազգային պոլիտեխնիկական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2023-01-26",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 2001,
+  "external_ids": [
+   {
+    "all": [
+     "Q110654599"
+    ],
+    "preferred": "Q110654599",
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/00fkm8n81",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://eua.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/European_University_of_Armenia"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "EUA"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "European University of Armenia"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանում Եվրոպական Համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2026-07-20",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "ysu.am"
+  ],
+  "established": 1919,
+  "external_ids": [
+   {
+    "all": [
+     "100024183"
+    ],
+    "preferred": "100024183",
+    "type": "fundref"
+   },
+   {
+    "all": [
+     "grid.21072.36"
+    ],
+    "preferred": "grid.21072.36",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0640 687X"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q1474624"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/00s8vne50",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://www.ysu.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "http://en.wikipedia.org/wiki/Yerevan_State_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "YSU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Yerevan State University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Երևանի պետական համալսարան"
+   }
+  ],
+  "relationships": [
+   {
+    "label": "A. Alikhanyan National Laboratory",
+    "type": "related",
+    "id": "https://ror.org/00ad27c73"
+   }
+  ],
+  "status": "active",
+  "types": [
+   "education",
+   "funder"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1975,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449111.8"
+    ],
+    "preferred": "grid.449111.8",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0531 5845"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q1990472"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/01e6gz331",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://asue.am/am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Armenian_State_University_of_Economics"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "ASUE"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Armenian State University of Economics"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանի պետական տնտեսագիտական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2026-10-06",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1935,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449867.0"
+    ],
+    "preferred": "grid.449867.0",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "Q1962291"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/01ggzh816",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://www.brusov.am/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Yerevan_State_University_of_Languages_and_Social_Sciences"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "Brusov State University"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Yerevan State Linguistic University"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Yerevan State University of Languages and Social Sciences"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "alias"
+    ],
+    "value": "Երևանի պետական լեզվահասարակագիտական համալսարան"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Վ. Բրյուսովի անվան պետական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1997,
+  "external_ids": [
+   {
+    "all": [
+     "501100016157"
+    ],
+    "preferred": "501100016157",
+    "type": "fundref"
+   },
+   {
+    "all": [
+     "grid.449518.5"
+    ],
+    "preferred": "grid.449518.5",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0456 9800"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q1476754"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/01v4e7289",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://www.rau.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Russian-Armenian_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "RAU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Russian-Armenian University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայ-ռուսական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education",
+   "funder"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1922,
+  "external_ids": [
+   {
+    "all": [
+     "grid.427559.8"
+    ],
+    "preferred": "grid.427559.8",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0418 5743"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q2082826"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/01vkzj587",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://ysmu.net/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Yerevan_State_Medical_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "YSMU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Yerevan Mkhitar Heratsi State Medical University"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Yerevan State Medical University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Երևանի պետական բժշկական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2025-12-15",
+    "schema_version": "2.1"
+   },
+   "last_modified": {
+    "date": "2025-12-15",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "northern.am"
+  ],
+  "established": 1996,
+  "external_ids": [
+   {
+    "all": [
+     "Q134318220"
+    ],
+    "preferred": "Q134318220",
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/024rm9722",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://www.northern.am"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "Northern University"
+   },
+   {
+    "lang": "ru",
+    "types": [
+     "label"
+    ],
+    "value": "Северный Университет"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հյուսիսային համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1993,
+  "external_ids": [
+   {
+    "all": [
+     "grid.448828.a"
+    ],
+    "preferred": "grid.448828.a",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 4673 2450"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q140571"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/025sb3367",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://gsu.am/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Gavar_State_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "GR",
+     "country_subdivision_name": "Gegharkunik",
+     "lat": 40.35398,
+     "lng": 45.12386,
+     "name": "Gavarr"
+    },
+    "geonames_id": 616599
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "GSU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Gavar State University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Գավառի պետական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2026-03-30",
+    "schema_version": "2.1"
+   },
+   "last_modified": {
+    "date": "2026-03-31",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "vsu.am"
+  ],
+  "established": 1969,
+  "external_ids": [
+   {
+    "all": [
+     "Q13054964"
+    ],
+    "preferred": "Q13054964",
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/02ec8dv15",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://vsu.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Vanadzor_State_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "LO",
+     "country_subdivision_name": "Lori",
+     "lat": 40.8074,
+     "lng": 44.49704,
+     "name": "Vanadzor"
+    },
+    "geonames_id": 616530
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "acronym"
+    ],
+    "value": "VSU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "Vanadzor State University"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Vanadzor State University after H.Tumanyan"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Vanadzor State University named after Hovhannes Tumanyan"
+   },
+   {
+    "lang": "ru",
+    "types": [
+     "acronym"
+    ],
+    "value": "ВГУ"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Վանաձորի Հովհաննես Թումանյանի անվան Պետական Համալսարան"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "acronym"
+    ],
+    "value": "չՆԻ"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2019-02-17",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1943,
+  "external_ids": [
+   {
+    "all": [
+     "grid.501896.3"
+    ],
+    "preferred": "grid.501896.3",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "Q20517967"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/02gse4n09",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://www.physiol.sci.am/"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "L. A. Orbeli Institute of Physiology NAS RA"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "ՀՀ ԳԱԱ Ակադ. Լ. Ա. Օրբելու անվան Ֆիզիոլոգիայի Ինստիտուտ"
+   }
+  ],
+  "relationships": [
+   {
+    "label": "National Academy of Sciences of Armenia",
+    "type": "parent",
+    "id": "https://ror.org/04mczx267"
+   }
+  ],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1990,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449000.9"
+    ],
+    "preferred": "grid.449000.9",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 5928 9996"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q5686213"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/02n744x58",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://haybusak.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Haybusak_University_of_Yerevan"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Haybusak University of Yerevan"
+   },
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "YHU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Yerevan Haybusak University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Երևանի «Հայբուսակ» համալսարանի"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2026-12-11",
+    "schema_version": "2.1"
+   },
+   "last_modified": {
+    "date": "2026-12-14",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "sportedu.am"
+  ],
+  "established": 1945,
+  "external_ids": [
+   {
+    "all": [
+     "0000 0004 4673 1589"
+    ],
+    "preferred": "0000 0004 4673 1589",
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q4793237"
+    ],
+    "preferred": "Q4793237",
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/032h96j74",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://sportedu.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Armenian_State_Institute_of_Physical_Culture_and_Sport"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "acronym"
+    ],
+    "value": "ASIPCS"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "Armenian State Institute of Physical Culture and Sport"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "acronym"
+    ],
+    "value": "ՀՖԿՍՊԻ"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանի ֆիզիկական կուլտուրայի և սպորտի պետական ինստիտուտ"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2026-07-19",
+    "schema_version": "2.1"
+   },
+   "last_modified": {
+    "date": "2026-07-20",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "fineart.ac.am"
+  ],
+  "established": 1945,
+  "external_ids": [
+   {
+    "all": [
+     "0000 0004 0482 6918"
+    ],
+    "preferred": "0000 0004 0482 6918",
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q13052798"
+    ],
+    "preferred": "Q13052798",
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/03n3nx504",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://fineart.ac.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/State_Academy_of_Fine_Arts_of_Armenia"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "acronym"
+    ],
+    "value": "SAFAA"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "State Academy of Fine Arts of Armenia"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանի գեղարվեստի պետական ակադեմիա"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "aspu.am"
+  ],
+  "established": 1922,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449109.1"
+    ],
+    "preferred": "grid.449109.1",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0503 2255"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q1977379"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/03zhk3020",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://www.aspu.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Armenian_State_Pedagogical_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "ASPU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Armenian State Pedagogical University after Khachatur Abovian"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայկական պետական մանկավարժական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1991,
+  "external_ids": [
+   {
+    "all": [
+     "grid.78780.30"
+    ],
+    "preferred": "grid.78780.30",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0613 1044"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q467164"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/04dngzj56",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://aua.am/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/American_University_of_Armenia"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "AUA"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "American University of Armenia"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանի ամերիկյան համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2026-10-06",
+    "schema_version": "2.1"
+   },
+   "last_modified": {
+    "date": "2026-10-06",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [
+   "shirakatsi.am"
+  ],
+  "established": 1990,
+  "external_ids": [],
+  "id": "https://ror.org/04gmeah60",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://shirakatsi.am"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.17765,
+     "lng": 44.5126,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "An. Shirakatsi-University of International Relations"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "label",
+     "ror_display"
+    ],
+    "value": "Anania Shirakatsi University of International Relations"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "acronym"
+    ],
+    "value": "SUIR"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "University of History and Philology"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Yerevan Anania Shirakatsi University of International Relations"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "«Անանիա Շիրակացի» միջազգային հարաբերությունների համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2019-02-17",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1934,
+  "external_ids": [
+   {
+    "all": [
+     "grid.501692.9"
+    ],
+    "preferred": "grid.501692.9",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 1799 1293"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q15632112"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/04k0ww995",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://shsu.am/en/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Shirak_State_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "SH",
+     "country_subdivision_name": "Shirak",
+     "lat": 40.7942,
+     "lng": 43.84528,
+     "name": "Gyumri"
+    },
+    "geonames_id": 616635
+   }
+  ],
+  "names": [
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Gyumri State Pedagogical Institute"
+   },
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "SHSU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Shirak State University"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "Shirak State University named after Mikael Nalbandian"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Շիրակի Միքայել Նալբանդյանի անվան պետական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1992,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449435.b"
+    ],
+    "preferred": "grid.449435.b",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "Q14979437"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/04sxw1w14",
+  "links": [
+   {
+    "type": "website",
+    "value": "http://www.stmu.am/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/St._Theresa%27s_Medical_University_of_Yerevan"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "STMU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "alias"
+    ],
+    "value": "St. Theresa Charitable Sisters Medical Institute"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "St. Theresa's Medical University of Yerevan"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1996,
+  "external_ids": [
+   {
+    "all": [
+     "grid.448700.f"
+    ],
+    "preferred": "grid.448700.f",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0545 6226"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q692194"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/04z37sn09",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://eiu.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Eurasia_International_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "EIU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Eurasia International University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Եվրասիա Միջազգային Համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 2000,
+  "external_ids": [
+   {
+    "all": [
+     "grid.448795.3"
+    ],
+    "preferred": "grid.448795.3",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 5900 7514"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q1450693"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/05w92f868",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://ufar.am/fr/"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Fondation_Universit%C3%A9_Fran%C3%A7aise_en_Arm%C3%A9nie"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": "fr",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Fondation Université Française en Arménie"
+   },
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "UFAR"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանում ֆրանսիական համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ },
+ {
+  "admin": {
+   "created": {
+    "date": "2018-11-14",
+    "schema_version": "1.0"
+   },
+   "last_modified": {
+    "date": "2024-12-11",
+    "schema_version": "2.1"
+   }
+  },
+  "domains": [],
+  "established": 1930,
+  "external_ids": [
+   {
+    "all": [
+     "grid.449095.5"
+    ],
+    "preferred": "grid.449095.5",
+    "type": "grid"
+   },
+   {
+    "all": [
+     "0000 0004 0482 6758"
+    ],
+    "preferred": null,
+    "type": "isni"
+   },
+   {
+    "all": [
+     "Q4314967"
+    ],
+    "preferred": null,
+    "type": "wikidata"
+   }
+  ],
+  "id": "https://ror.org/05xvhyj32",
+  "links": [
+   {
+    "type": "website",
+    "value": "https://anau.am"
+   },
+   {
+    "type": "wikipedia",
+    "value": "https://en.wikipedia.org/wiki/Armenian_National_Agrarian_University"
+   }
+  ],
+  "locations": [
+   {
+    "geonames_details": {
+     "continent_code": "AS",
+     "continent_name": "Asia",
+     "country_code": "AM",
+     "country_name": "Armenia",
+     "country_subdivision_code": "ER",
+     "country_subdivision_name": "Yerevan",
+     "lat": 40.18111,
+     "lng": 44.51361,
+     "name": "Yerevan"
+    },
+    "geonames_id": 616052
+   }
+  ],
+  "names": [
+   {
+    "lang": null,
+    "types": [
+     "acronym"
+    ],
+    "value": "ANAU"
+   },
+   {
+    "lang": "en",
+    "types": [
+     "ror_display",
+     "label"
+    ],
+    "value": "Armenian National Agrarian University"
+   },
+   {
+    "lang": "hy",
+    "types": [
+     "label"
+    ],
+    "value": "Հայաստանի ազգային ագրարային համալսարան"
+   }
+  ],
+  "relationships": [],
+  "status": "active",
+  "types": [
+   "education"
+  ]
+ }
+]

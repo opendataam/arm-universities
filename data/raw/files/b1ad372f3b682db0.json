@@ -1,0 +1,2476 @@
+[
+ {
+  "id": "011c0409-7065-4b59-ed52-08d9240fcfba",
+  "en": {
+   "name": "Vanadzor State University after Hovhannes Toumanyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "28 April 2021",
+   "valid_to": "15 January 2025",
+   "next_accreditation": "15 January 2024"
+  },
+  "hy": {
+   "name": "Վանաձորի Հովհաննես Թումանյանի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "28 ապրիլի 2021",
+   "valid_to": "15 հունվարի 2025",
+   "next_accreditation": "15 հունվարի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2021/40",
+   "registration_date": "29 April 2021",
+   "decision_no": "№40",
+   "decision_date": "15 January 2015",
+   "order_no": "539-Ա/2",
+   "order_date": "15 April 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "01739833-0094-482a-ed51-08d9240fcfba",
+  "en": {
+   "name": "University of Traditional Medicine",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "15 January 2021",
+   "valid_to": "15 January 2023",
+   "next_accreditation": "15 January 2022"
+  },
+  "hy": {
+   "name": "Ավանդական բժշկության համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "15 հունվարի 2021",
+   "valid_to": "15 հունվարի 2023",
+   "next_accreditation": "15 հունվարի 2022"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2021/41",
+   "registration_date": "29 April 2021",
+   "decision_no": "№41",
+   "decision_date": "15 January 2021",
+   "order_no": "540-Ա/2",
+   "order_date": "15 April 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "079ad353-5b85-484f-4849-08dabb2e7159",
+  "en": {
+   "name": "Stepanakert «Mesrop Mashtoc» University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "21 April 2023",
+   "valid_to": "21 April 2027",
+   "next_accreditation": "21 April 2026"
+  },
+  "hy": {
+   "name": "Ստեփանակերտի «Մեսրոպ Մաշտոց» համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "21 ապրիլի 2023",
+   "valid_to": "21 ապրիլի 2027",
+   "next_accreditation": "21 ապրիլի 2026"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N 75",
+   "registration_date": "28 April 2023",
+   "decision_no": "N 81",
+   "decision_date": "10 February 2023",
+   "order_no": "N 522-Ա/2",
+   "order_date": "18 April 2023",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "0a88bed4-5ac1-46d5-6fe2-08dcac7acbce",
+  "en": {
+   "name": "Armenian State Pedagogical University after Khachatur Abovyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "17 July 2024",
+   "valid_to": "17 July 2030",
+   "next_accreditation": "17 July 2029"
+  },
+  "hy": {
+   "name": "Խաչատուր Աբովյանի անվան հայկական պետական մանկավարժական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 հուլիսի 2024",
+   "valid_to": "17 հուլիսի 2030",
+   "next_accreditation": "17 հուլիսի 2029"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "N 105",
+   "registration_date": "17 July 2024",
+   "decision_no": "N 111",
+   "decision_date": "10 May 2024",
+   "order_no": "1260-Ա/2",
+   "order_date": "11 July 2024",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1021b840-14b6-4d19-c3d4-08db47de2ace",
+  "en": {
+   "name": "Yerevan State Theatre and Film Institute",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "21 April 2023",
+   "valid_to": "21 April 2027",
+   "next_accreditation": "21 April 2026"
+  },
+  "hy": {
+   "name": "Երևանի թատրոնի և կինոյի պետական ինստիտուտ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "21 ապրիլի 2023",
+   "valid_to": "21 ապրիլի 2027",
+   "next_accreditation": "21 ապրիլի 2026"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "N 73",
+   "registration_date": "28 April 2023",
+   "decision_no": "N 79",
+   "decision_date": "10 February 2023",
+   "order_no": "No 523-Ա/2",
+   "order_date": "18 April 2023",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1534c8cb-c177-4b4f-ed53-08d9240fcfba",
+  "en": {
+   "name": "Northern University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "03 May 2018",
+   "valid_to": "23 March 2022",
+   "next_accreditation": "23 March 2021"
+  },
+  "hy": {
+   "name": "Հյուսիսային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "03 մայիսի 2018",
+   "valid_to": "23 մարտի 2022",
+   "next_accreditation": "23 մարտի 2021"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2018/25",
+   "registration_date": "03 May 2018",
+   "decision_no": "№25",
+   "decision_date": "23 March 2018",
+   "order_no": "376-Ա/2",
+   "order_date": "26 April 2018",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "165a8dfe-5ffd-44c8-ed46-08d9240fcfba",
+  "en": {
+   "name": "Military Aviation University after Armenak Khanperyants",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "18 February 2019",
+   "valid_to": "18 February 2022",
+   "next_accreditation": "27 October 2021"
+  },
+  "hy": {
+   "name": "Արմենակ Խանփերյանցի անվան ռազմական ավիացիոն համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "18 փետրվարի 2019",
+   "valid_to": "18 փետրվարի 2022",
+   "next_accreditation": "27 հոկտեմբերի 2021"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2019/29",
+   "registration_date": "18 February 2019",
+   "decision_no": "№ 29",
+   "decision_date": "27 October 2018",
+   "order_no": "№ 103-Ա/շ",
+   "order_date": "19 February 2019",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "17d983db-cd2c-4033-1c2a-08d920ff9f84",
+  "en": {
+   "name": "Goris State University",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "12 April 2018",
+   "valid_to": "12 April 2020",
+   "next_accreditation": "12 April 2019"
+  },
+  "hy": {
+   "name": "Գորիսի պետական համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "12 ապրիլի 2018",
+   "valid_to": "12 ապրիլի 2020",
+   "next_accreditation": "12 ապրիլի 2019"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2018/26",
+   "registration_date": "22 June 2018",
+   "decision_no": "№ 26",
+   "decision_date": "12 April 2018",
+   "order_no": "№ 585-Ա/շ",
+   "order_date": "12 June 2018",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1c183fdc-f5d7-4961-ed49-08d9240fcfba",
+  "en": {
+   "name": "Yerevan State Lingustic University after Brusov",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "19 December 2019",
+   "valid_to": "18 December 2023",
+   "next_accreditation": "18 December 2022"
+  },
+  "hy": {
+   "name": "Վալերի Բրյուսովի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "19 դեկտեմբերի 2019",
+   "valid_to": "18 դեկտեմբերի 2023",
+   "next_accreditation": "18 դեկտեմբերի 2022"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2020/32",
+   "registration_date": "02 May 2020",
+   "decision_no": "№ 32",
+   "decision_date": "02 May 2020",
+   "order_no": "79Ա12",
+   "order_date": "01 February 2020",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1c955588-6f88-400f-1c23-08d920ff9f84",
+  "en": {
+   "name": "Shirak State University after M. Nalbandyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "17 July 2016",
+   "valid_to": "17 July 2020",
+   "next_accreditation": "21 July 2019"
+  },
+  "hy": {
+   "name": "Շիրակի Մ. Նալբանդյանի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 հուլիսի 2016",
+   "valid_to": "17 հուլիսի 2020",
+   "next_accreditation": "21 հուլիսի 2019"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2016/18",
+   "registration_date": "17 July 2016",
+   "decision_no": "№18",
+   "decision_date": "21 July 2016",
+   "order_no": "№ 722- Ա/շ",
+   "order_date": "15 July 2016",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1f38c242-d8ac-4097-e852-08da55abf2b7",
+  "en": {
+   "name": "American University of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "18 February 2015",
+   "valid_to": "18 February 2024",
+   "next_accreditation": "18 February 2023"
+  },
+  "hy": {
+   "name": "Հայաստանի ամերիկյան համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "18 փետրվարի 2015",
+   "valid_to": "18 փետրվարի 2024",
+   "next_accreditation": "18 փետրվարի 2023"
+  },
+  "card": {
+   "agency": "WASC Senior College and University Commission Burlingame ,California",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "18 February 2015",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "1fd62ebe-b11f-49dc-cf44-08dc33962e0c",
+  "en": {
+   "name": "Yerevan State Lingustic University after Brusov",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "15 February 2024",
+   "valid_to": "15 February 2028",
+   "next_accreditation": "15 February 2027"
+  },
+  "hy": {
+   "name": "Վալերի Բրյուսովի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "15 փետրվարի 2024",
+   "valid_to": "15 փետրվարի 2028",
+   "next_accreditation": "15 փետրվարի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 86",
+   "registration_date": "15 February 2024",
+   "decision_no": "№ 92",
+   "decision_date": "26 December 2023",
+   "order_no": "213-Ա/2",
+   "order_date": "14 February 2024",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "205fcc9f-b28d-4fe4-879f-08dcbab6029f",
+  "en": {
+   "name": "\"My Step\" Charity Foundation",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "12 August 2024",
+   "valid_to": "12 August 2028",
+   "next_accreditation": "12 August 2027"
+  },
+  "hy": {
+   "name": "«Իմ քայլը» բարեգործական հիմնադրամ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 օգոստոսի 2024",
+   "valid_to": "12 օգոստոսի 2028",
+   "next_accreditation": "12 օգոստոսի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 107",
+   "registration_date": "12 August 2024",
+   "decision_no": "№ 113",
+   "decision_date": "04 July 2024",
+   "order_no": "1419-Ա/2",
+   "order_date": "06 August 2024",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "20bdb58a-d128-490a-9b89-08dde3afa134",
+  "en": {
+   "name": "Armenian Medical Institute",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "15 August 2025",
+   "valid_to": "15 August 2029",
+   "next_accreditation": "15 August 2028"
+  },
+  "hy": {
+   "name": "Հայկական բժշկական ինստիտուտ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "15 օգոստոսի 2025",
+   "valid_to": "15 օգոստոսի 2029",
+   "next_accreditation": "15 օգոստոսի 2028"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 133",
+   "registration_date": "15 August 2025",
+   "decision_no": "№ 140",
+   "decision_date": "11 July 2025",
+   "order_no": "1904-Ա/2",
+   "order_date": "14 August 2025",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "27856686-a89b-474b-8007-08da29cca834",
+  "en": {
+   "name": "Goris State University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "26 November 2021",
+   "valid_to": "26 November 2025",
+   "next_accreditation": "26 November 2024"
+  },
+  "hy": {
+   "name": "Գորիսի պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "26 նոյեմբերի 2021",
+   "valid_to": "26 նոյեմբերի 2025",
+   "next_accreditation": "26 նոյեմբերի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N 059",
+   "registration_date": "26 November 2021",
+   "decision_no": "N 59",
+   "decision_date": "21 October 2021",
+   "order_no": "N 1971-Ա/2",
+   "order_date": "26 November 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "28e43591-2e58-4f2d-f4af-08ddafe76bd0",
+  "en": {
+   "name": "Vanadzor State University after Hovhannes Toumanyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "13 June 2025",
+   "valid_to": "13 June 2029",
+   "next_accreditation": "13 June 2028"
+  },
+  "hy": {
+   "name": "Վանաձորի Հովհաննես Թումանյանի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "13 հունիսի 2025",
+   "valid_to": "13 հունիսի 2029",
+   "next_accreditation": "13 հունիսի 2028"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 117",
+   "registration_date": "13 June 2025",
+   "decision_no": "№ 124",
+   "decision_date": "18 April 2025",
+   "order_no": "1365-Ա/2",
+   "order_date": "12 June 2025",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "34dd4bc7-97e1-4c7b-e3ef-08dc861641e9",
+  "en": {
+   "name": "American University of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "06 March 2024",
+   "valid_to": "06 March 2033",
+   "next_accreditation": "06 March 2032"
+  },
+  "hy": {
+   "name": "Հայաստանի ամերիկյան համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "06 մարտի 2024",
+   "valid_to": "06 մարտի 2033",
+   "next_accreditation": "06 մարտի 2032"
+  },
+  "card": {
+   "agency": "WASC Senior College and University Commission Burlingame ,California",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "17 June 2024",
+   "decision_no": null,
+   "decision_date": "06 March 2024",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "36e62d44-61dd-42be-1c26-08d920ff9f84",
+  "en": {
+   "name": "International Scientific-Educational Center of the National Academy of Science of RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "26 June 2017",
+   "valid_to": "26 June 2021",
+   "next_accreditation": "11 June 2020"
+  },
+  "hy": {
+   "name": "Գիտությունների ազգային ակադեմիայի գիտակրթական միջազգային կենտրոն",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "26 հունիսի 2017",
+   "valid_to": "26 հունիսի 2021",
+   "next_accreditation": "11 հունիսի 2020"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2017/21",
+   "registration_date": "26 June 2017",
+   "decision_no": "№21",
+   "decision_date": "11 May 2017",
+   "order_no": "№ 716-Ա/շ",
+   "order_date": "21 June 2017",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "3916b6c3-4401-4694-3755-08d91f5a6be5",
+  "en": {
+   "name": "Armenian National Agrarian University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "04 September 2015",
+   "valid_to": "04 September 2019",
+   "next_accreditation": "21 September 2018"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային ագրարային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "04 սեպտեմբերի 2015",
+   "valid_to": "04 սեպտեմբերի 2019",
+   "next_accreditation": "21 սեպտեմբերի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/5",
+   "registration_date": "04 September 2015",
+   "decision_no": "№5",
+   "decision_date": "21 March 2015",
+   "order_no": "№ 215-Ա/Ք",
+   "order_date": "01 April 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "40439026-eddf-4bf5-e6bc-08df2f3f3e06",
+  "en": {
+   "name": "Military academy named after Vazgen Sargsyan MoD RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "16 October 2026",
+   "valid_to": "15 October 2030",
+   "next_accreditation": "15 October 2029"
+  },
+  "hy": {
+   "name": "ՀՀ ՊՆ «Վազգեն Սարգսյանի անվան ռազմական ակադեմիա» պետական հիմնարկ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "16 հոկտեմբերի 2026",
+   "valid_to": "15 հոկտեմբերի 2030",
+   "next_accreditation": "15 հոկտեմբերի 2029"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 149",
+   "registration_date": "16 October 2026",
+   "decision_no": "№ 161",
+   "decision_date": "24 July 2026",
+   "order_no": "2186-Ա/2",
+   "order_date": "15 October 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "41feecee-18f2-477a-ed47-08d9240fcfba",
+  "en": {
+   "name": "Yerevan «Gladzor» University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "04 September 2015",
+   "valid_to": "04 September 2019",
+   "next_accreditation": "04 September 2018"
+  },
+  "hy": {
+   "name": "Երևանի «Գլաձոր» համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "04 սեպտեմբերի 2015",
+   "valid_to": "04 սեպտեմբերի 2019",
+   "next_accreditation": "04 սեպտեմբերի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/6",
+   "registration_date": "04 September 2015",
+   "decision_no": "№6",
+   "decision_date": "21 March 2015",
+   "order_no": "№ 216-Ա/Ք",
+   "order_date": "01 April 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "440a9308-3fd5-4d0e-3756-08d91f5a6be5",
+  "en": {
+   "name": "Yerevan State Lingustic University after Brusov",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "05 June 2015",
+   "valid_to": "11 April 2019",
+   "next_accreditation": "11 April 2018"
+  },
+  "hy": {
+   "name": "Վալերի Բրյուսովի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "05 հունիսի 2015",
+   "valid_to": "11 ապրիլի 2019",
+   "next_accreditation": "11 ապրիլի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/9",
+   "registration_date": "05 June 2015",
+   "decision_no": "№ 9",
+   "decision_date": "11 April 2015",
+   "order_no": "№ 331-Ա/Ք",
+   "order_date": "22 April 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "4469a45e-ec86-4680-ed4b-08d9240fcfba",
+  "en": {
+   "name": "Armenian State Pedagogical University after Khachatur Abovyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "03 February 2020",
+   "valid_to": "03 February 2024",
+   "next_accreditation": "03 February 2023"
+  },
+  "hy": {
+   "name": "Խաչատուր Աբովյանի անվան հայկական պետական մանկավարժական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "03 փետրվարի 2020",
+   "valid_to": "03 փետրվարի 2024",
+   "next_accreditation": "03 փետրվարի 2023"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2020/34",
+   "registration_date": "03 February 2020",
+   "decision_no": "№34",
+   "decision_date": "01 February 2020",
+   "order_no": "№ 207-Ա/2",
+   "order_date": "19 February 2020",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "5100863c-fcc2-4d9e-375a-08d91f5a6be5",
+  "en": {
+   "name": "Public Administartion Academy of RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "25 May 2015",
+   "valid_to": "25 May 2019",
+   "next_accreditation": "21 May 2018"
+  },
+  "hy": {
+   "name": "ՀՀ Պետական կառավարման ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "25 մայիսի 2015",
+   "valid_to": "25 մայիսի 2019",
+   "next_accreditation": "21 մայիսի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/11",
+   "registration_date": "25 May 2015",
+   "decision_no": "№ 11",
+   "decision_date": "21 May 2015",
+   "order_no": "№ 597-Ա/Ք",
+   "order_date": "22 June 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "5281327b-a060-4271-ee2d-08d97db2be22",
+  "en": {
+   "name": "Yerevan Komitas State Conservatory",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "27 July 2021",
+   "valid_to": "27 July 2025",
+   "next_accreditation": "27 July 2024"
+  },
+  "hy": {
+   "name": "Երևանի Կոմիտասի անվան պետական կոնսերվատորիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "27 հուլիսի 2021",
+   "valid_to": "27 հուլիսի 2025",
+   "next_accreditation": "27 հուլիսի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2020/40",
+   "registration_date": "27 July 2021",
+   "decision_no": "№53",
+   "decision_date": "19 June 2021",
+   "order_no": "N 1205-Ա/2",
+   "order_date": "27 July 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "53f669ad-fb31-4d3b-2349-08daacf05516",
+  "en": {
+   "name": "Shirak State University after M. Nalbandyan",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "18 October 2022",
+   "valid_to": "18 October 2024",
+   "next_accreditation": "18 October 2023"
+  },
+  "hy": {
+   "name": "Շիրակի Մ. Նալբանդյանի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "18 հոկտեմբերի 2022",
+   "valid_to": "18 հոկտեմբերի 2024",
+   "next_accreditation": "18 հոկտեմբերի 2023"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N071",
+   "registration_date": "18 October 2022",
+   "decision_no": "N72",
+   "decision_date": "15 September 2022",
+   "order_no": "1855–Ա/2",
+   "order_date": "12 October 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "551ed21d-c33c-4c4e-3753-08d91f5a6be5",
+  "en": {
+   "name": "Yerevan State Medical University after Mkitar Heratsi",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "07 March 2015",
+   "valid_to": "07 March 2019",
+   "next_accreditation": "21 March 2018"
+  },
+  "hy": {
+   "name": "Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 մարտի 2015",
+   "valid_to": "07 մարտի 2019",
+   "next_accreditation": "21 մարտի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/2",
+   "registration_date": "07 March 2015",
+   "decision_no": "№2",
+   "decision_date": "21 May 2015",
+   "order_no": "№ 130-Ա/Ք",
+   "order_date": "05 March 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "57e2da2c-59e2-449b-d652-08da8b42c1e9",
+  "en": {
+   "name": "Armenian State Institute of Physical Culture and Sport",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "15 August 2022",
+   "valid_to": "12 August 2026",
+   "next_accreditation": "12 August 2025"
+  },
+  "hy": {
+   "name": "Հայաստանի ֆիզիկական կուլտուրայի և սպորտի պետական ինստիտուտ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "15 օգոստոսի 2022",
+   "valid_to": "12 օգոստոսի 2026",
+   "next_accreditation": "12 օգոստոսի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N 064",
+   "registration_date": "12 August 2022",
+   "decision_no": "N 065",
+   "decision_date": "14 July 2022",
+   "order_no": "1440-Ա/2",
+   "order_date": "10 August 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "5934743d-5b4a-4eaf-e6bb-08df2f3f3e06",
+  "en": {
+   "name": "Goris State University",
+   "programme": null,
+   "decision": "4 years with conditions",
+   "valid_from": "16 October 2026",
+   "valid_to": "15 October 2030",
+   "next_accreditation": "15 October 2028"
+  },
+  "hy": {
+   "name": "Գորիսի պետական համալսարան",
+   "programme": null,
+   "decision": "4 տարի պայմանով",
+   "valid_from": "16 հոկտեմբերի 2026",
+   "valid_to": "15 հոկտեմբերի 2030",
+   "next_accreditation": "15 հոկտեմբերի 2028"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 150",
+   "registration_date": "16 October 2026",
+   "decision_no": "№ 162",
+   "decision_date": "24 July 2026",
+   "order_no": "2190-Ա/2",
+   "order_date": "15 October 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "596650f4-d1f7-4f09-24c8-08df14b49547",
+  "en": {
+   "name": "European University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "16 September 2026",
+   "valid_to": "30 September 2031",
+   "next_accreditation": "30 September 2030"
+  },
+  "hy": {
+   "name": "Եվրոպական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "16 սեպտեմբերի 2026",
+   "valid_to": "30 սեպտեմբերի 2031",
+   "next_accreditation": "30 սեպտեմբերի 2030"
+  },
+  "card": {
+   "agency": "Accreditation Agency for Study Programmes of Engineering, Information Science, Natural Sciences and Mathematics Գերմանիա",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "16 September 2026",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "59779bf7-3c7c-4853-1c2b-08d920ff9f84",
+  "en": {
+   "name": "European University",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "12 April 2018",
+   "valid_to": "12 April 2020",
+   "next_accreditation": "12 April 2019"
+  },
+  "hy": {
+   "name": "Եվրոպական համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "12 ապրիլի 2018",
+   "valid_to": "12 ապրիլի 2020",
+   "next_accreditation": "12 ապրիլի 2019"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2018/27",
+   "registration_date": "22 June 2018",
+   "decision_no": "№ 27",
+   "decision_date": "12 April 2018",
+   "order_no": "№ 586.Ա/շ",
+   "order_date": "12 June 2018",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "5b433a78-f2e9-4923-e6b9-08df2f3f3e06",
+  "en": {
+   "name": "Russian-Armenian University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "16 October 2026",
+   "valid_to": "15 October 2032",
+   "next_accreditation": "15 October 2031"
+  },
+  "hy": {
+   "name": "Ռուս-Հայկական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "16 հոկտեմբերի 2026",
+   "valid_to": "15 հոկտեմբերի 2032",
+   "next_accreditation": "15 հոկտեմբերի 2031"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 152",
+   "registration_date": "16 October 2026",
+   "decision_no": "№ 164",
+   "decision_date": "24 July 2026",
+   "order_no": "2189-Ա/2",
+   "order_date": "15 October 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "5df8b199-36c2-4bb6-d651-08da8b42c1e9",
+  "en": {
+   "name": "Gavar Statete University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "12 August 2022",
+   "valid_to": "12 August 2026",
+   "next_accreditation": "12 August 2025"
+  },
+  "hy": {
+   "name": "Գավառի պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 օգոստոսի 2022",
+   "valid_to": "12 օգոստոսի 2026",
+   "next_accreditation": "12 օգոստոսի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N 063",
+   "registration_date": "16 August 2022",
+   "decision_no": "N64",
+   "decision_date": "14 July 2022",
+   "order_no": "N 1439-Ա/2",
+   "order_date": "14 July 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "5e77af61-1380-4323-2587-08daff7d48e5",
+  "en": {
+   "name": "National University of Architecture and Construction of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "30 December 2022",
+   "valid_to": "30 December 2028",
+   "next_accreditation": "30 December 2027"
+  },
+  "hy": {
+   "name": "Ճարտարապետության և շինարարության Հայաստանի ազգային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "30 դեկտեմբերի 2022",
+   "valid_to": "30 դեկտեմբերի 2028",
+   "next_accreditation": "30 դեկտեմբերի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "N 72",
+   "registration_date": "26 January 2023",
+   "decision_no": "N 78",
+   "decision_date": "29 November 2022",
+   "order_no": "N 2491 Ա/2",
+   "order_date": "28 December 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "66aab9dd-e15d-48da-2585-08daff7d48e5",
+  "en": {
+   "name": "State Academy of Fine Arts of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "30 December 2022",
+   "valid_to": "30 December 2026",
+   "next_accreditation": "30 December 2025"
+  },
+  "hy": {
+   "name": "Հայաստանի գեղարվեստի պետական ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "30 դեկտեմբերի 2022",
+   "valid_to": "30 դեկտեմբերի 2026",
+   "next_accreditation": "30 դեկտեմբերի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "N 70",
+   "registration_date": "26 January 2023",
+   "decision_no": "N 76",
+   "decision_date": "15 November 2022",
+   "order_no": "N 2493 Ա/2",
+   "order_date": "28 December 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "66f7f0c7-77c9-4ce3-ed45-08d9240fcfba",
+  "en": {
+   "name": "Military University after Vazgen Sargsyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "18 February 2019",
+   "valid_to": "18 February 2022",
+   "next_accreditation": "27 October 2021"
+  },
+  "hy": {
+   "name": "Վազգեն Սարգսյանի անվան ռազմական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "18 փետրվարի 2019",
+   "valid_to": "18 փետրվարի 2022",
+   "next_accreditation": "27 հոկտեմբերի 2021"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2019/28",
+   "registration_date": "18 February 2019",
+   "decision_no": "№ 28",
+   "decision_date": "27 October 2018",
+   "order_no": "№ 100-Ա/շ",
+   "order_date": "12 February 2019",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "67c35d6b-a101-4c32-3759-08d91f5a6be5",
+  "en": {
+   "name": "Armenian State University of Economics",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "25 May 2015",
+   "valid_to": "25 May 2019",
+   "next_accreditation": "21 May 2018"
+  },
+  "hy": {
+   "name": "Հայաստանի պետական տնտեսագիտական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "25 մայիսի 2015",
+   "valid_to": "25 մայիսի 2019",
+   "next_accreditation": "21 մայիսի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/12",
+   "registration_date": "25 May 2015",
+   "decision_no": "№12",
+   "decision_date": "21 May 2015",
+   "order_no": "№ 598-Ա/Ք",
+   "order_date": "22 June 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "69ab00ec-665a-4f66-ed4f-08d9240fcfba",
+  "en": {
+   "name": "Public Administartion Academy of RA",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "24 December 2020",
+   "valid_to": "24 December 2022",
+   "next_accreditation": "24 December 2021"
+  },
+  "hy": {
+   "name": "ՀՀ Պետական կառավարման ակադեմիա",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "24 դեկտեմբերի 2020",
+   "valid_to": "24 դեկտեմբերի 2022",
+   "next_accreditation": "24 դեկտեմբերի 2021"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2021/37",
+   "registration_date": "29 April 2021",
+   "decision_no": "№37",
+   "decision_date": "24 December 2020",
+   "order_no": "565-A/2",
+   "order_date": "19 April 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "6ea31684-6ab6-4840-3752-08d91f5a6be5",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "03 July 2015",
+   "valid_to": "03 July 2021",
+   "next_accreditation": "03 July 2020"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "03 հուլիսի 2015",
+   "valid_to": "03 հուլիսի 2021",
+   "next_accreditation": "03 հուլիսի 2020"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/1",
+   "registration_date": "03 July 2015",
+   "decision_no": "№1",
+   "decision_date": "21 February 2015",
+   "order_no": "№128-Ա/Ք",
+   "order_date": "05 March 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "721d3ac6-2c04-4dc5-0bd1-08db83805546",
+  "en": {
+   "name": "Eurasia International University",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "16 November 2015",
+   "valid_to": "03 November 2017",
+   "next_accreditation": "03 October 2016"
+  },
+  "hy": {
+   "name": "Եվրասիա միջազգային համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "16 նոյեմբերի 2015",
+   "valid_to": "03 նոյեմբերի 2017",
+   "next_accreditation": "03 հոկտեմբերի 2016"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 14, ԻՀ № 017",
+   "registration_date": "27 November 2015",
+   "decision_no": "№ 14, ԻՀ № 017",
+   "decision_date": "03 November 2015",
+   "order_no": "№ 959-Ա/Ք",
+   "order_date": "16 November 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "73d9085e-f038-474b-e851-08da55abf2b7",
+  "en": {
+   "name": "International Scientific-Educational Center of the National Academy of Science of RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "10 June 2022",
+   "valid_to": "10 June 2026",
+   "next_accreditation": "10 June 2025"
+  },
+  "hy": {
+   "name": "Գիտությունների ազգային ակադեմիայի գիտակրթական միջազգային կենտրոն",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "10 հունիսի 2022",
+   "valid_to": "10 հունիսի 2026",
+   "next_accreditation": "10 հունիսի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 58",
+   "registration_date": "10 June 2022",
+   "decision_no": "№ 63",
+   "decision_date": "22 April 2022",
+   "order_no": "№1110–4/2",
+   "order_date": "09 June 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "78f6b6d4-4819-47a9-ee2a-08d97db2be22",
+  "en": {
+   "name": "Armenian Medical Institute",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "25 June 2021",
+   "valid_to": "24 June 2025",
+   "next_accreditation": "24 June 2024"
+  },
+  "hy": {
+   "name": "Հայկական բժշկական ինստիտուտ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "25 հունիսի 2021",
+   "valid_to": "24 հունիսի 2025",
+   "next_accreditation": "24 հունիսի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2020/37",
+   "registration_date": "05 May 2021",
+   "decision_no": "№43",
+   "decision_date": "05 May 2021",
+   "order_no": "ԻՀ №043",
+   "order_date": "22 June 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "7c11b6a5-66e8-4a31-4848-08dabb2e7159",
+  "en": {
+   "name": "Stepanakert «Grigor Narekatsy» University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "21 November 2022",
+   "valid_to": "21 November 2026",
+   "next_accreditation": "21 November 2025"
+  },
+  "hy": {
+   "name": "Ստեփանակերտի «Գրիգոր Նարեկացի» համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "21 նոյեմբերի 2022",
+   "valid_to": "21 նոյեմբերի 2026",
+   "next_accreditation": "21 նոյեմբերի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ №072",
+   "registration_date": "21 November 2022",
+   "decision_no": "N 73",
+   "decision_date": "10 October 2022",
+   "order_no": "N 2108-Ա/2",
+   "order_date": "16 November 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "7e290b42-3076-4a0e-634f-08de7458e7e9",
+  "en": {
+   "name": "Armenian State University of Economics",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "23 February 2026",
+   "valid_to": "23 February 2032",
+   "next_accreditation": "23 February 2031"
+  },
+  "hy": {
+   "name": "Հայաստանի պետական տնտեսագիտական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "23 փետրվարի 2026",
+   "valid_to": "23 փետրվարի 2032",
+   "next_accreditation": "23 փետրվարի 2031"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "Nº 134",
+   "registration_date": "23 February 2026",
+   "decision_no": "Nº 141",
+   "decision_date": "14 November 2025",
+   "order_no": "Nº 217-Ա/2",
+   "order_date": "13 February 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "82a34671-9dbb-4b7e-1c28-08d920ff9f84",
+  "en": {
+   "name": "Crisis Management State Academy of RA",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "15 December 2017",
+   "valid_to": "15 December 2019",
+   "next_accreditation": "20 October 2018"
+  },
+  "hy": {
+   "name": "ՀՀ Ճգնաժամային կառավարման պետական ակադեմիա",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "15 դեկտեմբերի 2017",
+   "valid_to": "15 դեկտեմբերի 2019",
+   "next_accreditation": "20 հոկտեմբերի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2017/23",
+   "registration_date": "15 December 2017",
+   "decision_no": "№ 23",
+   "decision_date": "20 October 2017",
+   "order_no": "№ 1420-Ա/շ",
+   "order_date": "12 May 2017",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "83b6303e-db5e-47be-375b-08d91f5a6be5",
+  "en": {
+   "name": "Vanadzor State University after Hovhannes Toumanyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "28 October 2015",
+   "valid_to": "28 October 2019",
+   "next_accreditation": "10 October 2018"
+  },
+  "hy": {
+   "name": "Վանաձորի Հովհաննես Թումանյանի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "28 հոկտեմբերի 2015",
+   "valid_to": "28 հոկտեմբերի 2019",
+   "next_accreditation": "10 հոկտեմբերի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/16",
+   "registration_date": "28 October 2015",
+   "decision_no": "№16",
+   "decision_date": "10 October 2015",
+   "order_no": "№ 900-Ա/Ք",
+   "order_date": "23 October 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "83c7881d-0470-4428-6566-08ddf12ca6b6",
+  "en": {
+   "name": "«Progress» University of Gyumri",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "11 July 2025",
+   "valid_to": "11 July 2030",
+   "next_accreditation": "11 July 2029"
+  },
+  "hy": {
+   "name": "Գյումրի «Պրոգրես» համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "11 հուլիսի 2025",
+   "valid_to": "11 հուլիսի 2030",
+   "next_accreditation": "11 հուլիսի 2029"
+  },
+  "card": {
+   "agency": "Eurasian Сentre for Accreditation and Quality Assurance in Higher Education and Health Care Ղազախստան",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "28 August 2025",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "895316b4-8461-403b-ee2b-08d97db2be22",
+  "en": {
+   "name": "Armenian National Agrarian University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "22 June 2021",
+   "valid_to": "21 June 2025",
+   "next_accreditation": "21 June 2024"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային ագրարային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "22 հունիսի 2021",
+   "valid_to": "21 հունիսի 2025",
+   "next_accreditation": "21 հունիսի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2020/38",
+   "registration_date": "21 June 2021",
+   "decision_no": "№42",
+   "decision_date": "15 March 2021",
+   "order_no": "№ 948-Ա/2",
+   "order_date": "18 July 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "8a313386-2a8a-4e78-0bd0-08db83805546",
+  "en": {
+   "name": "Public Administartion Academy of RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "12 July 2023",
+   "valid_to": "12 July 2027",
+   "next_accreditation": "12 July 2026"
+  },
+  "hy": {
+   "name": "ՀՀ Պետական կառավարման ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 հուլիսի 2023",
+   "valid_to": "12 հուլիսի 2027",
+   "next_accreditation": "12 հուլիսի 2026"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 82",
+   "registration_date": "13 July 2023",
+   "decision_no": "№ 88",
+   "decision_date": "08 June 2023",
+   "order_no": "1058-Ա/2",
+   "order_date": "12 July 2023",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "8a335ecb-ea48-4d75-da65-08db93313880",
+  "en": {
+   "name": "Erebuni Medical Academy",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "30 June 2023",
+   "valid_to": "29 June 2026",
+   "next_accreditation": "30 June 2025"
+  },
+  "hy": {
+   "name": "«Էրեբունի» բժշկական ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "30 հունիսի 2023",
+   "valid_to": "29 հունիսի 2026",
+   "next_accreditation": "30 հունիսի 2025"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "02 August 2023",
+   "decision_no": "N 76",
+   "decision_date": "30 June 2023",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "90897e84-92ac-4099-ed48-08d9240fcfba",
+  "en": {
+   "name": "Eurasia International University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "27 November 2018",
+   "valid_to": "27 November 2022",
+   "next_accreditation": "27 November 2021"
+  },
+  "hy": {
+   "name": "Եվրասիա միջազգային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "27 նոյեմբերի 2018",
+   "valid_to": "27 նոյեմբերի 2022",
+   "next_accreditation": "27 նոյեմբերի 2021"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2019/30",
+   "registration_date": "18 February 2019",
+   "decision_no": "№ 30",
+   "decision_date": "27 November 2018",
+   "order_no": "№ 102-Ա/շ",
+   "order_date": "12 February 2019",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "921456ff-3b35-486f-1c27-08d920ff9f84",
+  "en": {
+   "name": "Gavar Statete University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "27 July 2017",
+   "valid_to": "27 July 2021",
+   "next_accreditation": "25 July 2020"
+  },
+  "hy": {
+   "name": "Գավառի պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "27 հուլիսի 2017",
+   "valid_to": "27 հուլիսի 2021",
+   "next_accreditation": "25 հուլիսի 2020"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2017/22",
+   "registration_date": "27 July 2017",
+   "decision_no": "№22",
+   "decision_date": "15 June 2017",
+   "order_no": "N 813-Ա/շ",
+   "order_date": "25 July 2017",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "94561af0-af3e-4166-cf43-08dc33962e0c",
+  "en": {
+   "name": "Eurasia International University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "15 February 2024",
+   "valid_to": "15 February 2028",
+   "next_accreditation": "15 February 2027"
+  },
+  "hy": {
+   "name": "Եվրասիա միջազգային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "15 փետրվարի 2024",
+   "valid_to": "15 փետրվարի 2028",
+   "next_accreditation": "15 փետրվարի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 85",
+   "registration_date": "15 February 2024",
+   "decision_no": "№ 91",
+   "decision_date": "26 December 2023",
+   "order_no": "214-Ա/2",
+   "order_date": "14 February 2024",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "9c73a2ac-3e94-4d58-3757-08d91f5a6be5",
+  "en": {
+   "name": "Yerevan Komitas State Conservatory",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "05 June 2015",
+   "valid_to": "05 June 2019",
+   "next_accreditation": "05 June 2018"
+  },
+  "hy": {
+   "name": "Երևանի Կոմիտասի անվան պետական կոնսերվատորիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "05 հունիսի 2015",
+   "valid_to": "05 հունիսի 2019",
+   "next_accreditation": "05 հունիսի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/8",
+   "registration_date": "05 June 2015",
+   "decision_no": "№8",
+   "decision_date": "11 April 2015",
+   "order_no": "№ 332-Ա/Ք",
+   "order_date": "22 April 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "9f3cc3dd-e72b-440a-ed50-08d9240fcfba",
+  "en": {
+   "name": "Yerevan State Medical University after Mkitar Heratsi",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "28 April 2021",
+   "valid_to": "24 December 2026",
+   "next_accreditation": "24 December 2025"
+  },
+  "hy": {
+   "name": "Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "28 ապրիլի 2021",
+   "valid_to": "24 դեկտեմբերի 2026",
+   "next_accreditation": "24 դեկտեմբերի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2021/36",
+   "registration_date": "29 April 2021",
+   "decision_no": "№36",
+   "decision_date": "24 December 2025",
+   "order_no": "438-Ա/2",
+   "order_date": "24 March 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "a6371656-7266-4810-afdc-08d9cadd003c",
+  "en": {
+   "name": "European University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "20 August 2021",
+   "valid_to": "20 August 2025",
+   "next_accreditation": "20 August 2024"
+  },
+  "hy": {
+   "name": "Եվրոպական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "20 օգոստոսի 2021",
+   "valid_to": "20 օգոստոսի 2025",
+   "next_accreditation": "20 օգոստոսի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "51",
+   "registration_date": "20 August 2021",
+   "decision_no": "№55",
+   "decision_date": "24 July 2021",
+   "order_no": "N 1355-Ա/2",
+   "order_date": "18 August 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "a799d486-98f6-4ee6-8008-08da29cca834",
+  "en": {
+   "name": "Artsakh State University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "26 November 2021",
+   "valid_to": "26 November 2025",
+   "next_accreditation": "26 November 2024"
+  },
+  "hy": {
+   "name": "Արցախի պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "26 նոյեմբերի 2021",
+   "valid_to": "26 նոյեմբերի 2025",
+   "next_accreditation": "26 նոյեմբերի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N 060",
+   "registration_date": "26 November 2021",
+   "decision_no": "N 60",
+   "decision_date": "26 November 2021",
+   "order_no": "N 1972-Ա/2",
+   "order_date": "26 November 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "aab09f90-aeac-4001-1c24-08d920ff9f84",
+  "en": {
+   "name": "Armenian State Institute of Physical Culture and Sport",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "25 November 2016",
+   "valid_to": "25 November 2020",
+   "next_accreditation": "19 November 2019"
+  },
+  "hy": {
+   "name": "Հայաստանի ֆիզիկական կուլտուրայի և սպորտի պետական ինստիտուտ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "25 նոյեմբերի 2016",
+   "valid_to": "25 նոյեմբերի 2020",
+   "next_accreditation": "19 նոյեմբերի 2019"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2016/19",
+   "registration_date": "25 November 2016",
+   "decision_no": "№19",
+   "decision_date": "19 October 2016",
+   "order_no": "1177-Ա/2",
+   "order_date": "17 November 2016",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b0bccde2-8e77-455d-8009-08da29cca834",
+  "en": {
+   "name": "Shushi University of Technology",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "27 July 2021",
+   "valid_to": "27 July 2023",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Շուշիի տեխնոլոգիական համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "27 հուլիսի 2021",
+   "valid_to": "27 հուլիսի 2023",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ N 052",
+   "registration_date": "19 June 2021",
+   "decision_no": "N 52",
+   "decision_date": "19 June 2021",
+   "order_no": "N 1204-Ա/2",
+   "order_date": "27 July 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b720be91-250a-4524-ed4a-08d9240fcfba",
+  "en": {
+   "name": "Educational Complex of Police of the RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "18 December 2019",
+   "valid_to": "18 December 2023",
+   "next_accreditation": "18 December 2022"
+  },
+  "hy": {
+   "name": "ՀՀ Ոստիկանության կրթահամալիր",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "18 դեկտեմբերի 2019",
+   "valid_to": "18 դեկտեմբերի 2023",
+   "next_accreditation": "18 դեկտեմբերի 2022"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2020/33",
+   "registration_date": "03 February 2020",
+   "decision_no": "№33",
+   "decision_date": "18 December 2019",
+   "order_no": "79Ա/12",
+   "order_date": "01 February 2020",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b80bb18f-00ad-4e67-2586-08daff7d48e5",
+  "en": {
+   "name": "Northern University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "30 December 2022",
+   "valid_to": "30 December 2026",
+   "next_accreditation": "30 December 2025"
+  },
+  "hy": {
+   "name": "Հյուսիսային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "30 դեկտեմբերի 2022",
+   "valid_to": "30 դեկտեմբերի 2026",
+   "next_accreditation": "30 դեկտեմբերի 2025"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "N 71",
+   "registration_date": "26 January 2023",
+   "decision_no": "N 77",
+   "decision_date": "15 November 2022",
+   "order_no": "N 2492 Ա/2",
+   "order_date": "28 December 2022",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "b98975cc-f986-4884-3754-08d91f5a6be5",
+  "en": {
+   "name": "National Polytechnic University of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "07 March 2015",
+   "valid_to": "07 March 2019",
+   "next_accreditation": "07 March 2018"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային պոլիտեխնիկական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 մարտի 2015",
+   "valid_to": "07 մարտի 2019",
+   "next_accreditation": "07 մարտի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/3",
+   "registration_date": "07 March 2015",
+   "decision_no": "№3",
+   "decision_date": "21 February 2015",
+   "order_no": "№ 129-Ա/Ք",
+   "order_date": "05 March 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "badf5fd6-5c7e-4bdf-1c29-08d920ff9f84",
+  "en": {
+   "name": "State Academy of Fine Arts of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "26 March 2018",
+   "valid_to": "26 March 2022",
+   "next_accreditation": "15 February 2021"
+  },
+  "hy": {
+   "name": "Հայաստանի գեղարվեստի պետական ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "26 մարտի 2018",
+   "valid_to": "26 մարտի 2022",
+   "next_accreditation": "15 փետրվարի 2021"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2018/24",
+   "registration_date": "26 March 2018",
+   "decision_no": "№24",
+   "decision_date": "15 February 2018",
+   "order_no": "N 243- Ա/շ",
+   "order_date": "19 March 2018",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c2835750-bc1c-4f47-879e-08dcbab6029f",
+  "en": {
+   "name": "French University in Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "12 August 2024",
+   "valid_to": "12 August 2028",
+   "next_accreditation": "12 August 2027"
+  },
+  "hy": {
+   "name": "Հայաստանում Ֆրանսիական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 օգոստոսի 2024",
+   "valid_to": "12 օգոստոսի 2028",
+   "next_accreditation": "12 օգոստոսի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 106",
+   "registration_date": "12 August 2024",
+   "decision_no": "№ 112",
+   "decision_date": "04 July 2024",
+   "order_no": "1418-Ա/2",
+   "order_date": "06 August 2024",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c438e426-a53a-4246-a5ac-08dbe7668bb5",
+  "en": {
+   "name": "Armenian-Russian International University «Mkitar Gosh»",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "16 November 2023",
+   "valid_to": "16 November 2027",
+   "next_accreditation": "16 November 2026"
+  },
+  "hy": {
+   "name": "«Մխիթար Գոշ» հայ-ռուսական միջազգային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "16 նոյեմբերի 2023",
+   "valid_to": "16 նոյեմբերի 2027",
+   "next_accreditation": "16 նոյեմբերի 2026"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "84",
+   "registration_date": "16 November 2023",
+   "decision_no": "90",
+   "decision_date": "16 October 2023",
+   "order_no": "2354-Ա/2",
+   "order_date": "10 November 2023",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c4ef8fc7-2f7b-4054-e853-08da55abf2b7",
+  "en": {
+   "name": "Armenian-Russian International University «Mkitar Gosh»",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "30 July 2015",
+   "valid_to": "30 July 2017",
+   "next_accreditation": "30 July 2016"
+  },
+  "hy": {
+   "name": "«Մխիթար Գոշ» հայ-ռուսական միջազգային համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "30 հուլիսի 2015",
+   "valid_to": "30 հուլիսի 2017",
+   "next_accreditation": "30 հուլիսի 2016"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ԻՀ №014",
+   "registration_date": "31 July 2015",
+   "decision_no": "№ 13",
+   "decision_date": "03 July 2015",
+   "order_no": "№ 711-Ա/Ք",
+   "order_date": "28 July 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "c627a118-f657-46e9-da75-08ddb7aad954",
+  "en": {
+   "name": "Shirak State University after M. Nalbandyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "23 April 2025",
+   "valid_to": "23 April 2029",
+   "next_accreditation": "23 April 2028"
+  },
+  "hy": {
+   "name": "Շիրակի Մ. Նալբանդյանի անվան պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "23 ապրիլի 2025",
+   "valid_to": "23 ապրիլի 2029",
+   "next_accreditation": "23 ապրիլի 2028"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 108",
+   "registration_date": "23 April 2025",
+   "decision_no": "№ 114",
+   "decision_date": "01 March 2025",
+   "order_no": "920-Ա/2",
+   "order_date": "22 April 2025",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "ce447b85-6626-4654-ff65-08deebbd1f5c",
+  "en": {
+   "name": "Erebuni Medical Academy",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "12 June 2026",
+   "valid_to": "11 June 2031",
+   "next_accreditation": "11 June 2030"
+  },
+  "hy": {
+   "name": "«Էրեբունի» բժշկական ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "12 հունիսի 2026",
+   "valid_to": "11 հունիսի 2031",
+   "next_accreditation": "11 հունիսի 2030"
+  },
+  "card": {
+   "agency": "Independent Agency for Accreditation and Rating Ղազախստան",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "27 July 2026",
+   "decision_no": null,
+   "decision_date": "12 June 2026",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "cf2189c4-d692-40eb-6fe1-08dcac7acbce",
+  "en": {
+   "name": "University of Traditional Medicine",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "17 July 2024",
+   "valid_to": "17 July 2028",
+   "next_accreditation": "17 July 2027"
+  },
+  "hy": {
+   "name": "Ավանդական բժշկության համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "17 հուլիսի 2024",
+   "valid_to": "17 հուլիսի 2028",
+   "next_accreditation": "17 հուլիսի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "N 104",
+   "registration_date": "17 July 2024",
+   "decision_no": "N 110",
+   "decision_date": "10 May 2024",
+   "order_no": "1259-Ա/2",
+   "order_date": "11 July 2024",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "cf422b4e-8355-4d7a-1c25-08d920ff9f84",
+  "en": {
+   "name": "Yerevan State Theatre and Film Institute",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "25 November 2016",
+   "valid_to": "25 November 2020",
+   "next_accreditation": "19 November 2019"
+  },
+  "hy": {
+   "name": "Երևանի թատրոնի և կինոյի պետական ինստիտուտ",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "25 նոյեմբերի 2016",
+   "valid_to": "25 նոյեմբերի 2020",
+   "next_accreditation": "19 նոյեմբերի 2019"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2016/20",
+   "registration_date": "25 November 2016",
+   "decision_no": "№20",
+   "decision_date": "19 October 2016",
+   "order_no": "1178-Ա/2",
+   "order_date": "17 November 2016",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "cf6eddb6-b86a-40b2-e6ba-08df2f3f3e06",
+  "en": {
+   "name": "Armenian National Agrarian University",
+   "programme": null,
+   "decision": "4 years with conditions",
+   "valid_from": "30 October 2026",
+   "valid_to": "29 October 2030",
+   "next_accreditation": "29 October 2028"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային ագրարային համալսարան",
+   "programme": null,
+   "decision": "4 տարի պայմանով",
+   "valid_from": "30 հոկտեմբերի 2026",
+   "valid_to": "29 հոկտեմբերի 2030",
+   "next_accreditation": "29 հոկտեմբերի 2028"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 151",
+   "registration_date": "30 October 2026",
+   "decision_no": "№ 163",
+   "decision_date": "24 July 2026",
+   "order_no": "2273-Ա/2",
+   "order_date": "29 October 2026",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "d8cca8c4-8606-4dc1-f302-08dab65455a9",
+  "en": {
+   "name": "Agricultural University of Yerevan",
+   "programme": null,
+   "decision": "Negative",
+   "valid_from": "06 July 2015",
+   "valid_to": "07 July 2015",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի գյուղատնտեսական համալսարան",
+   "programme": null,
+   "decision": "Չհավատարմագրված",
+   "valid_from": "06 հուլիսի 2015",
+   "valid_to": "07 հուլիսի 2015",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "06 July 2015",
+   "decision_no": null,
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "dcfcb355-fe29-44ac-ed4e-08d9240fcfba",
+  "en": {
+   "name": "Crisis Management State Academy of RA",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "15 January 2021",
+   "valid_to": "15 January 2025",
+   "next_accreditation": "15 January 2024"
+  },
+  "hy": {
+   "name": "ՀՀ Ճգնաժամային կառավարման պետական ակադեմիա",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "15 հունվարի 2021",
+   "valid_to": "15 հունվարի 2025",
+   "next_accreditation": "15 հունվարի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2021/39",
+   "registration_date": "29 April 2021",
+   "decision_no": "N 39",
+   "decision_date": "15 January 2021",
+   "order_no": "545-Ա/2",
+   "order_date": "15 April 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "dfbde0a8-dcb1-4ad8-375c-08d91f5a6be5",
+  "en": {
+   "name": "Armenian State Pedagogical University after Khachatur Abovyan",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "28 October 2015",
+   "valid_to": "28 October 2019",
+   "next_accreditation": "10 October 2018"
+  },
+  "hy": {
+   "name": "Խաչատուր Աբովյանի անվան հայկական պետական մանկավարժական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "28 հոկտեմբերի 2015",
+   "valid_to": "28 հոկտեմբերի 2019",
+   "next_accreditation": "10 հոկտեմբերի 2018"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/15",
+   "registration_date": "28 October 2015",
+   "decision_no": "№15",
+   "decision_date": "10 October 2015",
+   "order_no": "№ 901-Ա/Ք",
+   "order_date": "23 October 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "e024b0bb-2696-4df7-da76-08ddb7aad954",
+  "en": {
+   "name": "Educational Complex of the Ministry of Internal Affairs",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "23 April 2025",
+   "valid_to": "23 April 2029",
+   "next_accreditation": "23 April 2028"
+  },
+  "hy": {
+   "name": "ՆԳՆ կրթահամալիր",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "23 ապրիլի 2025",
+   "valid_to": "23 ապրիլի 2029",
+   "next_accreditation": "23 ապրիլի 2028"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 109",
+   "registration_date": "23 April 2025",
+   "decision_no": "№ 115",
+   "decision_date": "01 March 2025",
+   "order_no": "921-Ա/2",
+   "order_date": "22 April 2025",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "ebe8ea76-9783-4070-420f-08dddf07d2db",
+  "en": {
+   "name": "Yerevan «Haybusak» University",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "29 June 2023",
+   "valid_to": "29 June 2026",
+   "next_accreditation": "29 June 2025"
+  },
+  "hy": {
+   "name": "Երևանի «Հայբուսակ» համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "29 հունիսի 2023",
+   "valid_to": "29 հունիսի 2026",
+   "next_accreditation": "29 հունիսի 2025"
+  },
+  "card": {
+   "agency": "Estonian Quality Agency for Education Estonia",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "06 August 2025",
+   "decision_no": null,
+   "decision_date": "29 June 2023",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "f3705cdb-3ba3-4bcc-e854-08da55abf2b7",
+  "en": {
+   "name": "Armenian-Russian International University «Mkitar Gosh»",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "18 October 2019",
+   "valid_to": "18 October 2023",
+   "next_accreditation": "23 September 2022"
+  },
+  "hy": {
+   "name": "«Մխիթար Գոշ» հայ-ռուսական միջազգային համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "18 հոկտեմբերի 2019",
+   "valid_to": "18 հոկտեմբերի 2023",
+   "next_accreditation": "23 սեպտեմբերի 2022"
+  },
+  "card": {
+   "agency": "Agency for Higher Education Quality Assurance and Career Development Ռուսաստան",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "18 October 2019",
+   "decision_no": null,
+   "order_no": "А-273/092019",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "f41202d9-37aa-496a-4847-08dabb2e7159",
+  "en": {
+   "name": "Yerevan «Haybusak» University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "04 July 2019",
+   "valid_to": "04 July 2022",
+   "next_accreditation": "01 January 0001"
+  },
+  "hy": {
+   "name": "Երևանի «Հայբուսակ» համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "04 հուլիսի 2019",
+   "valid_to": "04 հուլիսի 2022",
+   "next_accreditation": "01 հունվարի 0001"
+  },
+  "card": {
+   "agency": "Estonian Quality Agency for Education Estonia",
+   "accreditation_type": "Institutional",
+   "report_no": null,
+   "registration_date": "04 July 2020",
+   "decision_no": null,
+   "decision_date": "22 November 2019",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "f44f9c92-1a64-48ee-234a-08daacf05516",
+  "en": {
+   "name": "National Polytechnic University of Armenia",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "07 June 2018",
+   "valid_to": "07 June 2023",
+   "next_accreditation": "20 February 2023"
+  },
+  "hy": {
+   "name": "Հայաստանի ազգային պոլիտեխնիկական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "07 հունիսի 2018",
+   "valid_to": "07 հունիսի 2023",
+   "next_accreditation": "20 փետրվարի 2023"
+  },
+  "card": {
+   "agency": "National Agency for Quality Assessment and Accreditation of Spain Իսպանիա",
+   "accreditation_type": "Institutional",
+   "report_no": "№AIA0006/2018",
+   "registration_date": "07 June 2018",
+   "decision_no": null,
+   "decision_date": "20 February 2018",
+   "order_no": null,
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "fc157bc2-8062-4e0b-3758-08d91f5a6be5",
+  "en": {
+   "name": "Northern University",
+   "programme": null,
+   "decision": "Positive with some conditions",
+   "valid_from": "04 September 2015",
+   "valid_to": "04 September 2017",
+   "next_accreditation": "04 September 2016"
+  },
+  "hy": {
+   "name": "Հյուսիսային համալսարան",
+   "programme": null,
+   "decision": "Պայմանական հավատարմագրված",
+   "valid_from": "04 սեպտեմբերի 2015",
+   "valid_to": "04 սեպտեմբերի 2017",
+   "next_accreditation": "04 սեպտեմբերի 2016"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2015/4",
+   "registration_date": "04 September 2015",
+   "decision_no": "№4",
+   "decision_date": "21 March 2015",
+   "order_no": "№ 217-Ա/Ք",
+   "order_date": "01 April 2015",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "fc36f17f-e646-41e6-ee2c-08d97db2be22",
+  "en": {
+   "name": "Armenian State University of Economics",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "27 July 2021",
+   "valid_to": "27 July 2025",
+   "next_accreditation": "24 July 2024"
+  },
+  "hy": {
+   "name": "Հայաստանի պետական տնտեսագիտական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "27 հուլիսի 2021",
+   "valid_to": "27 հուլիսի 2025",
+   "next_accreditation": "24 հուլիսի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2019/39",
+   "registration_date": "27 July 2021",
+   "decision_no": "№54",
+   "decision_date": "19 June 2021",
+   "order_no": "N 1206-Ա/2",
+   "order_date": "27 July 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "fc7b3bbc-9f64-49a6-afdb-08d9cadd003c",
+  "en": {
+   "name": "Yerevan «Gladzor» University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "20 August 2021",
+   "valid_to": "20 August 2025",
+   "next_accreditation": "20 August 2024"
+  },
+  "hy": {
+   "name": "Երևանի «Գլաձոր» համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "20 օգոստոսի 2021",
+   "valid_to": "20 օգոստոսի 2025",
+   "next_accreditation": "20 օգոստոսի 2024"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "ANQA/2019/41",
+   "registration_date": "20 August 2021",
+   "decision_no": "N 56",
+   "decision_date": "24 July 2021",
+   "order_no": "N 1356-Ա/2",
+   "order_date": "18 September 2021",
+   "revocation_no": null
+  }
+ },
+ {
+  "id": "fc859b1c-e5ef-4c2d-e850-08da55abf2b7",
+  "en": {
+   "name": "Yerevan State University",
+   "programme": null,
+   "decision": "Positive",
+   "valid_from": "10 June 2022",
+   "valid_to": "10 June 2028",
+   "next_accreditation": "10 June 2027"
+  },
+  "hy": {
+   "name": "Երևանի պետական համալսարան",
+   "programme": null,
+   "decision": "Հավատարմագրված",
+   "valid_from": "10 հունիսի 2022",
+   "valid_to": "10 հունիսի 2028",
+   "next_accreditation": "10 հունիսի 2027"
+  },
+  "card": {
+   "agency": "''National Centre for Professional Education Quality Assurance'' Foundation (ANQA) Հայաստան",
+   "accreditation_type": "Institutional",
+   "report_no": "№ 57",
+   "registration_date": "10 June 2022",
+   "decision_no": "N 62",
+   "decision_date": "22 April 2022",
+   "order_no": "№1109–4/2",
+   "order_date": "09 June 2022",
+   "revocation_no": null
+  }
+ }
+]

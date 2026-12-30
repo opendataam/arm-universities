@@ -1,0 +1,47 @@
+university_id,name_hy,name_en,name_ru,territory_code,tax_id,ror_id,openalex_id
+ysu,Երևանի պետական համալսարան,Yerevan State University,Ереванский государственный университет,AM-ER,01506928,00s8vne50,I196551433
+ysmu,Երևանի Մ. Հերացու անվան պետական բժշկական համալսարան,Yerevan State Medical University,Ереванский государственный медицинский университет им. М. Гераци,AM-ER,01503448,01vkzj587,I6240851
+aua,Հայաստանի ամերիկյան համալսարան,American University of Armenia,Американский университет Армении,AM-ER,01511187,04dngzj56,I187562900
+npua,Հայաստանի ազգային պոլիտեխնիկական համալսարան,National Polytechnic University of Armenia,Национальный политехнический университет Армении,AM-ER,01504054,007b9cn27,I191043459
+rau,Ռուս-հայկական (սլավոնական) համալսարան,Russian-Armenian University,Российско-Армянский университет,AM-ER,00053474,01v4e7289,I188529364
+asue,Հայաստանի պետական տնտեսագիտական համալսարան,Armenian State University of Economics,Армянский государственный экономический университет,AM-ER,01503224,01e6gz331,I260099557
+nuaca,Ճարտարապետության և շինարարության Հայաստանի ազգային համալսարան,National University of Architecture and Construction of Armenia,Национальный университет архитектуры и строительства Армении,AM-ER,01506385,002s77n28,I3129498420
+aspu,Խաչատուր Աբովյանի անվան հայկական պետական մանկավարժական համալսարան,Armenian State Pedagogical University after Khachatur Abovian,Армянский государственный педагогический университет им. Х. Абовяна,AM-ER,02527624,03zhk3020,I65845829
+brusov,Վ. Բրյուսովի անվան պետական համալսարան,Brusov State University,Государственный университет им. В. Брюсова,AM-ER,00005614,01ggzh816,I4210107018
+anau,Հայաստանի ազգային ագրարային համալսարան,Armenian National Agrarian University,Национальный аграрный университет Армении,AM-ER,01507028,05xvhyj32,I211497874
+ufar,Հայաստանում ֆրանսիական համալսարան,French University in Armenia,Французский университет в Армении,AM-ER,01002296,05w92f868,I4210161454
+shirak,Շիրակի Մ. Նալբանդյանի անվան պետական համալսարան,Shirak State University,Ширакский государственный университет им. М. Налбандяна,AM-SH.city.gyumri,05502348,04k0ww995,I1316209757
+vanadzor,Վանաձորի Հ. Թումանյանի անվան պետական համալսարան,Vanadzor State University,Ванадзорский государственный университет им. О. Туманяна,AM-LO.city.vanadzor,06902542,02ec8dv15,I4405264611
+conservatory,Երևանի Կոմիտասի անվան պետական կոնսերվատորիա,Yerevan Komitas State Conservatory,Ереванская государственная консерватория им. Комитаса,AM-ER,01504792,,
+sport,Հայաստանի ֆիզիկական կուլտուրայի և սպորտի պետական ինստիտուտ,Armenian State Institute of Physical Culture and Sport,Государственный институт физической культуры и спорта Армении,AM-ER,01505821,032h96j74,I4405294108
+finearts,Հայաստանի գեղարվեստի պետական ակադեմիա,State Academy of Fine Arts of Armenia,Государственная академия художеств Армении,AM-ER,01505555,03n3nx504,I4405272145
+theatre,Երևանի թատրոնի և կինոյի պետական ինստիտուտ,Yerevan State Institute of Theatre and Cinematography,Ереванский государственный институт театра и кино,AM-ER,02509193,,
+gavar,Գավառի պետական համալսարան,Gavar State University,Гаварский государственный университет,AM-GR.city.gavar,08402753,025sb3367,I3133314153
+goris,Գորիսի պետական համալսարան,Goris State University,Горисский государственный университет,AM-SU.city.goris,,,
+haybusak,Երևանի «Հայբուսակ» համալսարան,Yerevan Haybusak University,Ереванский университет «Айбусак»,AM-ER,02511239,02n744x58,I3131553884
+eurasia,Եվրասիա միջազգային համալսարան,Eurasia International University,Международный университет «Евразия»,AM-ER,00049504,04z37sn09,I4210160964
+northern,Երևանի «Հյուսիսային» համալսարան,Northern University,Ереванский университет «Северный»,AM-ER,01515952,024rm9722,I4405259372
+gladzor,Երևանի «Գլաձոր» համալսարան,Gladzor University,Ереванский университет «Гладзор»,AM-ER,00016085,,
+eua,Հայաստանի եվրոպական համալսարան,European University of Armenia,Европейский университет Армении,AM-ER,00436097,00fkm8n81,I4387154700
+msu,Մոսկվայի Մ. Վ. Լոմոնոսովի անվան պետական համալսարանի Երևանի մասնաճյուղ,"Lomonosov Moscow State University, Yerevan Branch",Ереванский филиал МГУ им. М. В. Ломоносова,AM-ER,02636517,,
+military,ՀՀ ՊՆ Վ. Սարգսյանի անվան ռազմական ակադեմիա,Vazgen Sargsyan Military Academy,Военная академия им. В. Саргсяна,AM-ER,,,
+shirakatsi,Անանիա Շիրակացու անվան միջազգային հարաբերությունների համալսարան,Anania Shirakatsi University of International Relations,Университет международных отношений им. А. Ширакаци,AM-ER,,04gmeah60,I4405284949
+northwest,Հյուսիսարևմտյան միջազգային համալսարան,Northwest International University,Северо-Западный международный университет,AM-ER,,000s41898,I4405293296
+theresa,Սուրբ Թերեզայի անվան բժշկական համալսարան,St. Theresa's Medical University of Yerevan,Медицинский университет Св. Терезы,AM-ER,02203118,04sxw1w14,I4210151977
+ami,Հայկական բժշկական ինստիտուտ,Armenian Medical Institute,Армянский медицинский институт,AM-ER,01504949,,
+saribekyan,Սարիբեկյան միջազգային բժշկական համալսարան,Saribekyan International Medical University,Международный медицинский университет Сарибекяна,AM-ER,00806709,,
+paara,ՀՀ պետական կառավարման ակադեմիա,Public Administration Academy of the Republic of Armenia,Академия государственного управления Республики Армения,AM-ER,,,
+csma,Ճգնաժամային կառավարման պետական ակադեմիա,Crisis Management State Academy,Государственная академия кризисного управления,AM-ER,,,
+mia,ՀՀ ներքին գործերի նախարարության կրթահամալիր,Educational Complex of the Ministry of Internal Affairs,Образовательный комплекс Министерства внутренних дел,AM-ER,01361716,,
+military_aviation,Արմենակ Խանփերյանցի անվան ռազմական ավիացիոն համալսարան,Armenak Khanperyants Military Aviation University,Военный авиационный университет им. А. Ханперянца,AM-ER,,,
+isec,ՀՀ ԳԱԱ գիտակրթական միջազգային կենտրոն,International Scientific-Educational Center of the National Academy of Sciences,Международный научно-образовательный центр НАН РА,AM-ER,,,
+gosh,«Մխիթար Գոշ» հայ-ռուսական միջազգային համալսարան,Mkhitar Gosh Armenian-Russian International University,Армяно-российский международный университет «Мхитар Гош»,AM-LO.city.vanadzor,,,
+erebuni,«Էրեբունի» բժշկական ակադեմիա,Erebuni Medical Academy,Медицинская академия «Эребуни»,AM-ER,,,
+utm,Ավանդական բժշկության համալսարան,University of Traditional Medicine,Университет традиционной медицины,AM-ER,,,
+progress,Գյումրու «Պրոգրես» համալսարան,Progress University of Gyumri,Гюмрийский университет «Прогресс»,AM-SH.city.gyumri,,,
+agrouni,Երևանի գյուղատնտեսական համալսարան,Agricultural University of Yerevan,Ереванский сельскохозяйственный университет,AM-ER,,,
+mystep,«Իմ քայլը» բարեգործական հիմնադրամ,My Step Charity Foundation,Благотворительный фонд «Мой шаг»,,,,
+artsakh,Արցախի պետական համալսարան,Artsakh State University,Арцахский государственный университет,,,,
+shushi,Շուշիի տեխնոլոգիական համալսարան,Shushi University of Technology,Шушинский технологический университет,,,,
+narekatsi,Ստեփանակերտի «Գրիգոր Նարեկացի» համալսարան,"Grigor Narekatsi University, Stepanakert",Степанакертский университет «Григор Нарекаци»,,,,
+mashtots,Ստեփանակերտի «Մեսրոպ Մաշտոց» համալսարան,"Mesrop Mashtots University, Stepanakert",Степанакертский университет «Месроп Маштоц»,,,,

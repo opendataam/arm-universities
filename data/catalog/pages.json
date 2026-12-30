@@ -1,0 +1,22 @@
+[
+  {
+    "page_id": "aua_factbook",
+    "lang": "en",
+    "url": "https://oie.aua.am/factbook/",
+    "title": "Factbook/Factsheet – Office of Institutional Effectiveness",
+    "fetched_at": "2026-12-30T16:17:48+00:00",
+    "sha256": "2e72d55b4bf28e816a6a933aba6e7b6d1d62c412761a8773354fef7349efbae1",
+    "local_path": "data/raw/pages/aua_factbook.html",
+    "n_links": 14
+  },
+  {
+    "page_id": "finearts_reports",
+    "lang": "hy",
+    "url": "https://fineart.ac.am/հաշվետվություններ/",
+    "title": "Հաշվետվություններ – Հայաստանի գեղարվեստի պետական ակադեմիա",
+    "fetched_at": "2026-12-30T16:17:48+00:00",
+    "sha256": "f63a4b07d7bcda2aefd30c3ab341a3406b219479b21bf2f29ae3a9adae8568b8",
+    "local_path": "data/raw/pages/finearts_reports.html",
+    "n_links": 8
+  }
+]
